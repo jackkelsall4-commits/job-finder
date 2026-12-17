@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T17:24:22Z",
- "seconds": 375,
+ "generated_at": "2026-12-17T13:20:13Z",
+ "seconds": 381,
  "sources": [
   {
    "source": "AQR",
@@ -18,7 +18,7 @@
    "source": "Akuna Capital",
    "kind": "greenhouse",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "source": "Apollo",
@@ -42,8 +42,9 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 1
   },
   {
    "source": "Barclays",
@@ -86,15 +87,14 @@
   {
    "source": "Citi",
    "kind": "workday",
-   "ok": false,
-   "error": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 10
+   "ok": true,
+   "count": 15
   },
   {
    "source": "DRW",
    "kind": "greenhouse",
    "ok": true,
-   "count": 121
+   "count": 117
   },
   {
    "source": "Deloitte UK",
@@ -136,19 +136,19 @@
    "source": "FRP Advisory",
    "kind": "smartrecruiters",
    "ok": true,
-   "count": 46
+   "count": 45
   },
   {
    "source": "Find an apprenticeship (GOV.UK)",
    "kind": "faa",
    "ok": true,
-   "count": 55
+   "count": 57
   },
   {
    "source": "Flow Traders",
    "kind": "greenhouse",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "G-Research",
@@ -178,7 +178,7 @@
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 412
+   "count": 422
   },
   {
    "source": "Grant Thornton UK",
@@ -190,7 +190,7 @@
    "source": "HSBC",
    "kind": "eightfold",
    "ok": true,
-   "count": 64
+   "count": 61
   },
   {
    "source": "Houlihan Lokey",
@@ -214,7 +214,7 @@
    "source": "IMC Trading",
    "kind": "greenhouse",
    "ok": true,
-   "count": 70
+   "count": 69
   },
   {
    "source": "ING",
@@ -231,14 +231,15 @@
   {
    "source": "J.P. Morgan",
    "kind": "oracle",
-   "ok": true,
-   "count": 327
+   "ok": false,
+   "error": "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?on -> HTTP Error 302: Moved Temporarily",
+   "carried": 68
   },
   {
    "source": "Jane Street",
    "kind": "greenhouse",
    "ok": true,
-   "count": 146
+   "count": 145
   },
   {
    "source": "Jefferies",
@@ -256,7 +257,7 @@
    "source": "KPMG UK",
    "kind": "kpmg",
    "ok": true,
-   "count": 222
+   "count": 224
   },
   {
    "source": "LSEG",
@@ -299,7 +300,7 @@
    "source": "Man Group",
    "kind": "greenhouse",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "source": "Maven Securities",
@@ -329,9 +330,8 @@
   {
    "source": "Morgan Stanley",
    "kind": "workday",
-   "ok": false,
-   "error": "https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 2
+   "ok": true,
+   "count": 12
   },
   {
    "source": "Neuberger Berman",
@@ -343,7 +343,7 @@
    "source": "Optiver",
    "kind": "greenhouse",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "source": "Point72",
@@ -385,7 +385,7 @@
    "source": "Rothschild & Co",
    "kind": "rothschild",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "Santander",
@@ -415,7 +415,7 @@
    "source": "Susquehanna (SIG)",
    "kind": "jibe",
    "ok": true,
-   "count": 169
+   "count": 167
   },
   {
    "source": "TD Securities",
@@ -427,13 +427,13 @@
    "source": "Teneo",
    "kind": "greenhouse",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "source": "Tower Research Capital",
    "kind": "greenhouse",
    "ok": true,
-   "count": 42
+   "count": 41
   },
   {
    "source": "Trading 212",
@@ -458,7 +458,7 @@
    "source": "William Blair",
    "kind": "greenhouse",
    "ok": true,
-   "count": 58
+   "count": 57
   },
   {
    "source": "Winton",
@@ -479,7 +479,7 @@
    "count": 5
   }
  ],
- "total_seen": 2957,
+ "total_seen": 2655,
  "usd_to_gbp": 0.7837,
  "fx_note": "ECB rate 2026-12-16",
  "jobs": [
@@ -769,7 +769,8 @@
    "pros_aca": [
     "Asks for due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 39060
+   "match_aca": 39060,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "eightfold",
@@ -1155,7 +1156,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 37200
+   "match_aca": 37200,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -1203,7 +1205,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 37200
+   "match_aca": 37200,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -1256,7 +1259,8 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 37200
+   "match_aca": 37200,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -1476,7 +1480,7 @@
    "title": "Investment Banking Analyst, Tech Enabled Services",
    "location": "London, England",
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5327534007",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "department": "400 Investment Banking",
    "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. As an Investment Banking Analyst within William Blair’s Technology-Enabled Services team, you’ll have the opportunity to work on a diverse range of M&A trans",
    "salary_min": null,
@@ -1628,6 +1632,56 @@
    ],
    "pros_aca": [],
    "match_aca": 36510
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Leveraged Finance Underwriting – Analyst",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Leveraged-Finance-Underwriting---Analyst_261014908",
+   "posted": "2026-12-16",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 100000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.32,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [],
+   "match": 31620,
+   "reach_aca": 0.32,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [],
+   "match_aca": 31620
   },
   {
    "source": "goldman",
@@ -1914,6 +1968,154 @@
   },
   {
    "source": "workday",
+   "company": "Morgan Stanley",
+   "category": "bulge_bracket",
+   "title": "Investment Banking Division - Consumer Retail Group - Associate",
+   "location": "London, United Kingdom",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking-Division---Consumer-Retail-Group---Associate_JR047653",
+   "posted": "2026-12-10",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Morgan Stanley",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.19,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 30600,
+   "reach_aca": 0.19,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 30600
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group)",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Investment-Banking-Associate---Financial-Sponsors--Financial---Strategic-Investors-Group-_261014960",
+   "posted": "2026-12-17",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.19,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 30600,
+   "reach_aca": 0.19,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 30600
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Corporate Banking Associate - Power, Energy and Commodity Traders (UK Natural Resources)",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Corporate-Banking-Associate---Power--Energy-and-Commodity-Traders--UK-Natural-Resources-_26996365",
+   "posted": "2026-12-16",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.19,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 30600,
+   "reach_aca": 0.19,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 30600
+  },
+  {
+   "source": "workday",
    "company": "Mizuho",
    "category": "bulge_bracket",
    "title": "Mizuho | Greenhill - PCA: Secondary Advisory, Associate",
@@ -1964,56 +2166,6 @@
   },
   {
    "source": "workday",
-   "company": "Morgan Stanley",
-   "category": "bulge_bracket",
-   "title": "Investment Banking Division - Consumer Retail Group - Associate",
-   "location": "London, United Kingdom",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking-Division---Consumer-Retail-Group---Associate_JR047653",
-   "posted": "2026-12-11",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Morgan Stanley",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-15"
-  },
-  {
-   "source": "workday",
    "company": "MUFG",
    "category": "bulge_bracket",
    "title": "Associate, FI Sponsor Coverage",
@@ -2061,57 +2213,6 @@
    "pros_aca": [],
    "match_aca": 30600,
    "stale_since": "2026-12-15"
-  },
-  {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Portfolio Financing and Optimization Trader",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Portfolio-Financing-and-Optimization-Trader_261014276",
-   "posted": "2026-12-09",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading",
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-12"
   },
   {
    "source": "greenhouse",
@@ -2625,7 +2726,8 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 27384
+   "match_aca": 27384,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -3129,7 +3231,8 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 36657
+   "match_aca": 36657,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "jibe",
@@ -3512,7 +3615,8 @@
     "Asks for due diligence - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 23436
+   "match_aca": 23436,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "smartrecruiters",
@@ -3678,7 +3782,8 @@
     "Asks for external audit, internal control - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 28859
+   "match_aca": 28859,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -4678,7 +4783,8 @@
     "Asks for audit, control testing - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 48114
+   "match_aca": 48114,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -4849,7 +4955,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 20250
+   "match_aca": 20250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -5340,6 +5447,62 @@
    "match_aca": 37266
   },
   {
+   "source": "greenhouse",
+   "company": "Man Group",
+   "category": "hedge_fund",
+   "title": "Equity/Derivatives Trader",
+   "location": "Boston",
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082179101",
+   "posted": "2026-12-16",
+   "department": "Trading",
+   "description": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Man Group",
+   "category_label": "Hedge fund",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading",
+    "Investing",
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "We are looking for a Trader to cover Americas Equity and Derivatives.",
+   "currency": "USD",
+   "base_pay": 90123,
+   "comp": 135200.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    100000.0,
+    130000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 172000.0,
+   "reach": 0.14,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 19345,
+   "reach_aca": 0.15,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 21763
+  },
+  {
    "source": "jibe",
    "company": "Susquehanna (SIG)",
    "category": "prop_trading",
@@ -5671,7 +5834,8 @@
    "pros_aca": [
     "Asks for month-end, control environment, balance sheet substantiation - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 31671
+   "match_aca": 31671,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -5721,7 +5885,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 18600
+   "match_aca": 18600,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -5774,7 +5939,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 18600
+   "match_aca": 18600,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -6172,59 +6338,6 @@
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
-   "title": "Controllers, Ayco Corporate Controllers - Expense Analysis Group, Analyst, Albany",
-   "location": "Albany, United States",
-   "url": "https://higher.gs.com/roles/190876_GS_EARLY_CAREER",
-   "posted": "",
-   "department": "Controllers / Financial Accounting",
-   "description": "Corporate title: Senior Analyst. At Goldman Sachs, we connect people, capital and ideas to help solve problems for our clients. We are a leading global financial services firm providing investment banking, securities and investment management services to a substantial and diversi",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Goldman Sachs",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "other",
-   "region": "US",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We are seeking an Analyst to join the Asset & Wealth Management Corporate Controllers team, supporting the Expense Analysis Group (EAG).",
-   "currency": "USD",
-   "base_pay": null,
-   "comp": 63200.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": 81000.0,
-   "reach": 0.55,
-   "flags": [
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for year-end, accounting - core to your 2 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 17686,
-   "reach_aca": 0.61,
-   "flags_aca": [
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for year-end, accounting - core to ACA + about 4 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 19897
-  },
-  {
-   "source": "goldman",
-   "company": "Goldman Sachs",
-   "category": "bulge_bracket",
    "title": "GBM Private - Capital Solutions Group- Finance & Strategy Analyst",
    "location": "Salt Lake City, United States",
    "url": "https://higher.gs.com/roles/180263_GS_MID_CAREER",
@@ -6329,7 +6442,8 @@
     "Asks for 2+ yrs (risk management, controls, business…) - you have 4",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 24604
+   "match_aca": 24604,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -6507,7 +6621,8 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 40985
+   "match_aca": 40985,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -6734,6 +6849,62 @@
     "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
    ],
    "match_aca": 17053
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Controllers, Ayco Corporate Controllers - Expense Analysis Group, Analyst, Albany",
+   "location": "Albany, United States",
+   "url": "https://higher.gs.com/roles/190876_GS_EARLY_CAREER",
+   "posted": "",
+   "department": "Controllers / Financial Accounting",
+   "description": "Corporate title: Senior Analyst. At Goldman Sachs, we connect people, capital and ideas to help solve problems for our clients. We are a leading global financial services firm providing investment banking, securities and investment management services to a substantial and diversi",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "other",
+   "region": "US",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We are seeking an Analyst to join the Asset & Wealth Management Corporate Controllers team, supporting the Expense Analysis Group (EAG).",
+   "currency": "USD",
+   "base_pay": 52898,
+   "comp": 60300.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    55000.0,
+    80000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 77000.0,
+   "reach": 0.55,
+   "flags": [
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [
+    "Asks for year-end, accounting - core to your 2 yrs of audit",
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 16862,
+   "reach_aca": 0.61,
+   "flags_aca": [
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [
+    "Asks for year-end, accounting - core to ACA + about 4 yrs of audit",
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 18970
   },
   {
    "source": "greenhouse",
@@ -7048,7 +7219,8 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 40950
+   "match_aca": 40950,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "eightfold",
@@ -7331,7 +7503,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 18049
+   "match_aca": 18049,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -7434,7 +7607,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855
+   "match_aca": 17855,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -7483,7 +7657,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855
+   "match_aca": 17855,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -7883,7 +8058,8 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21516
+   "match_aca": 21516,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -7944,7 +8120,8 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21516
+   "match_aca": 21516,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -8044,7 +8221,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 16972
+   "match_aca": 16972,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -8153,54 +8331,6 @@
    "stale_since": "2026-12-15"
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Client---Citi-Institutional-Credit-Management--Full-Time-Analyst--London--UK-2027_261014346",
-   "posted": "2026-12-09",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 55000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 14855,
-   "reach_aca": 0.53,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 14855,
-   "stale_since": "2026-12-12"
-  },
-  {
    "source": "greenhouse",
    "company": "IMC Trading",
    "category": "prop_trading",
@@ -8305,7 +8435,8 @@
    "pros_aca": [
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 16604
+   "match_aca": 16604,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -8360,6 +8491,53 @@
   },
   {
    "source": "workday",
+   "company": "Morgan Stanley",
+   "category": "bulge_bracket",
+   "title": "Finance Associate",
+   "location": "Glasgow, United Kingdom",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Glasgow-United-Kingdom/Finance-Associate_PT-JR047672",
+   "posted": "2026-12-17",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Morgan Stanley",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 74800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.38,
+   "flags": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 14663,
+   "reach_aca": 0.38,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 14663
+  },
+  {
+   "source": "workday",
    "company": "Bank of America",
    "category": "bulge_bracket",
    "title": "Business Solutions Advisor - Manchester Financial Center - Manchester, NH",
@@ -8403,7 +8581,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14663
+   "match_aca": 14663,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "workday",
@@ -8561,7 +8740,8 @@
    "pros_aca": [
     "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 42900
+   "match_aca": 42900,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -8614,7 +8794,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 27884
+   "match_aca": 27884,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -8898,63 +9079,6 @@
   },
   {
    "source": "greenhouse",
-   "company": "William Blair",
-   "category": "boutique",
-   "title": "Associate I, CRU Risk",
-   "location": "San Francisco, California",
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5246805007",
-   "posted": "2026-11-20",
-   "department": "858 PWM Middle Office",
-   "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk function",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "William Blair",
-   "category_label": "IB boutique / advisory",
-   "level": "mid",
-   "function": "back",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Ops / risk",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk functions.",
-   "currency": "USD",
-   "base_pay": 68180,
-   "comp": 79100.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    76000.0,
-    98000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 101000.0,
-   "reach": 0.29,
-   "flags": [
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 2"
-   ],
-   "match": 14236,
-   "reach_aca": 0.41,
-   "flags_aca": [
-    "Asks for a degree or equivalent - ACA should count",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 4"
-   ],
-   "match_aca": 20019
-  },
-  {
-   "source": "greenhouse",
    "company": "Man Group",
    "category": "hedge_fund",
    "title": "Analyst, Fund Regulatory Reporting",
@@ -9231,7 +9355,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 25561
+   "match_aca": 25561,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -9505,7 +9630,8 @@
    "pros_aca": [
     "Asks for assurance - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 37316
+   "match_aca": 37316,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "workday",
@@ -9801,56 +9927,6 @@
    "stale_since": "2026-12-12"
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Non-Trading Market Risk Management Lead Analyst",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Non-Trading-Market-Risk-Management-Lead-Analyst_261014423",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading",
-    "Finance / accounting",
-    "Ops / risk"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 13260,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 33150,
-   "stale_since": "2026-12-12"
-  },
-  {
    "source": "greenhouse",
    "company": "Jane Street",
    "category": "prop_trading",
@@ -10011,7 +10087,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 13020
+   "match_aca": 13020,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -10118,7 +10195,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14458
+   "match_aca": 14458,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -10217,63 +10295,6 @@
    "flags_aca": [],
    "pros_aca": [],
    "match_aca": 21313
-  },
-  {
-   "source": "greenhouse",
-   "company": "William Blair",
-   "category": "boutique",
-   "title": "Associate I, CRU Risk",
-   "location": "Boston, Massachusetts; New York, New York",
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5246807007",
-   "posted": "2026-11-20",
-   "department": "858 PWM Middle Office",
-   "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk function",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "William Blair",
-   "category_label": "IB boutique / advisory",
-   "level": "mid",
-   "function": "back",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Ops / risk",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk functions.",
-   "currency": "USD",
-   "base_pay": 61127,
-   "comp": 70900.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    66000.0,
-    90000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 90000.0,
-   "reach": 0.29,
-   "flags": [
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 2"
-   ],
-   "match": 12763,
-   "reach_aca": 0.41,
-   "flags_aca": [
-    "Asks for a degree or equivalent - ACA should count",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 4"
-   ],
-   "match_aca": 17948
   },
   {
    "source": "goldman",
@@ -10937,63 +10958,6 @@
   },
   {
    "source": "greenhouse",
-   "company": "William Blair",
-   "category": "boutique",
-   "title": "Associate I, CRU Risk",
-   "location": "Chicago, Illinois, United States",
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5237855007",
-   "posted": "2026-11-20",
-   "department": "858 PWM Middle Office",
-   "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk function",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "William Blair",
-   "category_label": "IB boutique / advisory",
-   "level": "mid",
-   "function": "back",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Ops / risk",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "The Associate I, CRU Risk is responsible for developing foundational knowledge of supervisory, compliance, operational, reputational, and other risk functions.",
-   "currency": "USD",
-   "base_pay": 56817,
-   "comp": 65900.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    60000.0,
-    85000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 84000.0,
-   "reach": 0.29,
-   "flags": [
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 2"
-   ],
-   "match": 11863,
-   "reach_aca": 0.41,
-   "flags_aca": [
-    "Asks for a degree or equivalent - ACA should count",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for 1+ yrs (previous experience required in a related…) - you have 4"
-   ],
-   "match_aca": 16683
-  },
-  {
-   "source": "greenhouse",
    "company": "Lincoln International",
    "category": "boutique",
    "title": "Experienced Analyst, Asset-Backed Finance",
@@ -11205,7 +11169,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 29250
+   "match_aca": 29250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -11257,7 +11222,8 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 29250
+   "match_aca": 29250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -11306,7 +11272,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 29250
+   "match_aca": 29250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -11359,7 +11326,8 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 29250
+   "match_aca": 29250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oleeo",
@@ -11704,54 +11672,6 @@
    "match_aca": 12721
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Program Advisory, Consulting & Execution, Vice President- Belfast",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Program-Advisory--Consulting---Execution--Vice-President_261004788-1",
-   "posted": "2026-12-09",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 221000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 11271,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 28178,
-   "stale_since": "2026-12-12"
-  },
-  {
    "source": "oracle",
    "company": "J.P. Morgan",
    "category": "bulge_bracket",
@@ -11799,7 +11719,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 20960
+   "match_aca": 20960,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "ashby",
@@ -12028,7 +11949,8 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for big 4, accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 25848
+   "match_aca": 25848,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -12491,7 +12413,8 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 24704
+   "match_aca": 24704,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -12552,7 +12475,8 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 24673
+   "match_aca": 24673,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -12715,10 +12639,10 @@
    "source": "workday",
    "company": "Citi",
    "category": "bulge_bracket",
-   "title": "Market Operations Analyst - Entry Level",
+   "title": "Markets Operations Analyst (Intermediate Level)",
    "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Market-Operations-Analyst---Entry-Level_261010471",
-   "posted": "2026-12-11",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Markets-Operations-Analyst--Intermediate-Level-_261014900",
+   "posted": "2026-12-16",
    "department": "",
    "description": "",
    "salary_min": null,
@@ -12757,8 +12681,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331,
-   "stale_since": "2026-12-12"
+   "match_aca": 10331
   },
   {
    "source": "workday",
@@ -12767,7 +12690,7 @@
    "title": "Junior Markets Operations Analyst",
    "location": "Belfast  United Kingdom",
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Junior-Markets-Operations-Analyst_261012316",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "department": "",
    "description": "",
    "salary_min": null,
@@ -12806,8 +12729,55 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331,
-   "stale_since": "2026-12-12"
+   "match_aca": 10331
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Middle Office Intermediate Analyst",
+   "location": "Belfast  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Middle-Office-Intermediate-Analyst_261014015",
+   "posted": "2026-12-15",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting",
+    "Ops / risk"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 38200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.53,
+   "flags": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 10331,
+   "reach_aca": 0.53,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 10331
   },
   {
    "source": "successfactors",
@@ -12864,6 +12834,121 @@
     "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
    ],
    "match_aca": 20554
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Global Banking & Markets - CSG - Mortgages and Structured Products - Dallas - Analyst",
+   "location": "Dallas, United States",
+   "url": "https://higher.gs.com/roles/190789_GS_MID_CAREER",
+   "posted": "",
+   "department": "Global Banking & Markets / Loan Management & Due Diligence",
+   "description": "Corporate title: Analyst. Capital Solutions Group Goldman Sachs operates at the fulcrum of one of the most important structural trends in finance: the convergence of public and private markets. We combine the #1 global advisory franchise, a leading origination business, and an in",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading",
+    "Finance / accounting",
+    "Investing",
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "This is a dynamic, entrepreneurial team with a passion for the markets, with individuals who thrive in fast-paced environments The CSG – Mortgages and Structured Products team is a business unit within the…",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 115000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 147000.0,
+   "reach": 0.09,
+   "flags": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 10267,
+   "reach_aca": 0.1,
+   "flags_aca": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 11551
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Asset & Wealth Management, Private Bank, Capital Markets Methodologies, Analyst - Dallas",
+   "location": "Dallas, United States",
+   "url": "https://higher.gs.com/roles/189002_GS_EARLY_CAREER",
+   "posted": "",
+   "department": "Asset & Wealth Management / External Product Specialists",
+   "description": "Corporate title: Analyst. Our Impact Wealth Management Across Wealth Management, Goldman Sachs helps empower clients and customers around the world to reach their financial goals. Our advisor-led wealth management businesses provide financial planning, investment management, bank",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Finance / accounting",
+    "Trading",
+    "Investing"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Our advisor-led wealth management businesses provide financial planning, investment management, banking and comprehensive advice to a wide range of clients, including ultra-high net worth and high net worth…",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 115000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 147000.0,
+   "reach": 0.09,
+   "flags": [
+    "Wants direct experience in var modeling for financial collateral and derivatives - audit doesn't cover this",
+    "Asks for 1+ years' experience (var modeling for financial collateral and derivative) - audit doesn't count here",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [],
+   "match": 10267,
+   "reach_aca": 0.1,
+   "flags_aca": [
+    "Wants direct experience in var modeling for financial collateral and derivatives - audit doesn't cover this",
+    "Asks for 1+ years' experience (var modeling for financial collateral and derivative) - audit doesn't count here",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [],
+   "match_aca": 11551
   },
   {
    "source": "kpmg",
@@ -13910,7 +13995,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855
+   "match_aca": 17855,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -14014,7 +14100,8 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 26654
+   "match_aca": 26654,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -14126,7 +14213,8 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 29250
+   "match_aca": 29250,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -14456,7 +14544,8 @@
    "pros_aca": [
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 16949
+   "match_aca": 16949,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -15045,7 +15134,8 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950
+   "match_aca": 13950,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -15094,7 +15184,8 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950
+   "match_aca": 13950,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -15142,7 +15233,8 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950
+   "match_aca": 13950,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -15475,61 +15567,6 @@
    "match_aca": 15615
   },
   {
-   "source": "greenhouse",
-   "company": "Jane Street",
-   "category": "prop_trading",
-   "title": "Quantitative Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002",
-   "posted": "2026-12-08",
-   "department": "Quantitative Trading",
-   "description": "About the Position At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk, develop new businesses, and more. Our trading desks are ce",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Jane Street",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.03,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 8073,
-   "reach_aca": 0.03,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 8073
-  },
-  {
    "source": "radancy",
    "company": "BDO UK",
    "category": "mid_tier",
@@ -15792,7 +15829,8 @@
    "pros_aca": [
     "Asks for due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 7812
+   "match_aca": 7812,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -15845,7 +15883,8 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 22089
+   "match_aca": 22089,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -15898,7 +15937,8 @@
    "pros_aca": [
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 14767
+   "match_aca": 14767,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -16153,7 +16193,8 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 7440
+   "match_aca": 7440,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oleeo",
@@ -16587,7 +16628,8 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 11858
+   "match_aca": 11858,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -16636,7 +16678,8 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 11858
+   "match_aca": 11858,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -16683,7 +16726,8 @@
    "pros_aca": [
     "Asks for accountancy - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 9450
+   "match_aca": 9450,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "goldman",
@@ -17129,70 +17173,6 @@
    "match_aca": 28525
   },
   {
-   "source": "eightfold",
-   "company": "Millennium",
-   "category": "hedge_fund",
-   "title": "Accounting Analyst",
-   "location": "New York, New York, United States of America",
-   "url": "https://mlp.eightfold.ai/careers/job/755954777333",
-   "posted": "2026-02-27",
-   "department": "Finance",
-   "description": "Accounting Analyst Job Description The PM Compensation Reporting & Analysis team at Millennium is responsible for all compensation related accounting, reporting and analysis for the firm. This group collaborates with Portfolio Managers, Trading Management, Human Resources, and Le",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": "onsite",
-   "extra": {},
-   "src": "Millennium",
-   "category_label": "Hedge fund",
-   "level": "entry",
-   "function": "other",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Finance / accounting",
-    "Trading",
-    "Investing"
-   ],
-   "workplace_type": "office",
-   "summary": "This role is responsible for preparing monthly and year-end payout calculations, reporting, analysis and various ad hoc requests.",
-   "currency": "USD",
-   "base_pay": 90123,
-   "comp": 108100.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    70000.0,
-    160000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 138000.0,
-   "reach": 0.1,
-   "flags": [
-    "Asks for a degree - you'd need them to accept AAT L4 + experience",
-    "Needs deep hands-on Oracle experience - you've worked in Excel and audit tools, not Oracle",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for 2+ yrs (a finance or accounting role, (e) - you have 2",
-    "Asks for accounting - core to your 2 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 6829,
-   "reach_aca": 0.2,
-   "flags_aca": [
-    "Asks for a degree - many firms accept ACA instead, but check",
-    "Needs deep hands-on Oracle experience - you've worked in Excel and audit tools, not Oracle",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for 2+ yrs (a finance or accounting role, (e) - you have 4",
-    "Asks for accounting - core to ACA + about 4 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 13061
-  },
-  {
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
@@ -17302,7 +17282,8 @@
     "Asks for audit - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 19072
+   "match_aca": 19072,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -17374,7 +17355,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services customer adviser (level 3)",
-    "closes": "Closes in 23 days (Friday 8 January 2027)",
+    "closes": "Closes in 22 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -18062,7 +18043,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 14252
+   "match_aca": 14252,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "eightfold",
@@ -18388,6 +18370,131 @@
    ],
    "pros_aca": [],
    "match_aca": 13615
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Asset & Wealth Management, Debt Capital Markets, Analyst - New York",
+   "location": "New York, United States",
+   "url": "https://higher.gs.com/roles/189792_GS_EARLY_CAREER",
+   "posted": "",
+   "department": "Asset & Wealth Management / Debt Capital Markets",
+   "description": "Corporate title: Analyst. Asset & Wealth Management, Real Estate Debt Capital Markets, Analyst – New York The Goldman Sachs Asset and Wealth Management Division (\"AWM\") invests in corporate equity and debt, real estate equity and debt, growth equity and infrastructure worldwide. ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Finance / accounting",
+    "Trading",
+    "Transaction services",
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The Real Estate Credit Capital Markets team is seeking an Analyst to join its New York team. The Capital Markets team within Goldman Sachs Alternatives’ Real Estate Credit business is responsible for managing…",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 135000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 172000.0,
+   "reach": 0.04,
+   "flags": [
+    "Wants direct experience in real estate investment banking, structured finance, capital… - audit doesn't cover this",
+    "Asks for 1+ years' experience (real estate investment banking, structured finance, capital…) - audit doesn't count here",
+    "Asks for a degree - you'd need them to accept AAT L4 + experience",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 6026,
+   "reach_aca": 0.09,
+   "flags_aca": [
+    "Wants direct experience in real estate investment banking, structured finance, capital… - audit doesn't cover this",
+    "Asks for 1+ years' experience (real estate investment banking, structured finance, capital…) - audit doesn't count here",
+    "Asks for a degree - many firms accept ACA instead, but check",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 11525
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Executive Office, Investor Relations, Senior Analyst, New York",
+   "location": "New York, United States",
+   "url": "https://higher.gs.com/roles/184226_GS_MID_CAREER",
+   "posted": "",
+   "department": "Executive Office Division / Investor Relations",
+   "description": "Corporate title: Senior Analyst. Investor Relations works closely with executive management to drive the firm’s external engagement with equity and fixed income investors, research analysts, rating agencies, credit counterparties, and sustainability and governance-focused stakeho",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "other",
+   "region": "US",
+   "interest": 0.5,
+   "tracks": [
+    "Finance / accounting",
+    "Investing",
+    "Corporate finance / IB",
+    "Transaction services",
+    "ACA stepping stone"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Sits at the center of the firm’s external messaging process and requires strong analytical judgment, attention to detail, and the ability to synthesize complex information into clear, executive-ready materials…",
+   "currency": "USD",
+   "base_pay": 74450,
+   "comp": 84900.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    80000.0,
+    110000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 108000.0,
+   "reach": 0.11,
+   "flags": [
+    "Asks for 1+ years' experience (banking, finance / controllers, markets, treasury, research…) - audit doesn't count here",
+    "Asks for a degree - you'd need them to accept AAT L4 + experience",
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [
+    "Asks for year-end - core to your 2 yrs of audit"
+   ],
+   "match": 6015,
+   "reach_aca": 0.22,
+   "flags_aca": [
+    "Asks for 1+ years' experience (banking, finance / controllers, markets, treasury, research…) - audit doesn't count here",
+    "Asks for a degree - many firms accept ACA instead, but check",
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [
+    "Asks for year-end - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 11504
   },
   {
    "source": "greenhouse",
@@ -19363,6 +19470,54 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
+   "title": "Assistant Director, M&A People",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837",
+   "posted": "2026-11-18",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 18-Nov-2026 Req # 25837 Job description Connect to your Industry Join the UK’s leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Connect to your opportunity As part of our growing M&A People team you will work closely with clients to help them deliver their People strategy through the M&A lifecycle.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.06,
+   "flags": [],
+   "pros": [
+    "Asks for audit - core to your 2 yrs of audit"
+   ],
+   "match": 5676,
+   "reach_aca": 0.16,
+   "flags_aca": [],
+   "pros_aca": [
+    "Asks for audit - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 14191
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
    "title": "Manager, Business Services, Lead Advisory, Mergers and Acquisitions",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Business-Services-Lead-Advisory-Mergers-and-Acquisitions/24440",
@@ -19388,54 +19543,6 @@
    ],
    "workplace_type": "hybrid",
    "summary": "As a Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.06,
-   "flags": [],
-   "pros": [
-    "Asks for audit - core to your 2 yrs of audit"
-   ],
-   "match": 5676,
-   "reach_aca": 0.16,
-   "flags_aca": [],
-   "pros_aca": [
-    "Asks for audit - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 14191
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
-   "title": "Assistant Director, M&A People",
-   "location": "London, Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Assistant-Director-M-A-People/25837",
-   "posted": "2026-11-18",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 18-Nov-2026 Req # 25837 Job description Connect to your Industry Join the UK’s leading M&A services business. The strength and depth o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "Connect to your opportunity As part of our growing M&A People team you will work closely with clients to help them deliver their People strategy through the M&A lifecycle.",
    "currency": "GBP",
    "base_pay": null,
    "comp": 85000,
@@ -19911,61 +20018,8 @@
     "Asks for accounting experience - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 5670
-  },
-  {
-   "source": "radancy",
-   "company": "BDO UK",
-   "category": "mid_tier",
-   "title": "Assistant Manager - Internal Audit",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bdo.co.uk/job/london/assistant-manager-internal-audit/1469/46127417216",
-   "posted": "",
-   "department": "",
-   "description": "Succeed by shaping what matters We’re BDO, one of the UK’s largest accountancy and business advisory organisations, helping ambitious businesses, their owners and management teams navigate a changing world. With circa 8,500 people across the UK and Ireland, backed by a global net",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "BDO UK",
-   "category_label": "Mid-tier advisory",
-   "level": "mid",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.55,
-   "tracks": [
-    "ACA stepping stone",
-    "Finance / accounting",
-    "Investing",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "Our expertise spans internal audit, actuarial and prudential advice, economic crime, regulatory compliance, governance, risk management, accounting advisory, financial modelling and quantitative solutions.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.16,
-   "flags": [
-    "Wants an established client book / industry relationships - you'd be building these from scratch"
-   ],
-   "pros": [
-    "Asks for assurance, internal control, accounting - core to your 2 yrs of audit"
-   ],
-   "match": 5669,
-   "reach_aca": 0.16,
-   "flags_aca": [
-    "Wants an established client book / industry relationships - you'd be building these from scratch"
-   ],
-   "pros_aca": [
-    "Asks for assurance, internal control, accounting - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 5669
+   "match_aca": 5670,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -20120,7 +20174,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 12576
+   "match_aca": 12576,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "successfactors",
@@ -20337,7 +20392,7 @@
    "title": "Fixed Income Division, Securitized Products Trading Strat, Vice President (London)",
    "location": "London, United Kingdom",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Fixed-Income-Division--EU-SPG-Strategist--Vice-President--London-_JR047160",
-   "posted": "2026-12-04",
+   "posted": "2026-12-03",
    "department": "",
    "description": "",
    "salary_min": null,
@@ -20377,59 +20432,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 13260,
-   "stale_since": "2026-12-15"
-  },
-  {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Quantitative Analyst Linear Rates, Associate Vice President",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Quantitative-Analyst-Linear-Rates--Associate-Vice-President_261010126",
-   "posted": "2026-12-08",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading",
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.02,
-   "flags": [
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 5304,
-   "reach_aca": 0.05,
-   "flags_aca": [
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 13260,
-   "stale_since": "2026-12-12"
+   "match_aca": 13260
   },
   {
    "source": "workable",
@@ -20480,59 +20483,6 @@
     "Asks for financial statements, accounting background - core to ACA + about 4 yrs of audit"
    ],
    "match_aca": 13118
-  },
-  {
-   "source": "greenhouse",
-   "company": "Ebury",
-   "category": "fintech",
-   "title": "FX Sales Associate",
-   "location": "London",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5040328101",
-   "posted": "2026-12-01",
-   "department": "Sales",
-   "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Ebury",
-   "category_label": "Fintech / broker",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "office",
-   "summary": "Business Developer / FX Sales Associate Ebury London Victoria - Office based (5 days per week) Launch Your FinTech Career as a Graduate Business Developer / FX Sales Associate at Ebury in our dynamic London…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 80000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.07,
-   "flags": [
-    "Student / recent-graduate only",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 5238,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Student / recent-graduate only",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros_aca": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 5238
   },
   {
    "source": "greenhouse",
@@ -20858,7 +20808,8 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 16069
+   "match_aca": 16069,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -20867,7 +20818,7 @@
    "title": "Investment Banking Analyst, Services & Industrials",
    "location": "London, England",
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5327536007",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "department": "400 Investment Banking",
    "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership. As an Investment Banking Analyst within William Blair’s Services & Industrials team, you’ll have the opportunity to work on a diverse range of M&A and capita",
    "salary_min": null,
@@ -21454,68 +21405,8 @@
     "Asks for control framework - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 15506
-  },
-  {
-   "source": "greenhouse",
-   "company": "Teneo",
-   "category": "mid_tier",
-   "title": "Senior Consultant, Management Consulting",
-   "location": "Boston, Massachusetts; Chicago, United States; New York, United States; San Francisco, United States; Washington, District of Columbia, United States",
-   "url": "https://www.teneo.com/careers/open-positions/7522523003?gh_jid=7522523003",
-   "posted": "2026-11-20",
-   "department": "Management Consulting US - Core",
-   "description": "Overview of Teneo Teneo is the global CEO advisory firm. We partner with our clients globally to do great things for a better future. Drawing upon our global team and expansive network of senior advisors, we provide advisory services across our five business segments on a stand-a",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Teneo",
-   "category_label": "Mid-tier advisory",
-   "level": "mid",
-   "function": "other",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "As a Senior Consultant, you will play a key role in delivering strategic, data-driven solutions for clients. Working closely with clients, senior leaders, and project teams, you will help solve complex…",
-   "currency": "USD",
-   "base_pay": 141846,
-   "comp": 144700.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    167000.0,
-    195000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 185000.0,
-   "reach": 0.05,
-   "flags": [
-    "Asks for 3+ years' experience (consulting experience, including experience managing…) - audit only partly counts here",
-    "Asks for a degree - you'd need them to accept AAT L4 + experience",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
-   ],
-   "match": 4853,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Asks for 3+ years' experience (consulting experience, including experience managing…) - audit only partly counts here",
-    "Asks for a degree - many firms accept ACA instead, but check",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
-   ],
-   "match_aca": 18561
+   "match_aca": 15506,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "workday",
@@ -21966,7 +21857,8 @@
     "Usually for current university students"
    ],
    "pros_aca": [],
-   "match_aca": 4800
+   "match_aca": 4800,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -22039,7 +21931,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services professional (level 6)",
-    "closes": "Closes in 13 days (Tuesday 29 December 2026)",
+    "closes": "Closes in 12 days (Tuesday 29 December 2026)",
     "start": "1 April 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -22438,7 +22330,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 14625
+   "match_aca": 14625,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -23058,7 +22951,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 27 days (Tuesday 12 January 2027)",
+    "closes": "Closes in 26 days (Tuesday 12 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -23194,7 +23087,57 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 10237
+   "match_aca": 10237,
+   "stale_since": "2026-12-16"
+  },
+  {
+   "source": "workday",
+   "company": "Morgan Stanley",
+   "category": "bulge_bracket",
+   "title": "Investment Banking Division - Vice President, Industrials (London)",
+   "location": "London, United Kingdom",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/London-United-Kingdom/Investment-Banking-Division---Industrials----Vice-President---London_JR044179",
+   "posted": "2026-12-01",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Morgan Stanley",
+   "category_label": "Investment bank",
+   "level": "intern",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 60000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.07,
+   "flags": [
+    "Usually for current university students",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 4080,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Usually for current university students",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 4080
   },
   {
    "source": "smartrecruiters",
@@ -23435,7 +23378,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 31 days (Saturday 16 January 2027)",
+    "closes": "Closes in 30 days (Saturday 16 January 2027)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -23846,7 +23789,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 10 days (Saturday 26 December 2026)",
+    "closes": "Closes in 9 days (Saturday 26 December 2026)",
     "start": "1 August 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -24678,7 +24621,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 7440
+   "match_aca": 7440,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -25045,7 +24989,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 8775
+   "match_aca": 8775,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -25380,7 +25325,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy or taxation professional (level 7)",
-    "closes": "Closes in 26 days (Monday 11 January 2027)",
+    "closes": "Closes in 25 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25431,7 +25376,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy or taxation professional (level 7)",
-    "closes": "Closes in 26 days (Monday 11 January 2027)",
+    "closes": "Closes in 25 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25700,7 +25645,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 23 days (Friday 8 January 2027)",
+    "closes": "Closes in 22 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25963,7 +25908,7 @@
    "workplace": null,
    "extra": {
     "course": "Paraplanner and financial planner (level 4)",
-    "closes": "Closes in 2 days (Friday 18 December 2026 at 11:59pm)",
+    "closes": "Closes tomorrow (Friday 18 December 2026 at 11:59pm)",
     "start": "1 February 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26017,7 +25962,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 11 days (Sunday 27 December 2026 at 11:59pm)",
+    "closes": "Closes in 10 days (Sunday 27 December 2026 at 11:59pm)",
     "start": "28 December 2026"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26056,11 +26001,11 @@
   },
   {
    "source": "oracle",
-   "company": "Lazard",
+   "company": "Lazard (students)",
    "category": "boutique",
    "title": "Compliance Associate",
    "location": "London, United Kingdom",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6544",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6544",
    "posted": "2026-09-04",
    "department": "",
    "description": "Lazard is one of the world’s preeminent financial advisory and asset management firms. Our people and culture make the difference . While global in presence and reach, ours is a close, collaborative community of just over 3,000 professionals. Lazard is a place of continuous knowl",
@@ -26070,7 +26015,7 @@
    "salary_text": "",
    "workplace": "ora_on_site",
    "extra": {},
-   "src": "Lazard",
+   "src": "Lazard (students)",
    "category_label": "IB boutique / advisory",
    "level": "mid",
    "function": "back",
@@ -26113,11 +26058,11 @@
   },
   {
    "source": "oracle",
-   "company": "Lazard (students)",
+   "company": "Lazard",
    "category": "boutique",
    "title": "Compliance Associate",
    "location": "London, United Kingdom",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6544",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6544",
    "posted": "2026-09-04",
    "department": "",
    "description": "Lazard is one of the world’s preeminent financial advisory and asset management firms. Our people and culture make the difference . While global in presence and reach, ours is a close, collaborative community of just over 3,000 professionals. Lazard is a place of continuous knowl",
@@ -26127,7 +26072,7 @@
    "salary_text": "",
    "workplace": "ora_on_site",
    "extra": {},
-   "src": "Lazard (students)",
+   "src": "Lazard",
    "category_label": "IB boutique / advisory",
    "level": "mid",
    "function": "back",
@@ -26225,55 +26170,6 @@
    "match_aca": 4609
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Operational Risk Data Governance Lead Analyst - Vice President",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Operational-Risk-Data-Governance-Lead-Analyst---Vice-President_261013315-1",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting",
-    "Ops / risk"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 121600.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 3177,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 7943,
-   "stale_since": "2026-12-12"
-  },
-  {
    "source": "eightfold",
    "company": "Millennium",
    "category": "hedge_fund",
@@ -26329,61 +26225,6 @@
     "Excel-heavy - your strongest tool"
    ],
    "match_aca": 8997
-  },
-  {
-   "source": "eightfold",
-   "company": "HSBC",
-   "category": "bulge_bracket",
-   "title": "Vice President, Early Stage Banking (12 month fixed term contract)",
-   "location": "London, United Kingdom",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612719919",
-   "posted": "2026-11-30",
-   "department": "Commercial Banking",
-   "description": "Who is HSBC Innovation Banking? HSBC Innovation Banking is the power behind the UK’s forward-thinkers, future-makers, and leap-takers, helping them ignite the bold ideas that reshape our world. We offer flexible banking solutions for start-ups, scale-ups, growth businesses, inves",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": "onsite",
-   "extra": {},
-   "src": "HSBC",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.5,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services",
-    "Private equity"
-   ],
-   "workplace_type": "office",
-   "summary": "The value you’ll add: The HSBC Innovation Banking Early-Stage Business practice has rapidly grown in recent years and to support this growth we are looking for a Vice President, Relationship Manager to join…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 143000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.04,
-   "flags": [
-    "Wants direct experience in a commercial business development role, working with… - audit doesn't cover this"
-   ],
-   "pros": [
-    "Open to part-qualified candidates (\"working towards\") - you are, with AAT L4 and ACA under way",
-    "Asks for due diligence - core to your 2 yrs of audit"
-   ],
-   "match": 3140,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Wants direct experience in a commercial business development role, working with… - audit doesn't cover this"
-   ],
-   "pros_aca": [
-    "Takes part-qualified or qualified accountants - ACA ticks this",
-    "Asks for due diligence - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 6827
   },
   {
    "source": "greenhouse",
@@ -26461,7 +26302,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 15 days (Thursday 31 December 2026 at 11:59pm)",
+    "closes": "Closes in 14 days (Thursday 31 December 2026 at 11:59pm)",
     "start": "1 March 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26839,7 +26680,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 26 days (Monday 11 January 2027)",
+    "closes": "Closes in 25 days (Monday 11 January 2027)",
     "start": "6 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26923,7 +26764,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 4921
+   "match_aca": 4921,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "smartrecruiters",
@@ -27086,6 +26928,60 @@
   },
   {
    "source": "gov.uk apprenticeships",
+   "company": "BLUEFOX ACCOUNTING LIMITED",
+   "category": "other",
+   "title": "Apprentice Accounts Assistant",
+   "location": "OLDHAM (OL2 8NY)",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068748",
+   "posted": "2026-12-17",
+   "department": "Apprenticeship",
+   "description": "Apprenticeship. Training course: Accounts or finance assistant (level 2).",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "£18,500 a year",
+   "workplace": null,
+   "extra": {
+    "course": "Accounts or finance assistant (level 2)",
+    "closes": "Closes in 29 days (Friday 15 January 2027 at 11:59pm)",
+    "start": "25 January 2027"
+   },
+   "src": "Find an apprenticeship (GOV.UK)",
+   "category_label": "Other employer",
+   "level": "apprentice",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": 18500,
+   "comp": 18500.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    18500.0,
+    18500.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": null,
+   "reach": 0.3,
+   "flags": [
+    "Level 2 - at or below a level you already hold"
+   ],
+   "pros": [],
+   "match": 2821,
+   "reach_aca": 0.21,
+   "flags_aca": [
+    "Apprenticeship - you'd already hold a higher qualification"
+   ],
+   "pros_aca": [],
+   "match_aca": 2015
+  },
+  {
+   "source": "gov.uk apprenticeships",
    "company": "ST.JAMES'S PLACE MANAGEMENT SERVICES LIMITED",
    "category": "other",
    "title": "Client Operations Apprentice",
@@ -27101,7 +26997,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 23 days (Friday 8 January 2027)",
+    "closes": "Closes in 22 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -27204,7 +27100,7 @@
    "workplace": null,
    "extra": {
     "course": "Business administrator (level 3)",
-    "closes": "Closes tomorrow (Thursday 17 December 2026 at 11:59pm)",
+    "closes": "Closes today at 11:59pm",
     "start": "4 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -27547,7 +27443,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 6581
+   "match_aca": 6581,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "greenhouse",
@@ -27608,55 +27505,6 @@
    "match_aca": 6572
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Risk Control Testing Lead Analyst - VP",
-   "location": "Belfast  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Quality-Assurance--Monitoring---Testing-Lead-Analyst---C13---BELFAST_26985302-1",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "back",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting",
-    "Ops / risk"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 99400.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 2599,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 6498,
-   "stale_since": "2026-12-12"
-  },
-  {
    "source": "gov.uk apprenticeships",
    "company": "TaxAssist - Hertford",
    "category": "other",
@@ -27673,7 +27521,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 2 days (Friday 18 December 2026)",
+    "closes": "Closes tomorrow (Friday 18 December 2026)",
     "start": "4 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -27920,6 +27768,53 @@
   },
   {
    "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Market Operations Transformation Lead",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Market-Operations-Transformation-Lead_261009097",
+   "posted": "2026-12-16",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.22,
+   "tracks": [
+    "Ops / risk"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 117000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.05,
+   "flags": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 2476,
+   "reach_aca": 0.13,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 6191
+  },
+  {
+   "source": "workday",
    "company": "MUFG",
    "category": "bulge_bracket",
    "title": "EMEA Operations First Line Risk & Control (FLRC) Vice President",
@@ -28075,6 +27970,65 @@
    "match_aca": 9833
   },
   {
+   "source": "oleeo",
+   "company": "Jefferies",
+   "category": "bulge_bracket",
+   "title": "2027 Private Credit Investment Analyst Programme - London",
+   "location": "London",
+   "url": "https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/1949-2027-Private-Credit-Investment-Analyst-Programme-London/en-GB",
+   "posted": "2026-08-31",
+   "department": "",
+   "description": "Please note you can only make one application per recruitment season; duplicate profiles cannot be considered. Recruitment Timelines Start Date: We are looking for a July/August 2027 start. You will be based in our London office. Deadline: Applications for this opportunity will c",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Jefferies",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investing",
+    "Private equity",
+    "Finance / accounting",
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "This opportunity sits within the private credit (direct lending) business – Jefferies Credit Partners. What you can expect Investment Related Responsibilities Broad generalist role with exposure to deal flow…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 100000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.02,
+   "flags": [
+    "Needs fluent French",
+    "Graduate programme - usually needs a degree",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [
+    "Asks for accounting, due diligence - core to your 2 yrs of audit"
+   ],
+   "match": 2455,
+   "reach_aca": 0.04,
+   "flags_aca": [
+    "Needs fluent French",
+    "Graduate programme - usually needs a degree, though ACA may count",
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [
+    "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 4092
+  },
+  {
    "source": "kpmg",
    "company": "KPMG UK",
    "category": "big4",
@@ -28178,6 +28132,55 @@
     "Asks for audit - core to ACA + about 4 yrs of audit"
    ],
    "match_aca": 15339
+  },
+  {
+   "source": "kpmg",
+   "company": "KPMG UK",
+   "category": "big4",
+   "title": "MPA - Procurement & Commercial - Associate Director",
+   "location": "Birmingham, London & Other locations",
+   "url": "https://www.kpmgcareers.co.uk/Vacancies/mpaprocurementcommercialassociatedirector/109972",
+   "posted": "",
+   "department": "Advisory / Infrastructure Advisory Group",
+   "description": "Senior Manager Help shape the delivery of major UK infrastructure and construction programmes as an Associate Director in KPMG’s Major Projects Advisory team. Advise senior decision-makers on procurement, commercial and supply chain challenges across asset-intensive sectors. Lead",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {
+    "level": "Senior Manager"
+   },
+   "src": "KPMG UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Advise senior decision-makers on procurement, commercial and supply chain challenges across asset-intensive sectors. Lead complex engagements, develop multidisciplinary teams and influence outcomes on…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [],
+   "match": 2391,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [],
+   "match_aca": 5977
   },
   {
    "source": "kpmg",
@@ -28645,7 +28648,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 30 days (Friday 15 January 2027 at 11:59pm)",
+    "closes": "Closes in 29 days (Friday 15 January 2027 at 11:59pm)",
     "start": "17 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -28784,7 +28787,8 @@
     "Quant role: usually needs a maths / physics / CS degree"
    ],
    "pros_aca": [],
-   "match_aca": 9945
+   "match_aca": 9945,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "oracle",
@@ -28834,7 +28838,8 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 5850
+   "match_aca": 5850,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "radancy",
@@ -28906,7 +28911,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes tomorrow (Thursday 17 December 2026)",
+    "closes": "Closes today",
     "start": "18 December 2026"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -29449,7 +29454,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy or taxation professional (level 7)",
-    "closes": "Closes in 26 days (Monday 11 January 2027)",
+    "closes": "Closes in 25 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -29701,7 +29706,8 @@
     "Asks for sox, accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 12488
+   "match_aca": 12488,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "radancy",
@@ -30074,56 +30080,6 @@
     "Excel-heavy - your strongest tool"
    ],
    "match_aca": 4177
-  },
-  {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Senior Low Latency eTrading -VP",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Senior-Low-Latency-eTrading--VP_261015373",
-   "posted": "2026-12-09",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.01,
-   "flags": [
-    "Asks for several years' experience (senior role, no years stated) - audit doesn't count here",
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 1989,
-   "reach_aca": 0.02,
-   "flags_aca": [
-    "Asks for several years' experience (senior role, no years stated) - audit doesn't count here",
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 4972,
-   "stale_since": "2026-12-12"
   },
   {
    "source": "kpmg",
@@ -30955,7 +30911,8 @@
    "pros_aca": [
     "Wants a qualified accountant - ACA ticks this"
    ],
-   "match_aca": 44850
+   "match_aca": 44850,
+   "stale_since": "2026-12-16"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -31439,57 +31396,214 @@
    "match_aca": 7172
   },
   {
-   "source": "successfactors",
-   "company": "EY",
+   "source": "avature",
+   "company": "Deloitte UK",
    "category": "big4",
-   "title": "Senior Manager - Private Capital, Indirect Tax - London",
-   "location": "London, United Kingdom, SE1 2AF",
-   "url": "https://careers.ey.com/ey/job/London-Senior-Manager-Private-Capital%2C-Indirect-Tax-London-SE1-2AF/1446372833/",
-   "posted": "",
-   "department": "",
-   "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. The opportunity EY Tax is a market leader, renow",
+   "title": "Manager, Investment Management Reporting",
+   "location": "Glasgow, London",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Investment-Management-Reporting/19280",
+   "posted": "2026-07-10",
+   "department": "Tax & Legal",
+   "description": "article__content__view\"> Location Glasgow, London Business Line Tax & Legal Job Type Permanent / FTC Date published 10-Jul-2026 Req # 19280 Job description Connect to your Industry Our Financial Investors business comprises a dedicated team of 650 professionals, renowned for thei",
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "salary_text": "",
    "workplace": null,
    "extra": {},
-   "src": "EY",
+   "src": "Deloitte UK",
    "category_label": "Big 4",
    "level": "senior",
-   "function": "front",
+   "function": "back",
    "region": "UK",
    "interest": 1.0,
    "tracks": [
-    "Private equity",
-    "Finance / accounting",
+    "Investing",
+    "Trading",
     "Corporate finance / IB"
    ],
-   "workplace_type": "unknown",
-   "summary": "You will work collaboratively across the broader EY network and particularly closely with your other tax colleagues in the London Private Capital sector.",
+   "workplace_type": "hybrid",
+   "summary": "Deloitte's Investment Management Reporting Group already consists of a team of 35 well-established tax specialists who work exclusively with investment managers.",
    "currency": "GBP",
    "base_pay": null,
-   "comp": 85000,
+   "comp": 78200.0,
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
    "comp_usd": null,
    "reach": 0.02,
    "flags": [
-    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here"
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
    ],
    "pros": [
-    "Asks for assurance, accountancy - core to your 2 yrs of audit"
+    "Asks for audit, accountancy - core to your 2 yrs of audit"
    ],
-   "match": 1683,
-   "reach_aca": 0.1,
+   "match": 1641,
+   "reach_aca": 0.05,
    "flags_aca": [
-    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here"
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
    ],
    "pros_aca": [
-    "Asks for assurance, accountancy - core to ACA + about 4 yrs of audit"
+    "Asks for audit, accountancy - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 8415
+   "match_aca": 4103
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Associate Director, Investment Management & Reporting, Tax Advisory Team",
+   "location": "London",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Associate-Director-Investment-Management-Reporting-Tax-Advisory-Team/22666",
+   "posted": "2026-07-10",
+   "department": "Tax & Legal",
+   "description": "article__content__view\"> Location London Business Line Tax & Legal Job Type Permanent / FTC Date published 10-Jul-2026 Req # 22666 Job description Connect to your Industry The Financial Investors Group at Deloitte is offering an exciting opportunity to work in one of the fastest ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "back",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Investing",
+    "Corporate finance / IB",
+    "Finance / accounting",
+    "Trading"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Deloitte's Institutional Investor Tax Advisory Team already consists of 25 well-established tax specialists who work with institutional investors and investment managers.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 78200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.02,
+   "flags": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
+   ],
+   "pros": [
+    "Values an accounting qualification - you have AAT L4, ACA under way",
+    "Asks for audit, accounting - core to your 2 yrs of audit"
+   ],
+   "match": 1641,
+   "reach_aca": 0.05,
+   "flags_aca": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
+   ],
+   "pros_aca": [
+    "Values an accounting qualification - ACA ticks this",
+    "Asks for audit, accounting - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 4103
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "GBM Public, FICCS Commodities Strats, Associate/Vice President, London",
+   "location": "London, United Kingdom",
+   "url": "https://higher.gs.com/roles/185654_GS_MID_CAREER",
+   "posted": "",
+   "department": "Global Banking & Markets / Quantitative Engineering",
+   "description": "Corporate title: Vice President. What We Do At Goldman Sachs, quantitative strategists are the cutting edge of our businesses, solving real-world problems through a variety of analytical methods. Working in close collaboration with traders and sales, strats' invaluable quantitati",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Within our Global Banking & Markets business, Commodities Strats sit on trading floors and provide value for both internal & external clients through cutting-edge models, predictive analytics, and high-quality…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.01,
+   "flags": [
+    "Needs you to write code (Python/SQL) - you'd need to learn it first",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree"
+   ],
+   "pros": [],
+   "match": 1638,
+   "reach_aca": 0.02,
+   "flags_aca": [
+    "Needs you to write code (Python/SQL) - you'd need to learn it first",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree"
+   ],
+   "pros_aca": [],
+   "match_aca": 4095
+  },
+  {
+   "source": "kpmg",
+   "company": "KPMG UK",
+   "category": "big4",
+   "title": "Tax Compliance Manager - Family Office & Private Client",
+   "location": "Birmingham, Bristol & Other locations",
+   "url": "https://www.kpmgcareers.co.uk/Vacancies/taxcompliancemanagerfamilyofficeprivateclient/109268",
+   "posted": "",
+   "department": "Tax & Law / Private Client",
+   "description": "Manager Join KPMG’s Family Office & Private Client Compliance team as a Manager, supporting high-net-worth individuals, trusts, estates and partnerships with complex personal tax matters. Based in Bristol, Leeds, Birmingham or Glasgow with hybrid working, you’ll own client relati",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {
+    "level": "Manager"
+   },
+   "src": "KPMG UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting",
+    "Ops / risk"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Manager Join KPMG’s Family Office & Private Client Compliance team as a Manager, supporting high-net-worth individuals, trusts, estates and partnerships with complex personal tax matters.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 66500.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [],
+   "match": 1625,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [],
+   "match_aca": 4062
   },
   {
    "source": "successfactors",
@@ -31824,7 +31938,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 15 days (Thursday 31 December 2026)",
+    "closes": "Closes in 14 days (Thursday 31 December 2026)",
     "start": "1 February 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -32372,7 +32486,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 2 days (Friday 18 December 2026)",
+    "closes": "Closes tomorrow (Friday 18 December 2026)",
     "start": "1 February 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -32408,61 +32522,6 @@
    ],
    "pros_aca": [],
    "match_aca": 849
-  },
-  {
-   "source": "rothschild",
-   "company": "Rothschild & Co",
-   "category": "boutique",
-   "title": "Research Analyst (ACA/ACCA Qualified or Metals & Mining experience required)",
-   "location": "United Kingdom, London",
-   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/research-analyst-metals--mining/",
-   "posted": "",
-   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
-   "description": "Search vacancies for experienced professionals Filter by Filter by Close Division Global Advisory Five Arrows Wealth and Asset Management Support Functions Country France Germany Guernsey Italy Luxembourg Spain Switzerland United Kingdom United States of America Monaco Singapore ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Rothschild & Co",
-   "category_label": "IB boutique / advisory",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investing",
-    "ACA stepping stone",
-    "Finance / accounting",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Search vacancies for experienced professionals Filter by Filter by Close Division Global Advisory Five Arrows Wealth and Asset Management Support Functions Country France Germany Guernsey Italy Luxembourg…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 105000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.01,
-   "flags": [
-    "Needs fluent Greek",
-    "Needs a qualified accountant - you're part-way through ACA, not qualified yet",
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros": [],
-   "match": 1172,
-   "reach_aca": 0.09,
-   "flags_aca": [
-    "Needs fluent Greek",
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros_aca": [
-    "Wants a qualified accountant - ACA ticks this"
-   ],
-   "match_aca": 8984
   },
   {
    "source": "kpmg",
@@ -32628,6 +32687,60 @@
     "Excel-heavy - your strongest tool"
    ],
    "match_aca": 5686
+  },
+  {
+   "source": "gov.uk apprenticeships",
+   "company": "Oscar Ip and Co. Chartered Accountants",
+   "category": "other",
+   "title": "AAT Apprentice Accountant",
+   "location": "Liverpool (L1 5BL)",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068922",
+   "posted": "2026-12-17",
+   "department": "Apprenticeship",
+   "description": "Apprenticeship. Training course: Assistant accountant (level 3).",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "£14,560 a year",
+   "workplace": null,
+   "extra": {
+    "course": "Assistant accountant (level 3)",
+    "closes": "Closes in 18 days (Monday 4 January 2027)",
+    "start": "25 January 2027"
+   },
+   "src": "Find an apprenticeship (GOV.UK)",
+   "category_label": "Other employer",
+   "level": "apprentice",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": 14560,
+   "comp": 14600.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    14600.0,
+    14600.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": null,
+   "reach": 0.15,
+   "flags": [
+    "Level 3 - at or below a level you already hold"
+   ],
+   "pros": [],
+   "match": 1110,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Apprenticeship - you'd already hold a higher qualification"
+   ],
+   "pros_aca": [],
+   "match_aca": 793
   },
   {
    "source": "radancy",
@@ -33375,9 +33488,9 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London",
    "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-London-SE1-2AF/1446348333/",
    "posted": "",
    "department": "",
    "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
@@ -33427,9 +33540,9 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Manager - London/Regions",
    "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-London-SE1-2AF/1446348333/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Manager-LondonRegions-SE1-2AF/1446348233/",
    "posted": "",
    "department": "",
    "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
@@ -34132,6 +34245,60 @@
    "match_aca": 4279
   },
   {
+   "source": "radancy",
+   "company": "BDO UK",
+   "category": "mid_tier",
+   "title": "Audit Manager - USA Team",
+   "location": "London, United Kingdom",
+   "url": "https://careers.bdo.co.uk/job/london/audit-manager-usa-team/1469/19720094080",
+   "posted": "",
+   "department": "",
+   "description": "Succeed by shaping what matters We’re BDO, one of the UK’s largest accountancy and business advisory organisations, helping ambitious businesses, their owners and management teams navigate a changing world. With circa 8,500 people across the UK and Ireland, backed by a global net",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "BDO UK",
+   "category_label": "Mid-tier advisory",
+   "level": "senior",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Finance / accounting",
+    "ACA stepping stone"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "As an Audit Manager in the USA team, you’ll take responsibility for the planning, execution and finalisation of all areas of the audit assignment for review, your own portfolio of audited entities and the…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 75000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.01,
+   "flags": [
+    "Wants direct experience in managing people - audit only partly covers this",
+    "Needs a qualified accountant - you're part-way through ACA, not qualified yet"
+   ],
+   "pros": [
+    "Asks for audit, financial reporting, controls testing - core to your 2 yrs of audit"
+   ],
+   "match": 386,
+   "reach_aca": 0.15,
+   "flags_aca": [
+    "Wants direct experience in managing people - audit only partly covers this"
+   ],
+   "pros_aca": [
+    "Wants a qualified accountant - ACA ticks this",
+    "Asks for audit, financial reporting, controls testing - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 7393
+  },
+  {
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
@@ -34352,9 +34519,9 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
    "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
    "posted": "",
    "department": "",
    "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
@@ -34409,9 +34576,9 @@
    "source": "successfactors",
    "company": "EY",
    "category": "big4",
-   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London",
+   "title": "Assurance - Transaction Forensics - Sale & Purchase Agreements - Senior Manager - London/Regions",
    "location": "London, United Kingdom, SE1 2AF +3 more…",
-   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-London-SE1-2AF/1443326833/",
+   "url": "https://careers.ey.com/ey/job/London-Assurance-Transaction-Forensics-Sale-&amp;-Purchase-Agreements-Senior-Manager-LondonRegions-SE1-2AF/1443326733/",
    "posted": "",
    "department": "",
    "description": "At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world. UKI Assurance - Transaction Forensics - Sales & ",
