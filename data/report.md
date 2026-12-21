@@ -1,24 +1,24 @@
-# Best live UK and US roles for you - 2026-12-20 12:35 UTC
+# Best live UK and US roles for you - 2026-12-21 15:41 UTC
 
-2815 UK and US vacancies scanned from 49 sources; 631 kept after filtering for your target areas.
+2793 UK and US vacancies scanned from 47 sources; 631 kept after filtering for your target areas.
 
 Match = pay x how reachable it is for you now x fit with your interests x work-from-home bonus. Reach after ACA is the same score once you are ACA-qualified. US pay is converted at $1 = £0.781 (ECB rate 2026-12-18).
 
 | # | Role | Employer | Where | Pay | Level | WFH | Reach now | Reach after ACA | Match |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | [Strategy and Product Specialist](https://www.janestreet.com/join-jane-street/apply/8056116002?gh_jid=8056116002) | Jane Street | New York, New York, Unit | £271k ($346k) | mid | unknown | 27% | 30% | £46k |
-| 2 | [Associate, Capital Advisory](http://www.lincolninternational.com/greenhouse/?gh_jid=8417648) | Lincoln International | Chicago, IL | £219k ($280k) | mid | hybrid | 19% | 21% | £44k |
-| 3 | [Associate, Capital Advisory](http://www.lincolninternational.com/greenhouse/?gh_jid=8417879) | Lincoln International | Los Angeles, CA | £219k ($280k) | mid | hybrid | 19% | 21% | £44k |
+| 2 | [Associate, Capital Advisory](http://www.lincolninternational.com/greenhouse/?gh_jid=8417879) | Lincoln International | Los Angeles, CA | £219k ($280k) | mid | hybrid | 19% | 21% | £44k |
+| 3 | [Associate, Capital Advisory](http://www.lincolninternational.com/greenhouse/?gh_jid=8417648) | Lincoln International | Chicago, IL | £219k ($280k) | mid | hybrid | 19% | 21% | £44k |
 | 4 | [Junior Associate – Chemicals Advisory](https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/3131-Junior-Associate-Chemicals-Advisory/en-GB) | Evercore | New York | £224k ($287k) | mid | office | 19% | 21% | £41k |
 | 5 | [Investment Banking - EMEA Leveraged Finance Mid-Cap - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795741) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 39% | 39% | £39k |
 | 6 | [Junior Commodities Fundamental Analyst](https://www.squarepoint-capital.com/open-opportunities?id=5929246&gh_jid=5929246) | Squarepoint Capital | Geneva, London, Paris, S | £110k est | entry | unknown | 34% | 34% | £38k |
 | 7 | [Investment Banking Associate / Consumer Retail](https://higher.gs.com/roles/188089_GS_MID_CAREER) | Goldman Sachs | New York, United States | £198k ($253k) | mid | unknown | 19% | 21% | £37k |
 | 8 | [Investment Banking Associate / Natural Resources - New York](https://higher.gs.com/roles/185920_GS_MID_CAREER) | Goldman Sachs | New York, United States | £198k ($253k) | mid | unknown | 19% | 21% | £37k |
-| 9 | [Investment Banking - EMEA Business Services - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817345) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
-| 10 | [Investment Banking - EMEA Real Estate - Analyst / Associate - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210616021) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
-| 11 | [Investment Banking – Central & Eastern Europe Coverage – Analyst – Lon](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775931) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
-| 12 | [Investment Banking - CEEMEA ECM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788858) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
-| 13 | [GBM Public, EM SSA Trading, Analyst/Associate, London](https://higher.gs.com/roles/159092_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £100k est | entry | unknown | 37% | 37% | £37k |
+| 9 | [GBM Public, EM SSA Trading, Analyst/Associate, London](https://higher.gs.com/roles/159092_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £100k est | entry | unknown | 37% | 37% | £37k |
+| 10 | [Investment Banking - EMEA Business Services - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817345) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 11 | [Investment Banking - EMEA Real Estate - Analyst / Associate - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210616021) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 12 | [Investment Banking – Central & Eastern Europe Coverage – Analyst – Lon](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775931) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 13 | [Investment Banking - CEEMEA ECM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788858) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
 | 14 | [Financial Resource Management Specialist](https://www.janestreet.com/join-jane-street/apply/8581625002?gh_jid=8581625002) | Jane Street | London, England, United  | £143k est | mid | unknown | 41% | 41% | £37k |
 | 15 | [Discovery Programme : Macro Analyst (On-Site Dublin or London)](https://careers.sig.com/jobs/13862) | Susquehanna (SIG) | London, United Kingdom | £94k est | entry | office | 62% | 62% | £35k |
 | 16 | [Financial Resource Management Specialist](https://www.janestreet.com/join-jane-street/apply/7921972002?gh_jid=7921972002) | Jane Street | New York, New York, Unit | £168k ($214k) | mid | unknown | 33% | 37% | £35k |
@@ -52,17 +52,17 @@ Match = pay x how reachable it is for you now x fit with your interests x work-f
 | 44 | [Trade Operations Analyst](https://job-boards.eu.greenhouse.io/mangroup/jobs/5034464101) | Man Group | Boston; Massachusetts | £84k ($108k) | entry | hybrid | 50% | 56% | £28k |
 | 45 | [Asset & Wealth Management, Client Solutions Group, Management & Strate](https://higher.gs.com/roles/184674_GS_EARLY_CAREER) | Goldman Sachs | New York, United States | £87k ($111k) | entry | unknown | 50% | 56% | £27k |
 | 46 | [Asset & Wealth Management, Alternatives Capital Formation – Hedge Fund](https://higher.gs.com/roles/186519_GS_EARLY_CAREER) | Goldman Sachs | New York, United States | £116k ($148k) | entry | unknown | 23% | 26% | £27k |
-| 47 | [Global Banking & Markets, Investment Banking, Classic, TMT, Associate,](https://higher.gs.com/roles/188367_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
-| 48 | [GBM Public, STS Trading, ANA/ASO, London](https://higher.gs.com/roles/175884_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
-| 49 | [Global Banking & Markets, Private, Investment Banking, Classic, Consum](https://higher.gs.com/roles/137769_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
-| 50 | [Junior Trading Analyst](https://careers.aqr.com/jobs?gh_jid=8156709&gh_jid=8156709) | AQR | Greenwich, CT | £176k ($225k) | entry | unknown | 15% | 28% | £26k |
-| 51 | [US Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8079147) | DRW | chicago | £387k ($495k) | mid | unknown | 7% | 8% | £26k |
-| 52 | [Internal Audit Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210757584) | J.P. Morgan | Jersey City, NJ, United  | £119k ($152k) est | mid | unknown | 33% | 47% | £26k |
-| 53 | [Trade Support / Execution Desk](https://careers.sig.com/jobs/11065) | Susquehanna (SIG) | Bala Cynwyd (Greater Phi | £105k ($134k) est | mid | unknown | 25% | 28% | £26k |
-| 54 | [Fundamental Research Analyst](https://www.janestreet.com/join-jane-street/apply/8347286002?gh_jid=8347286002) | Jane Street | New York, New York, Unit | £352k ($450k) | entry | unknown | 7% | 14% | £25k |
-| 55 | [Operations  - Listed Derivatives](https://mlp.eightfold.ai/careers/job/755959304484) | Millennium | London, United Kingdom | £68k est | mid | office | 38% | 38% | £25k |
-| 56 | [GBM - Public Dept-London-Associate-Listed Derivatives Client Service O](https://higher.gs.com/roles/187890_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £72k est | mid | unknown | 34% | 34% | £24k |
-| 57 | [Global Banking & Markets, Equities Sector Specialist, Analyst/Associat](https://higher.gs.com/roles/184966_GS_MID_CAREER) | Goldman Sachs | Dallas, United States | £101k ($130k) est | mid | unknown | 38% | 43% | £24k |
-| 58 | [Trade Support](https://careers.sig.com/jobs/12377) | Susquehanna (SIG) | Bala Cynwyd (Greater Phi | £105k ($134k) est | mid | unknown | 36% | 41% | £24k |
-| 59 | [Investment Banking – EMEA Financial Institutions Group (Insurance) – A](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808312) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 23% | 23% | £23k |
-| 60 | [Assistant Manager - Restructuring Advisory](https://jobs.smartrecruiters.com/frpadvisory/744000135760409) | FRP Advisory | London, England, United  | £52k est | mid | hybrid | 42% | 42% | £23k |
+| 47 | [Experienced Equity Research Associate or Senior Associate - Semiconduc](https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/3561-Experienced-Equity-Research-Associate-or-Senior-Associate-Semiconductors-Semiconductor-Equipment-Evercore-ISI/en-GB) | Evercore | New York | £159k ($203k) | mid | office | 18% | 23% | £27k |
+| 48 | [Global Banking & Markets, Investment Banking, Classic, TMT, Associate,](https://higher.gs.com/roles/188367_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
+| 49 | [GBM Public, STS Trading, ANA/ASO, London](https://higher.gs.com/roles/175884_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
+| 50 | [Global Banking & Markets, Private, Investment Banking, Classic, Consum](https://higher.gs.com/roles/137769_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £160k est | mid | unknown | 17% | 17% | £27k |
+| 51 | [Junior Trading Analyst](https://careers.aqr.com/jobs?gh_jid=8156709&gh_jid=8156709) | AQR | Greenwich, CT | £176k ($225k) | entry | unknown | 15% | 28% | £26k |
+| 52 | [US Equity Index Options Trader](https://job-boards.greenhouse.io/drweng/jobs/8079147) | DRW | chicago | £387k ($495k) | mid | unknown | 7% | 8% | £26k |
+| 53 | [Internal Audit Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210757584) | J.P. Morgan | Jersey City, NJ, United  | £119k ($152k) est | mid | unknown | 33% | 47% | £26k |
+| 54 | [Trade Support / Execution Desk](https://careers.sig.com/jobs/11065) | Susquehanna (SIG) | Bala Cynwyd (Greater Phi | £105k ($134k) est | mid | unknown | 25% | 28% | £26k |
+| 55 | [Fundamental Research Analyst](https://www.janestreet.com/join-jane-street/apply/8347286002?gh_jid=8347286002) | Jane Street | New York, New York, Unit | £352k ($450k) | entry | unknown | 7% | 14% | £25k |
+| 56 | [Operations  - Listed Derivatives](https://mlp.eightfold.ai/careers/job/755959304484) | Millennium | London, United Kingdom | £68k est | mid | office | 38% | 38% | £25k |
+| 57 | [GBM - Public Dept-London-Associate-Listed Derivatives Client Service O](https://higher.gs.com/roles/187890_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £72k est | mid | unknown | 34% | 34% | £24k |
+| 58 | [Global Banking & Markets, Equities Sector Specialist, Analyst/Associat](https://higher.gs.com/roles/184966_GS_MID_CAREER) | Goldman Sachs | Dallas, United States | £101k ($130k) est | mid | unknown | 38% | 43% | £24k |
+| 59 | [Trade Support](https://careers.sig.com/jobs/12377) | Susquehanna (SIG) | Bala Cynwyd (Greater Phi | £105k ($134k) est | mid | unknown | 36% | 41% | £24k |
+| 60 | [Investment Banking – EMEA Financial Institutions Group (Insurance) – A](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808312) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 23% | 23% | £23k |
