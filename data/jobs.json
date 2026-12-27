@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T13:23:40Z",
- "seconds": 562,
+ "generated_at": "2026-12-27T13:34:55Z",
+ "seconds": 508,
  "sources": [
   {
    "source": "AQR",
@@ -41,14 +41,15 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 2
   },
   {
    "source": "Barclays",
    "kind": "workday",
-   "ok": false,
-   "error": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
+   "ok": true,
+   "count": 5
   },
   {
    "source": "Blackstone",
@@ -83,8 +84,9 @@
   {
    "source": "Citi",
    "kind": "workday",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 11
   },
   {
    "source": "DRW",
@@ -139,7 +141,7 @@
    "source": "Find an apprenticeship (GOV.UK)",
    "kind": "faa",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "source": "Flow Traders",
@@ -175,7 +177,7 @@
    "source": "Goldman Sachs",
    "kind": "goldman",
    "ok": true,
-   "count": 424
+   "count": 425
   },
   {
    "source": "Grant Thornton UK",
@@ -228,9 +230,8 @@
   {
    "source": "J.P. Morgan",
    "kind": "oracle",
-   "ok": false,
-   "error": "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?on -> HTTP Error 302: Moved Temporarily",
-   "carried": 70
+   "ok": true,
+   "count": 337
   },
   {
    "source": "Jane Street",
@@ -308,25 +309,27 @@
    "source": "Millennium",
    "kind": "eightfold",
    "ok": true,
-   "count": 79
+   "count": 80
   },
   {
    "source": "Mizuho",
    "kind": "workday",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 1
   },
   {
    "source": "Monzo",
    "kind": "greenhouse",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "source": "Morgan Stanley",
    "kind": "workday",
-   "ok": true,
-   "count": 11
+   "ok": false,
+   "error": "https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 5
   },
   {
    "source": "Neuberger Berman",
@@ -380,7 +383,7 @@
    "source": "Rothschild & Co",
    "kind": "rothschild",
    "ok": true,
-   "count": 7
+   "count": 13
   },
   {
    "source": "Santander",
@@ -473,7 +476,7 @@
    "count": 5
   }
  ],
- "total_seen": 2444,
+ "total_seen": 2761,
  "usd_to_gbp": 0.7828,
  "fx_note": "ECB rate 2026-12-24",
  "jobs": [
@@ -534,8 +537,8 @@
    "company": "Lincoln International",
    "category": "boutique",
    "title": "Associate, Capital Advisory",
-   "location": "Chicago, IL",
-   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8417648",
+   "location": "Los Angeles, CA",
+   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8417879",
    "posted": "2026-11-30",
    "department": "Investment Banking, Capital Advisory Group",
    "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions adviso",
@@ -594,8 +597,8 @@
    "company": "Lincoln International",
    "category": "boutique",
    "title": "Associate, Capital Advisory",
-   "location": "Los Angeles, CA",
-   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8417879",
+   "location": "Chicago, IL",
+   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8417648",
    "posted": "2026-11-30",
    "department": "Investment Banking, Capital Advisory Group",
    "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions adviso",
@@ -745,7 +748,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 173000.0,
+   "comp_usd": 172000.0,
    "reach": 0.3,
    "flags": [
     "US role: AAT isn't known in the US - lean on your audit experience",
@@ -759,8 +762,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 45198,
-   "stale_since": "2026-12-23"
+   "match_aca": 45198
   },
   {
    "source": "oracle",
@@ -814,8 +816,7 @@
    "pros_aca": [
     "Asks for due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 39060,
-   "stale_since": "2026-12-23"
+   "match_aca": 39060
   },
   {
    "source": "greenhouse",
@@ -991,54 +992,6 @@
    "match_aca": 42130
   },
   {
-   "source": "goldman",
-   "company": "Goldman Sachs",
-   "category": "bulge_bracket",
-   "title": "GBM Public, EM SSA Trading, Analyst/Associate, London",
-   "location": "London, United Kingdom",
-   "url": "https://higher.gs.com/roles/159092_GS_MID_CAREER",
-   "posted": "",
-   "department": "Global Banking & Markets / Trading",
-   "description": "Corporate title: Analyst. BUSINESS SEGMENT AND ROLE OVERVIEW The desk is looking for a strong candidate (Analyst/Associate level) to join the team in a trading role with a diverse set of responsibilities and room for growth over time. The EM SSA Trading desk is involved in the pr",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Goldman Sachs",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading",
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "BUSINESS SEGMENT AND ROLE OVERVIEW The desk is looking for a strong candidate (Analyst/Associate level) to join the team in a trading role with a diverse set of responsibilities and room for growth over time.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 100000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.37,
-   "flags": [
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros": [],
-   "match": 37200,
-   "reach_aca": 0.37,
-   "flags_aca": [
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros_aca": [],
-   "match_aca": 37200
-  },
-  {
    "source": "oracle",
    "company": "J.P. Morgan",
    "category": "bulge_bracket",
@@ -1085,59 +1038,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 37200,
-   "stale_since": "2026-12-23"
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "Investment Banking - EMEA Real Estate - Analyst / Associate - London",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210616021",
-   "posted": "2026-11-10",
-   "department": "Associates / Program Analysts & Associate",
-   "description": "This is an exciting opportunity for someone who is highly motivated to work in a dynamic team and to contribute to our Investment Banking business. The J.P. Morgan EMEA Real Estate business has a leading position in the sector in terms of number of clients, transaction activity a",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Finance / accounting",
-    "Trading",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Morgan EMEA Real Estate business has a leading position in the sector in terms of number of clients, transaction activity and revenue market share and is looking for an Analyst to join the team.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 100000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.37,
-   "flags": [
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros": [],
-   "match": 37200,
-   "reach_aca": 0.37,
-   "flags_aca": [
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros_aca": [],
-   "match_aca": 37200,
-   "stale_since": "2026-12-23"
+   "match_aca": 37200
   },
   {
    "source": "oracle",
@@ -1190,8 +1091,55 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 37200,
-   "stale_since": "2026-12-23"
+   "match_aca": 37200
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "GBM Public, EM SSA Trading, Analyst/Associate, London",
+   "location": "London, United Kingdom",
+   "url": "https://higher.gs.com/roles/159092_GS_MID_CAREER",
+   "posted": "",
+   "department": "Global Banking & Markets / Trading",
+   "description": "Corporate title: Analyst. BUSINESS SEGMENT AND ROLE OVERVIEW The desk is looking for a strong candidate (Analyst/Associate level) to join the team in a trading role with a diverse set of responsibilities and room for growth over time. The EM SSA Trading desk is involved in the pr",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading",
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "BUSINESS SEGMENT AND ROLE OVERVIEW The desk is looking for a strong candidate (Analyst/Associate level) to join the team in a trading role with a diverse set of responsibilities and room for growth over time.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 100000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.37,
+   "flags": [
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros": [],
+   "match": 37200,
+   "reach_aca": 0.37,
+   "flags_aca": [
+    "Front-office analyst roles are fiercely competitive and often degree-screened"
+   ],
+   "pros_aca": [],
+   "match_aca": 37200
   },
   {
    "source": "greenhouse",
@@ -1783,7 +1731,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 30600
+   "match_aca": 30600,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -1832,7 +1781,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 30600
+   "match_aca": 30600,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -1881,7 +1831,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 30600
+   "match_aca": 30600,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -1930,7 +1881,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 30600
+   "match_aca": 30600,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -2540,8 +2492,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 27384,
-   "stale_since": "2026-12-23"
+   "match_aca": 27384
   },
   {
    "source": "greenhouse",
@@ -2919,7 +2870,8 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 26877
+   "match_aca": 26877,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "greenhouse",
@@ -3091,8 +3043,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 36657,
-   "stale_since": "2026-12-23"
+   "match_aca": 36657
   },
   {
    "source": "greenhouse",
@@ -3410,7 +3361,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 23715
+   "match_aca": 23715,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "oracle",
@@ -3467,8 +3419,7 @@
     "Asks for due diligence - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 23436,
-   "stale_since": "2026-12-23"
+   "match_aca": 23436
   },
   {
    "source": "smartrecruiters",
@@ -3576,8 +3527,7 @@
     "Asks for external audit, internal control - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 28859,
-   "stale_since": "2026-12-23"
+   "match_aca": 28859
   },
   {
    "source": "greenhouse",
@@ -4414,8 +4364,7 @@
     "Asks for audit, control testing - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 48114,
-   "stale_since": "2026-12-23"
+   "match_aca": 48114
   },
   {
    "source": "greenhouse",
@@ -5245,8 +5194,7 @@
    "pros_aca": [
     "Asks for month-end, control environment, balance sheet substantiation - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 31671,
-   "stale_since": "2026-12-23"
+   "match_aca": 31671
   },
   {
    "source": "oracle",
@@ -5299,8 +5247,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 18600,
-   "stale_since": "2026-12-23"
+   "match_aca": 18600
   },
   {
    "source": "goldman",
@@ -5972,8 +5919,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 40985,
-   "stale_since": "2026-12-23"
+   "match_aca": 40985
   },
   {
    "source": "greenhouse",
@@ -6569,8 +6515,7 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 40950,
-   "stale_since": "2026-12-23"
+   "match_aca": 40950
   },
   {
    "source": "greenhouse",
@@ -6851,8 +6796,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 18049,
-   "stale_since": "2026-12-23"
+   "match_aca": 18049
   },
   {
    "source": "greenhouse",
@@ -7061,8 +7005,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855,
-   "stale_since": "2026-12-23"
+   "match_aca": 17855
   },
   {
    "source": "oracle",
@@ -7112,8 +7055,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855,
-   "stale_since": "2026-12-23"
+   "match_aca": 17855
   },
   {
    "source": "oracle",
@@ -7162,8 +7104,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855,
-   "stale_since": "2026-12-23"
+   "match_aca": 17855
   },
   {
    "source": "greenhouse",
@@ -7505,8 +7446,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21516,
-   "stale_since": "2026-12-23"
+   "match_aca": 21516
   },
   {
    "source": "oracle",
@@ -7567,8 +7507,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21516,
-   "stale_since": "2026-12-23"
+   "match_aca": 21516
   },
   {
    "source": "oracle",
@@ -7617,8 +7556,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17149,
-   "stale_since": "2026-12-23"
+   "match_aca": 17149
   },
   {
    "source": "goldman",
@@ -7718,8 +7656,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 16972,
-   "stale_since": "2026-12-23"
+   "match_aca": 16972
   },
   {
    "source": "workday",
@@ -7767,7 +7704,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14855
+   "match_aca": 14855,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "greenhouse",
@@ -7971,7 +7909,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14663
+   "match_aca": 14663,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -8018,7 +7957,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14663
+   "match_aca": 14663,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -8065,7 +8005,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14663
+   "match_aca": 14663,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "greenhouse",
@@ -8175,8 +8116,7 @@
    "pros_aca": [
     "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 42900,
-   "stale_since": "2026-12-23"
+   "match_aca": 42900
   },
   {
    "source": "oracle",
@@ -8229,8 +8169,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 27884,
-   "stale_since": "2026-12-23"
+   "match_aca": 27884
   },
   {
    "source": "greenhouse",
@@ -8739,8 +8678,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 25561,
-   "stale_since": "2026-12-23"
+   "match_aca": 25561
   },
   {
    "source": "eightfold",
@@ -9101,7 +9039,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 449000.0,
+   "comp_usd": 448000.0,
    "reach": 0.04,
    "flags": [
     "Wants direct experience in wealth management, financial planning, advice, product… - audit only partly covers this",
@@ -9119,8 +9057,7 @@
    "pros_aca": [
     "Asks for assurance - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 37316,
-   "stale_since": "2026-12-23"
+   "match_aca": 37316
   },
   {
    "source": "workday",
@@ -9547,6 +9484,53 @@
   },
   {
    "source": "workday",
+   "company": "Barclays",
+   "category": "bulge_bracket",
+   "title": "Transaction Monitoring UK and International Corporate Quality Assurance Analyst",
+   "location": "Glasgow Campus",
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/Quality-Assurance-Analyst_JR-0000098740-1",
+   "posted": "2026-12-23",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Barclays",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 46800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.53,
+   "flags": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 12627,
+   "reach_aca": 0.53,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 12627
+  },
+  {
+   "source": "workday",
    "company": "Deutsche Bank",
    "category": "bulge_bracket",
    "title": "Performance and Reward Analyst",
@@ -9756,7 +9740,8 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 12240
+   "match_aca": 12240,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -10295,6 +10280,158 @@
    "match_aca": 19927
   },
   {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Currencies & Emerging Markets - FX Options Trading - Vice President",
+   "location": "LONDON, LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811546",
+   "posted": "2026-12-02",
+   "department": "Trading Global Population / Product/Investment Mgmt",
+   "description": "Join a dynamic and collaborative FX Options Trading team in London, where your expertise will shape market-making and risk management strategies across a broad range of investors. As Vice President, you will have the opportunity to operate independently and as part of a high-perf",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "As a Vice President, FX Options Trader in the Currencies & Emerging Markets team, you will focus on market-making and risk management for a designated currency bloc.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [],
+   "match": 11700,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [],
+   "match_aca": 29250
+  },
+  {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Investment Banking - EMEA Real Estate – Vice President - London",
+   "location": "LONDON, LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811922",
+   "posted": "2026-11-24",
+   "department": "Client Management / Client Management",
+   "description": "J.P. Morgan's Investment Banking Real Estate team provides a full range of investment banking services to numerous clients across the EMEA region. Its clients include many of the world's leading firms in their respective industries. The Group's primary focus is on delivering crea",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Morgan's Investment Banking Real Estate team provides a full range of investment banking services to numerous clients across the EMEA region.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 11700,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 29250
+  },
+  {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Investment Banking - Executive Director - EMEA Mergers & Acquisitions - London",
+   "location": "LONDON, LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780179",
+   "posted": "2026-08-17",
+   "department": "Client Management / Client Management",
+   "description": "Role Overview As an Executive Director in the EMEA M&A team, you will play a senior role in originating and executing complex M&A transactions. This position has a particular focus on advising leading global financial investors, particularly those active in the infrastructure spa",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Investing",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "As an Executive Director in the EMEA M&A team, you will play a senior role in originating and executing complex M&A transactions.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 11700,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 29250
+  },
+  {
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
@@ -10348,161 +10485,6 @@
     "Excel-heavy - your strongest tool"
    ],
    "match_aca": 29250
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "Currencies & Emerging Markets - FX Options Trading - Vice President",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811546",
-   "posted": "2026-12-02",
-   "department": "Trading Global Population / Product/Investment Mgmt",
-   "description": "Join a dynamic and collaborative FX Options Trading team in London, where your expertise will shape market-making and risk management strategies across a broad range of investors. As Vice President, you will have the opportunity to operate independently and as part of a high-perf",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "As a Vice President, FX Options Trader in the Currencies & Emerging Markets team, you will focus on market-making and risk management for a designated currency bloc.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.04,
-   "flags": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros": [],
-   "match": 11700,
-   "reach_aca": 0.11,
-   "flags_aca": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros_aca": [],
-   "match_aca": 29250,
-   "stale_since": "2026-12-23"
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "Investment Banking - EMEA Real Estate – Vice President - London",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811922",
-   "posted": "2026-11-24",
-   "department": "Client Management / Client Management",
-   "description": "J.P. Morgan's Investment Banking Real Estate team provides a full range of investment banking services to numerous clients across the EMEA region. Its clients include many of the world's leading firms in their respective industries. The Group's primary focus is on delivering crea",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Morgan's Investment Banking Real Estate team provides a full range of investment banking services to numerous clients across the EMEA region.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.04,
-   "flags": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 11700,
-   "reach_aca": 0.11,
-   "flags_aca": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros_aca": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 29250,
-   "stale_since": "2026-12-23"
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "Investment Banking - Executive Director - EMEA Mergers & Acquisitions - London",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780179",
-   "posted": "2026-08-17",
-   "department": "Client Management / Client Management",
-   "description": "Role Overview As an Executive Director in the EMEA M&A team, you will play a senior role in originating and executing complex M&A transactions. This position has a particular focus on advising leading global financial investors, particularly those active in the infrastructure spa",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Investing",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "As an Executive Director in the EMEA M&A team, you will play a senior role in originating and executing complex M&A transactions.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.04,
-   "flags": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 11700,
-   "reach_aca": 0.11,
-   "flags_aca": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
-   ],
-   "pros_aca": [
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 29250,
-   "stale_since": "2026-12-23"
   },
   {
    "source": "oleeo",
@@ -10739,8 +10721,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 12890,
-   "stale_since": "2026-12-23"
+   "match_aca": 12890
   },
   {
    "source": "radancy",
@@ -11002,8 +10983,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 12579,
-   "stale_since": "2026-12-23"
+   "match_aca": 12579
   },
   {
    "source": "oracle",
@@ -11053,8 +11033,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 20960,
-   "stale_since": "2026-12-23"
+   "match_aca": 20960
   },
   {
    "source": "goldman",
@@ -11168,8 +11147,7 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for big 4, accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 25848,
-   "stale_since": "2026-12-23"
+   "match_aca": 25848
   },
   {
    "source": "oleeo",
@@ -11908,8 +11886,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 24704,
-   "stale_since": "2026-12-23"
+   "match_aca": 24704
   },
   {
    "source": "oracle",
@@ -11970,8 +11947,67 @@
     "Values an accounting qualification - ACA ticks this",
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 24673,
-   "stale_since": "2026-12-23"
+   "match_aca": 24673
+  },
+  {
+   "source": "greenhouse",
+   "company": "Jane Street",
+   "category": "prop_trading",
+   "title": "Quantitative Trader",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8573523002?gh_jid=8573523002",
+   "posted": "2026-12-08",
+   "department": "Quantitative Trading",
+   "description": "About the Position At Jane Street, quantitative traders identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk, develop new businesses, and more. Our trading desks are ce",
+   "salary_min": 300000.0,
+   "salary_max": 300000.0,
+   "salary_currency": "USD",
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Jane Street",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "At Jane Street, quantitative traders identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk…",
+   "currency": "USD",
+   "base_pay": 234834,
+   "comp": 422700.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    300000.0,
+    300000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 540000.0,
+   "reach": 0.02,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Quant role: usually needs a maths / physics / CS degree",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 10500,
+   "reach_aca": 0.03,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Quant role: usually needs a maths / physics / CS degree",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 11812
   },
   {
    "source": "greenhouse",
@@ -12226,7 +12262,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331
+   "match_aca": 10331,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -12274,7 +12311,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331
+   "match_aca": 10331,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "successfactors",
@@ -12942,127 +12980,6 @@
    "match_aca": 18884
   },
   {
-   "source": "goldman",
-   "company": "Goldman Sachs",
-   "category": "bulge_bracket",
-   "title": "Investment Banking Cross Markets Group (CMG) – Industrials, Associate",
-   "location": "New York, United States",
-   "url": "https://higher.gs.com/roles/191128_GS_MID_CAREER",
-   "posted": "",
-   "department": "Global Banking & Markets / Banker - Industry/Country Coverage",
-   "description": "Corporate title: Associate. YOUR IMPACT We’re looking for a professional to join our Cross Markets Group (CMG) Industrials coverage team based in New York who wants to be a part of our Investment Banking Division and use their skills and ideas to make an impact to the success of ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Goldman Sachs",
-   "category_label": "Investment bank",
-   "level": "intern",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Trading",
-    "Transaction services",
-    "Private equity"
-   ],
-   "workplace_type": "unknown",
-   "summary": "The Cross Markets Group (CMG) is a classic investment banking team with dedicated bankers that span TMT, Industrials, Consumer Retail, Healthcare, Natural Resources, and Financial Institutions.",
-   "currency": "USD",
-   "base_pay": 146771,
-   "comp": 146800.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    150000.0,
-    225000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 188000.0,
-   "reach": 0.07,
-   "flags": [
-    "Usually for current university students",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for accounting - core to your 2 yrs of audit",
-    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
-   ],
-   "match": 9863,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Usually for current university students",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for accounting - core to ACA + about 4 yrs of audit",
-    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
-   ],
-   "match_aca": 11096
-  },
-  {
-   "source": "goldman",
-   "company": "Goldman Sachs",
-   "category": "bulge_bracket",
-   "title": "Investment Banking Associate | Industrials - New York",
-   "location": "New York, United States",
-   "url": "https://higher.gs.com/roles/177184_GS_MID_CAREER",
-   "posted": "",
-   "department": "Global Banking & Markets / Banker - Industry/Country Coverage",
-   "description": "Corporate title: Associate. YOUR IMPACT We're looking for a professional to join our Industrials team who wants to be a part of our Investment Banking Division and use their skills and ideas to make an impact to the success of the business at Goldman Sachs. OUR IMPACT Investment ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Goldman Sachs",
-   "category_label": "Investment bank",
-   "level": "intern",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Trading",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "OUR IMPACT Investment Banking Division Our division works on some of the most complex financial challenges and transactions in the market today.",
-   "currency": "USD",
-   "base_pay": 146771,
-   "comp": 146800.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    150000.0,
-    225000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 188000.0,
-   "reach": 0.07,
-   "flags": [
-    "Usually for current university students",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for year-end - core to your 2 yrs of audit",
-    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
-   ],
-   "match": 9863,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Usually for current university students",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for year-end - core to ACA + about 4 yrs of audit",
-    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
-   ],
-   "match_aca": 11096
-  },
-  {
    "source": "kpmg",
    "company": "KPMG UK",
    "category": "big4",
@@ -13558,8 +13475,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 17855,
-   "stale_since": "2026-12-23"
+   "match_aca": 17855
   },
   {
    "source": "greenhouse",
@@ -13724,8 +13640,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 29250,
-   "stale_since": "2026-12-23"
+   "match_aca": 29250
   },
   {
    "source": "goldman",
@@ -14055,8 +13970,7 @@
    "pros_aca": [
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 16949,
-   "stale_since": "2026-12-23"
+   "match_aca": 16949
   },
   {
    "source": "goldman",
@@ -14641,8 +14555,7 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950,
-   "stale_since": "2026-12-23"
+   "match_aca": 13950
   },
   {
    "source": "oracle",
@@ -14691,8 +14604,7 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950,
-   "stale_since": "2026-12-23"
+   "match_aca": 13950
   },
   {
    "source": "oracle",
@@ -14740,8 +14652,7 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 13950,
-   "stale_since": "2026-12-23"
+   "match_aca": 13950
   },
   {
    "source": "goldman",
@@ -15075,6 +14986,61 @@
   },
   {
    "source": "greenhouse",
+   "company": "Jane Street",
+   "category": "prop_trading",
+   "title": "Quantitative Trader",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002",
+   "posted": "2026-12-08",
+   "department": "Quantitative Trading",
+   "description": "About the Position At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk, develop new businesses, and more. Our trading desks are ce",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Jane Street",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 260000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.03,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 8073,
+   "reach_aca": 0.03,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 8073
+  },
+  {
+   "source": "greenhouse",
    "company": "Schonfeld",
    "category": "hedge_fund",
    "title": "Business Analyst",
@@ -15292,8 +15258,7 @@
    "pros_aca": [
     "Asks for due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 7812,
-   "stale_since": "2026-12-23"
+   "match_aca": 7812
   },
   {
    "source": "oracle",
@@ -15346,8 +15311,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 22089,
-   "stale_since": "2026-12-23"
+   "match_aca": 22089
   },
   {
    "source": "oracle",
@@ -15400,8 +15364,7 @@
    "pros_aca": [
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 14767,
-   "stale_since": "2026-12-23"
+   "match_aca": 14767
   },
   {
    "source": "greenhouse",
@@ -15616,8 +15579,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 7440,
-   "stale_since": "2026-12-23"
+   "match_aca": 7440
   },
   {
    "source": "oracle",
@@ -15672,8 +15634,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 7440,
-   "stale_since": "2026-12-23"
+   "match_aca": 7440
   },
   {
    "source": "oleeo",
@@ -16107,8 +16068,7 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 11858,
-   "stale_since": "2026-12-23"
+   "match_aca": 11858
   },
   {
    "source": "oracle",
@@ -16157,8 +16117,7 @@
     "Graduate programme - usually needs a degree, though ACA may count"
    ],
    "pros_aca": [],
-   "match_aca": 11858,
-   "stale_since": "2026-12-23"
+   "match_aca": 11858
   },
   {
    "source": "oracle",
@@ -16205,8 +16164,7 @@
    "pros_aca": [
     "Asks for accountancy - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 9450,
-   "stale_since": "2026-12-23"
+   "match_aca": 9450
   },
   {
    "source": "goldman",
@@ -16761,8 +16719,7 @@
     "Asks for audit - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 19072,
-   "stale_since": "2026-12-23"
+   "match_aca": 19072
   },
   {
    "source": "goldman",
@@ -16893,7 +16850,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services customer adviser (level 3)",
-    "closes": "Closes in 13 days (Friday 8 January 2027)",
+    "closes": "Closes in 12 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -17332,8 +17289,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 16200,
-   "stale_since": "2026-12-23"
+   "match_aca": 16200
   },
   {
    "source": "greenhouse",
@@ -17745,8 +17701,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 14252,
-   "stale_since": "2026-12-23"
+   "match_aca": 14252
   },
   {
    "source": "greenhouse",
@@ -18973,54 +18928,6 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
-   "title": "Manager, Mergers and Acquisitions People",
-   "location": "London, Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
-   "posted": "2026-08-10",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.06,
-   "flags": [],
-   "pros": [
-    "Asks for audit - core to your 2 yrs of audit"
-   ],
-   "match": 5676,
-   "reach_aca": 0.16,
-   "flags_aca": [],
-   "pros_aca": [
-    "Asks for audit - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 14191
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
    "title": "Manager, Business Services, Lead Advisory, Mergers and Acquisitions",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Business-Services-Lead-Advisory-Mergers-and-Acquisitions/24440",
@@ -19046,6 +18953,54 @@
    ],
    "workplace_type": "hybrid",
    "summary": "As a Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.06,
+   "flags": [],
+   "pros": [
+    "Asks for audit - core to your 2 yrs of audit"
+   ],
+   "match": 5676,
+   "reach_aca": 0.16,
+   "flags_aca": [],
+   "pros_aca": [
+    "Asks for audit - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 14191
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Manager, Mergers and Acquisitions People",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
+   "posted": "2026-08-10",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
    "currency": "GBP",
    "base_pay": null,
    "comp": 85000,
@@ -19521,8 +19476,7 @@
     "Asks for accounting experience - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 5670,
-   "stale_since": "2026-12-23"
+   "match_aca": 5670
   },
   {
    "source": "successfactors",
@@ -19775,7 +19729,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 13260
+   "match_aca": 13260,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workable",
@@ -20081,7 +20036,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10350
+   "match_aca": 10350,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "workday",
@@ -20130,7 +20086,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10350
+   "match_aca": 10350,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "greenhouse",
@@ -20287,7 +20244,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 12680
+   "match_aca": 12680,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "successfactors",
@@ -20982,8 +20940,7 @@
     "Asks for control framework - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 15506,
-   "stale_since": "2026-12-23"
+   "match_aca": 15506
   },
   {
    "source": "successfactors",
@@ -21292,56 +21249,6 @@
    "match_aca": 4800
   },
   {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508",
-   "posted": "2026-12-08",
-   "department": "Seasonal Employee / Program Analysts & Associate",
-   "description": "Equity Research is part of J.P. Morgan’s number 1 ranked Global Research franchise. Each team is grouped by sector expertise and aims to provide actionable ideas and thematic insights that empower our institutional clients to make well-informed and strategic investment decisions.",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "intern",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investing",
-    "Trading",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "As an Equity Research Off-Cycle Intern within the Equity Research team at J.P. Morgan, you will develop a deep understanding of equities, markets, and companies while working closely with senior analysts to…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 60000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.08,
-   "flags": [
-    "Usually for current university students"
-   ],
-   "pros": [],
-   "match": 4800,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Usually for current university students"
-   ],
-   "pros_aca": [],
-   "match_aca": 4800,
-   "stale_since": "2026-12-23"
-  },
-  {
    "source": "gov.uk apprenticeships",
    "company": "Lloyds Banking Group",
    "category": "retail_bank",
@@ -21358,7 +21265,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services professional (level 6)",
-    "closes": "Closes in 31 days (Tuesday 26 January 2027)",
+    "closes": "Closes in 30 days (Tuesday 26 January 2027)",
     "start": "1 April 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -21412,7 +21319,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services professional (level 6)",
-    "closes": "Closes in 3 days (Tuesday 29 December 2026)",
+    "closes": "Closes in 2 days (Tuesday 29 December 2026)",
     "start": "1 April 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -21761,8 +21668,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 14625,
-   "stale_since": "2026-12-23"
+   "match_aca": 14625
   },
   {
    "source": "greenhouse",
@@ -22187,7 +22093,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 449000.0,
+   "comp_usd": 448000.0,
    "reach": 0.01,
    "flags": [
     "A degree is preferred, not required",
@@ -22205,8 +22111,7 @@
     "Quant role: usually needs a maths / physics / CS degree"
    ],
    "pros_aca": [],
-   "match_aca": 14216,
-   "stale_since": "2026-12-23"
+   "match_aca": 14216
   },
   {
    "source": "gov.uk apprenticeships",
@@ -22437,7 +22342,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 17 days (Tuesday 12 January 2027)",
+    "closes": "Closes in 16 days (Tuesday 12 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -22627,8 +22532,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 10237,
-   "stale_since": "2026-12-23"
+   "match_aca": 10237
   },
   {
    "source": "workday",
@@ -22677,7 +22581,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 4080
+   "match_aca": 4080,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "smartrecruiters",
@@ -22785,8 +22690,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 4050,
-   "stale_since": "2026-12-23"
+   "match_aca": 4050
   },
   {
    "source": "oracle",
@@ -22839,8 +22743,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 4050,
-   "stale_since": "2026-12-23"
+   "match_aca": 4050
   },
   {
    "source": "oracle",
@@ -22893,8 +22796,105 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 4050,
-   "stale_since": "2026-12-23"
+   "match_aca": 4050
+  },
+  {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Global Banking Financial Analysis - Vice President",
+   "location": "Chicago, IL, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795660",
+   "posted": "2026-10-30",
+   "department": "Financial Analysis / Finance",
+   "description": "Shape financial strategy, guide senior leaders, and deliver insights that promote decisions while advancing your career.",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "other",
+   "region": "US",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Shape financial strategy, guide senior leaders, and deliver insights that promote decisions while advancing your career.",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 193000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 247000.0,
+   "reach": 0.04,
+   "flags": [
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 4037,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 11353
+  },
+  {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Audit Manager",
+   "location": "Jersey City, NJ, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775470",
+   "posted": "2026-08-13",
+   "department": "Auditing / Internal Audit",
+   "description": "Audit Manager leading engagements across Private Bank, Wealth Management Solutions, and Workplace Solutions with focus on controls and innovation.",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "other",
+   "region": "US",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Audit Manager leading engagements across Private Bank, Wealth Management Solutions, and Workplace Solutions with focus on controls and innovation.",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 193000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 247000.0,
+   "reach": 0.04,
+   "flags": [
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 4037,
+   "reach_aca": 0.11,
+   "flags_aca": [
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 11353
   },
   {
    "source": "successfactors",
@@ -23123,59 +23123,6 @@
    "match_aca": 11227
   },
   {
-   "source": "greenhouse",
-   "company": "Man Group",
-   "category": "hedge_fund",
-   "title": "Vice President, Wealth Sales",
-   "location": "Seattle WA",
-   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5011882101",
-   "posted": "2026-10-23",
-   "department": "Sales",
-   "description": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Man Group",
-   "category_label": "Hedge fund",
-   "level": "senior",
-   "function": "other",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Investing",
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "Ensure that all meeting notes are accurately written up in a timely manner Manage internal contacts to support sales activity and provide feedback on market and prospect knowledge to support and develop…",
-   "currency": "USD",
-   "base_pay": 136986,
-   "comp": 164400.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    150000.0,
-    200000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 210000.0,
-   "reach": 0.04,
-   "flags": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [],
-   "match": 3921,
-   "reach_aca": 0.1,
-   "flags_aca": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [],
-   "match_aca": 11027
-  },
-  {
    "source": "gov.uk apprenticeships",
    "company": "BROADSTONE CORPORATE BENEFITS LIMITED",
    "category": "other",
@@ -23192,7 +23139,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 21 days (Saturday 16 January 2027)",
+    "closes": "Closes in 20 days (Saturday 16 January 2027)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -23687,60 +23634,6 @@
    "match_aca": 9562
   },
   {
-   "source": "gov.uk apprenticeships",
-   "company": "SIEMENS PUBLIC LIMITED COMPANY",
-   "category": "other",
-   "title": "Finance & Commercial Academy Apprentice",
-   "location": "Recruiting nationally",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065590",
-   "posted": "2026-11-24",
-   "department": "Apprenticeship",
-   "description": "Apprenticeship. Training course: Professional accounting technician (level 4).",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "£24,901 a year",
-   "workplace": null,
-   "extra": {
-    "course": "Professional accounting technician (level 4)",
-    "closes": "Closes today",
-    "start": "1 August 2027"
-   },
-   "src": "Find an apprenticeship (GOV.UK)",
-   "category_label": "Other employer",
-   "level": "apprentice",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": 24901,
-   "comp": 24900.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    24900.0,
-    24900.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": null,
-   "reach": 0.3,
-   "flags": [
-    "Level 4 - at or below a level you already hold"
-   ],
-   "pros": [],
-   "match": 3797,
-   "reach_aca": 0.21,
-   "flags_aca": [
-    "Apprenticeship - you'd already hold a higher qualification"
-   ],
-   "pros_aca": [],
-   "match_aca": 2712
-  },
-  {
    "source": "radancy",
    "company": "BDO UK",
    "category": "mid_tier",
@@ -24181,7 +24074,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 24 days (Tuesday 19 January 2027)",
+    "closes": "Closes in 23 days (Tuesday 19 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -24235,7 +24128,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 24 days (Tuesday 19 January 2027)",
+    "closes": "Closes in 23 days (Tuesday 19 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -24332,6 +24225,55 @@
    "match_aca": 13858
   },
   {
+   "source": "workday",
+   "company": "Barclays",
+   "category": "bulge_bracket",
+   "title": "Reporting & Trial Balance - F2B Senior Business Analyst",
+   "location": "Northampton, Barclays Campus, Pavilion Drive",
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Reporting---Trial-Balance---F2B-Senior-Business-Analyst_JR-0000139577",
+   "posted": "2026-12-23",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Barclays",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "back",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 61200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.11,
+   "flags": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 3599,
+   "reach_aca": 0.23,
+   "flags_aca": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 7198
+  },
+  {
    "source": "radancy",
    "company": "BDO UK",
    "category": "mid_tier",
@@ -24380,60 +24322,6 @@
    ],
    "pros_aca": [],
    "match_aca": 8944
-  },
-  {
-   "source": "oracle",
-   "company": "J.P. Morgan",
-   "category": "bulge_bracket",
-   "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
-   "location": "LONDON, LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811189",
-   "posted": "2026-11-23",
-   "department": "Analysts / Program Analysts & Associate",
-   "description": "Are you curious about portfolio management and investment strategies? We're looking for energetic, creative talent to join our global team of experts to develop innovative investment strategies for our clients. J.P. Morgan Asset Management is a spearheading investment manager of ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "J.P. Morgan",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Investing",
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "As an Analyst in the Asset Management Investments - Analyst Training Program, you will join a collaborative and supportive team.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 100000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.04,
-   "flags": [
-    "Student / recent-graduate only",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "Restarts a professional-qualification training contract - a step back from year 3 of yours",
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros": [],
-   "match": 3571,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Student / recent-graduate only",
-    "Asks for a degree or equivalent - ACA should count",
-    "Front-office analyst roles are fiercely competitive and often degree-screened"
-   ],
-   "pros_aca": [],
-   "match_aca": 7440,
-   "stale_since": "2026-12-23"
   },
   {
    "source": "gov.uk apprenticeships",
@@ -24851,8 +24739,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 8775,
-   "stale_since": "2026-12-23"
+   "match_aca": 8775
   },
   {
    "source": "gov.uk apprenticeships",
@@ -25187,7 +25074,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 16 days (Monday 11 January 2027)",
+    "closes": "Closes in 15 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25238,7 +25125,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 16 days (Monday 11 January 2027)",
+    "closes": "Closes in 15 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25399,7 +25286,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 13 days (Friday 8 January 2027)",
+    "closes": "Closes in 12 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25662,7 +25549,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes tomorrow (Sunday 27 December 2026 at 11:59pm)",
+    "closes": "Closes today at 11:59pm",
     "start": "28 December 2026"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26100,7 +25987,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 5 days (Thursday 31 December 2026 at 11:59pm)",
+    "closes": "Closes in 4 days (Thursday 31 December 2026 at 11:59pm)",
     "start": "1 March 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26632,7 +26519,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 16 days (Monday 11 January 2027)",
+    "closes": "Closes in 15 days (Monday 11 January 2027)",
     "start": "6 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26716,8 +26603,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 4921,
-   "stale_since": "2026-12-23"
+   "match_aca": 4921
   },
   {
    "source": "smartrecruiters",
@@ -26826,8 +26712,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 16138,
-   "stale_since": "2026-12-23"
+   "match_aca": 16138
   },
   {
    "source": "gov.uk apprenticeships",
@@ -26954,7 +26839,7 @@
    "workplace": null,
    "extra": {
     "course": "Accounts or finance assistant (level 2)",
-    "closes": "Closes in 20 days (Friday 15 January 2027 at 11:59pm)",
+    "closes": "Closes in 19 days (Friday 15 January 2027 at 11:59pm)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -27008,7 +26893,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 13 days (Friday 8 January 2027)",
+    "closes": "Closes in 12 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -27403,8 +27288,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 6581,
-   "stale_since": "2026-12-23"
+   "match_aca": 6581
   },
   {
    "source": "greenhouse",
@@ -28407,7 +28291,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 20 days (Friday 15 January 2027 at 11:59pm)",
+    "closes": "Closes in 19 days (Friday 15 January 2027 at 11:59pm)",
     "start": "17 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -28546,8 +28430,7 @@
     "Quant role: usually needs a maths / physics / CS degree"
    ],
    "pros_aca": [],
-   "match_aca": 9945,
-   "stale_since": "2026-12-23"
+   "match_aca": 9945
   },
   {
    "source": "oracle",
@@ -28597,8 +28480,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 5850,
-   "stale_since": "2026-12-23"
+   "match_aca": 5850
   },
   {
    "source": "radancy",
@@ -29043,7 +28925,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 16 days (Monday 11 January 2027)",
+    "closes": "Closes in 15 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -29177,7 +29059,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 5262
+   "match_aca": 5262,
+   "stale_since": "2026-12-26"
   },
   {
    "source": "radancy",
@@ -29487,6 +29370,69 @@
     "Takes part-qualified or qualified accountants - ACA ticks this"
    ],
    "match_aca": 4862
+  },
+  {
+   "source": "rothschild",
+   "company": "Rothschild & Co",
+   "category": "boutique",
+   "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
+   "location": "United Kingdom, London",
+   "url": "https://www.rothschildandco.com/en/careers/experienced-professionals/vacancies/cee-investment-banking-senior-analystassociate-ldn--global-advisory-greek-speaker/",
+   "posted": "",
+   "department": "Global Advisory / Full time / Analyst/Executive/Investment Analyst",
+   "description": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article LinkedIn X Email Sharing Link Overview of Role An informed and impartial pe",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Rothschild & Co",
+   "category_label": "IB boutique / advisory",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Finance / accounting",
+    "Investing",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Category Location CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker) Global Advisory Analyst/Executive/Investment Analyst Full time London United Kingdom Share Article…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 165000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.01,
+   "flags": [
+    "Wants direct experience in a similar role in another financial advisory or investment… - audit only partly covers this",
+    "Needs fluent Greek",
+    "Asks for 2+ years' experience (previous experience gained in a similar role in another…) - audit only partly counts here",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 2005,
+   "reach_aca": 0.03,
+   "flags_aca": [
+    "Wants direct experience in a similar role in another financial advisory or investment… - audit only partly covers this",
+    "Needs fluent Greek",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 4177
   },
   {
    "source": "kpmg",
@@ -30320,8 +30266,7 @@
    "pros_aca": [
     "Wants a qualified accountant - ACA ticks this"
    ],
-   "match_aca": 44850,
-   "stale_since": "2026-12-23"
+   "match_aca": 44850
   },
   {
    "source": "gov.uk apprenticeships",
@@ -30952,8 +30897,7 @@
     "Nothing in the advert matches audit experience - you'd compete with people already in this field"
    ],
    "pros_aca": [],
-   "match_aca": 4113,
-   "stale_since": "2026-12-23"
+   "match_aca": 4113
   },
   {
    "source": "avature",
@@ -31548,7 +31492,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 5 days (Thursday 31 December 2026)",
+    "closes": "Closes in 4 days (Thursday 31 December 2026)",
     "start": "1 February 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -32256,7 +32200,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 9 days (Monday 4 January 2027)",
+    "closes": "Closes in 8 days (Monday 4 January 2027)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
