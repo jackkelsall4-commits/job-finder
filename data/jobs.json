@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T13:34:55Z",
- "seconds": 508,
+ "generated_at": "2026-12-28T16:57:08Z",
+ "seconds": 546,
  "sources": [
   {
    "source": "AQR",
@@ -41,15 +41,15 @@
   {
    "source": "Bank of America",
    "kind": "workday",
-   "ok": false,
-   "error": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 2
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Barclays",
    "kind": "workday",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
+   "carried": 2
   },
   {
    "source": "Blackstone",
@@ -84,9 +84,8 @@
   {
    "source": "Citi",
    "kind": "workday",
-   "ok": false,
-   "error": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 11
+   "ok": true,
+   "count": 14
   },
   {
    "source": "DRW",
@@ -104,8 +103,7 @@
    "source": "Deutsche Bank",
    "kind": "workday",
    "ok": false,
-   "error": "https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)",
-   "carried": 6
+   "error": "https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs -> skipped: myworkdayjobs.com kept refusing this server (429 Too Many Requests)"
   },
   {
    "source": "EY",
@@ -129,7 +127,7 @@
    "source": "Evercore",
    "kind": "oleeo",
    "ok": true,
-   "count": 42
+   "count": 40
   },
   {
    "source": "FRP Advisory",
@@ -141,7 +139,7 @@
    "source": "Find an apprenticeship (GOV.UK)",
    "kind": "faa",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "source": "Flow Traders",
@@ -201,7 +199,7 @@
    "source": "Hudson River Trading",
    "kind": "greenhouse",
    "ok": true,
-   "count": 67
+   "count": 63
   },
   {
    "source": "ICG",
@@ -213,7 +211,7 @@
    "source": "IMC Trading",
    "kind": "greenhouse",
    "ok": true,
-   "count": 74
+   "count": 73
   },
   {
    "source": "ING",
@@ -231,7 +229,7 @@
    "source": "J.P. Morgan",
    "kind": "oracle",
    "ok": true,
-   "count": 337
+   "count": 338
   },
   {
    "source": "Jane Street",
@@ -279,7 +277,7 @@
    "source": "Lincoln International",
    "kind": "greenhouse",
    "ok": true,
-   "count": 25
+   "count": 22
   },
   {
    "source": "Lloyds Banking Group",
@@ -309,7 +307,7 @@
    "source": "Millennium",
    "kind": "eightfold",
    "ok": true,
-   "count": 80
+   "count": 83
   },
   {
    "source": "Mizuho",
@@ -395,7 +393,7 @@
    "source": "Schonfeld",
    "kind": "greenhouse",
    "ok": true,
-   "count": 35
+   "count": 39
   },
   {
    "source": "Squarepoint Capital",
@@ -443,7 +441,7 @@
    "source": "Virtu Financial",
    "kind": "greenhouse",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "source": "Wells Fargo",
@@ -476,9 +474,9 @@
    "count": 5
   }
  ],
- "total_seen": 2761,
- "usd_to_gbp": 0.7828,
- "fx_note": "ECB rate 2026-12-24",
+ "total_seen": 2770,
+ "usd_to_gbp": 0.7824,
+ "fx_note": "ECB rate 2026-12-28",
  "jobs": [
   {
    "source": "greenhouse",
@@ -508,8 +506,8 @@
    "workplace_type": "unknown",
    "summary": "If you’d like to learn more, you can explore our Strategy and Product program and interview process here. About You We don’t expect you to have a background in finance or any other specific field—we’re looking…",
    "currency": "USD",
-   "base_pay": 205480,
-   "comp": 271200.0,
+   "base_pay": 205383,
+   "comp": 271100.0,
    "comp_basis": "advertised",
    "base_range": [
     225000.0,
@@ -523,14 +521,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 45771,
+   "match": 45749,
    "reach_aca": 0.3,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 51492
+   "match_aca": 51468
   },
   {
    "source": "greenhouse",
@@ -562,8 +560,8 @@
    "workplace_type": "hybrid",
    "summary": "Duties & Responsibilities: Lincoln International's Capital Advisory Group is seeking to hire an Associate that has strong cognitive, technical and financial modeling skills, as well as good interpersonal…",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 219200.0,
+   "base_pay": 156482,
+   "comp": 219100.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -580,7 +578,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 43910,
+   "match": 43889,
    "reach_aca": 0.21,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -590,7 +588,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 49399
+   "match_aca": 49376
   },
   {
    "source": "greenhouse",
@@ -622,8 +620,8 @@
    "workplace_type": "hybrid",
    "summary": "Duties & Responsibilities: Lincoln International's Capital Advisory Group is seeking to hire an Associate that has strong cognitive, technical and financial modeling skills, as well as good interpersonal…",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 219200.0,
+   "base_pay": 156482,
+   "comp": 219100.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -640,7 +638,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 43910,
+   "match": 43889,
    "reach_aca": 0.21,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -650,7 +648,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 49399
+   "match_aca": 49376
   },
   {
    "source": "oleeo",
@@ -682,8 +680,8 @@
    "workplace_type": "office",
    "summary": "Group Description: The Chemicals Advisory group is responsible for covering a broad range of large-cap corporate clients and financial sponsors with a highly successful track-record of advising on a broad set…",
    "currency": "USD",
-   "base_pay": 160470,
-   "comp": 224700.0,
+   "base_pay": 160394,
+   "comp": 224600.0,
    "comp_basis": "advertised",
    "base_range": [
     185000.0,
@@ -701,7 +699,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 41187,
+   "match": 41167,
    "reach_aca": 0.21,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -712,7 +710,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 46335
+   "match_aca": 46313
   },
   {
    "source": "oracle",
@@ -748,7 +746,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 172000.0,
+   "comp_usd": 173000.0,
    "reach": 0.3,
    "flags": [
     "US role: AAT isn't known in the US - lean on your audit experience",
@@ -901,8 +899,8 @@
    "workplace_type": "unknown",
    "summary": "The Consumer Retail group (CRG) advises clients in the consumer and retail sectors on various financial transactions, including mergers and acquisitions, leveraged buyouts (LBOs), equity / equity-linked and…",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 198100.0,
+   "base_pay": 146702,
+   "comp": 198000.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -919,7 +917,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 37449,
+   "match": 37431,
    "reach_aca": 0.21,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -929,7 +927,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 42130
+   "match_aca": 42110
   },
   {
    "source": "goldman",
@@ -961,8 +959,8 @@
    "workplace_type": "unknown",
    "summary": "OUR IMPACT Investment Banking Division Our division works on some of the most complex financial challenges and transactions in the market today.",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 198100.0,
+   "base_pay": 146702,
+   "comp": 198000.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -979,7 +977,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 37449,
+   "match": 37431,
    "reach_aca": 0.21,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -989,7 +987,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 42130
+   "match_aca": 42110
   },
   {
    "source": "oracle",
@@ -1222,15 +1220,15 @@
    "workplace_type": "unknown",
    "summary": "We are looking for skilled analysts to join our Finance group. Our team, like the rest of Jane Street, are critical thinkers and problem solvers.",
    "currency": "USD",
-   "base_pay": 127202,
-   "comp": 167900.0,
+   "base_pay": 127142,
+   "comp": 167800.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
     175000.0
    ],
    "pay_all_in": false,
-   "comp_usd": 214000.0,
+   "comp_usd": 215000.0,
    "reach": 0.33,
    "flags": [
     "Python/SQL is a plus, not required - worth learning",
@@ -1239,7 +1237,7 @@
    "pros": [
     "Asks for 1+ yrs (a quantitative or technical role) - you have 2"
    ],
-   "match": 34757,
+   "match": 34740,
    "reach_aca": 0.37,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -1248,7 +1246,7 @@
    "pros_aca": [
     "Asks for 1+ yrs (a quantitative or technical role) - you have 4"
    ],
-   "match_aca": 39101
+   "match_aca": 39083
   },
   {
    "source": "eightfold",
@@ -1496,8 +1494,8 @@
    "workplace_type": "unknown",
    "summary": "As a Data Analyst, Exploration you will play an integral role in all operational aspects of onboarding, managing and maintaining various datasets used by traders and quantitative researchers.",
    "currency": "USD",
-   "base_pay": 86106,
-   "comp": 113700.0,
+   "base_pay": 86065,
+   "comp": 113600.0,
    "comp_basis": "advertised",
    "base_range": [
     100000.0,
@@ -1511,14 +1509,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 32416,
+   "match": 32400,
    "reach_aca": 0.51,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 36468
+   "match_aca": 36450
   },
   {
    "source": "workable",
@@ -1654,8 +1652,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of investment banking products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 136986,
-   "comp": 191800.0,
+   "base_pay": 136922,
+   "comp": 191700.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -1672,7 +1670,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 30810,
+   "match": 30795,
    "reach_aca": 0.21,
    "flags_aca": [
     "A degree is preferred, not required",
@@ -1682,7 +1680,105 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 40777
+   "match_aca": 40758
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "Systematic Credit Trader",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Systematic-Credit-Trader_26998633",
+   "posted": "2026-12-23",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.19,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 30600,
+   "reach_aca": 0.19,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 30600
+  },
+  {
+   "source": "workday",
+   "company": "Citi",
+   "category": "bulge_bracket",
+   "title": "XVA Trader, Cross Asset",
+   "location": "London  United Kingdom",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1",
+   "posted": "2026-12-23",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Citi",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 160000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.19,
+   "flags": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 30600,
+   "reach_aca": 0.19,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 30600
   },
   {
    "source": "workday",
@@ -1785,267 +1881,6 @@
    "stale_since": "2026-12-26"
   },
   {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "Systematic Credit Trader",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Systematic-Credit-Trader_26998633",
-   "posted": "2026-12-23",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-26"
-  },
-  {
-   "source": "workday",
-   "company": "Citi",
-   "category": "bulge_bracket",
-   "title": "XVA Trader, Cross Asset",
-   "location": "London  United Kingdom",
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/XVA-Trader--Cross-Asset_261017058-1",
-   "posted": "2026-12-23",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Citi",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-26"
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Real Estate Valuation",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Real-Estate-Valuation_R0460868",
-   "posted": "2026-12-18",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-20"
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "CEEMEA (Emerging Markets) Investment Banking Associate",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/CEEMEA--Emerging-Markets--Investment-Banking-Associate_R0460587",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.19,
-   "flags": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 30600,
-   "reach_aca": 0.19,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 30600,
-   "stale_since": "2026-12-20"
-  },
-  {
-   "source": "greenhouse",
-   "company": "Man Group",
-   "category": "hedge_fund",
-   "title": "Middle Office and Accounting Analyst",
-   "location": "Fort Worth; New York",
-   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4950564101",
-   "posted": "2026-12-01",
-   "department": "Operations",
-   "description": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Man Group",
-   "category_label": "Hedge fund",
-   "level": "entry",
-   "function": "back",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Finance / accounting",
-    "Ops / risk",
-    "Investing",
-    "Corporate finance / IB",
-    "Transaction services",
-    "Private equity"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "This role will support Portfolio and Asset Management activities and will be responsible for NAV oversight, cash management, client reporting, & Profit & Loss (PnL) analysis.",
-   "currency": "USD",
-   "base_pay": 70450,
-   "comp": 84500.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    75000.0,
-    105000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 108000.0,
-   "reach": 0.55,
-   "flags": [
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for audit experience, accounting - core to your 2 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match": 30558,
-   "reach_aca": 0.61,
-   "flags_aca": [
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for audit experience, accounting - core to ACA + about 4 yrs of audit",
-    "Excel-heavy - your strongest tool"
-   ],
-   "match_aca": 34378
-  },
-  {
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
@@ -2100,6 +1935,67 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
    "match_aca": 40427
+  },
+  {
+   "source": "greenhouse",
+   "company": "Man Group",
+   "category": "hedge_fund",
+   "title": "Middle Office and Accounting Analyst",
+   "location": "Fort Worth; New York",
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4950564101",
+   "posted": "2026-12-01",
+   "department": "Operations",
+   "description": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Man Group",
+   "category_label": "Hedge fund",
+   "level": "entry",
+   "function": "back",
+   "region": "US",
+   "interest": 0.5,
+   "tracks": [
+    "Finance / accounting",
+    "Ops / risk",
+    "Investing",
+    "Corporate finance / IB",
+    "Transaction services",
+    "Private equity"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "This role will support Portfolio and Asset Management activities and will be responsible for NAV oversight, cash management, client reporting, & Profit & Loss (PnL) analysis.",
+   "currency": "USD",
+   "base_pay": 70417,
+   "comp": 84500.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    75000.0,
+    105000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 108000.0,
+   "reach": 0.55,
+   "flags": [
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [
+    "Asks for audit experience, accounting - core to your 2 yrs of audit",
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 30543,
+   "reach_aca": 0.61,
+   "flags_aca": [
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [
+    "Asks for audit experience, accounting - core to ACA + about 4 yrs of audit",
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 34361
   },
   {
    "source": "eightfold",
@@ -2185,7 +2081,7 @@
    "workplace_type": "unknown",
    "summary": "Houston, TX: Jefferies Energy Group The Jefferies Energy team, based in Houston, represents one of the largest dedicated Energy sector investment banking teams in the world.",
    "currency": "USD",
-   "base_pay": 86106,
+   "base_pay": 86065,
    "comp": 116200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -2193,7 +2089,7 @@
     110000.0
    ],
    "pay_all_in": false,
-   "comp_usd": 149000.0,
+   "comp_usd": 148000.0,
    "reach": 0.25,
    "flags": [
     "Asks for a degree or equivalent - lean on AAT L4 + experience",
@@ -2203,7 +2099,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 29059,
+   "match": 29045,
    "reach_aca": 0.35,
    "flags_aca": [
     "Asks for a degree or equivalent - ACA should count",
@@ -2213,7 +2109,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 40864
+   "match_aca": 40845
   },
   {
    "source": "successfactors",
@@ -2354,8 +2250,8 @@
    "workplace_type": "office",
    "summary": "Group Description: The Financial Institutions Group is responsible for covering a broad range of corporate clients and financial sponsors across Banks and Wealth & Asset Management.",
    "currency": "USD",
-   "base_pay": 101761,
-   "comp": 142500.0,
+   "base_pay": 101713,
+   "comp": 142400.0,
    "comp_basis": "advertised",
    "base_range": [
     130000.0,
@@ -2373,7 +2269,7 @@
     "Asks for accounting, due diligence - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 28274,
+   "match": 28261,
    "reach_aca": 0.37,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -2384,7 +2280,7 @@
     "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 31808
+   "match_aca": 31793
   },
   {
    "source": "goldman",
@@ -2414,8 +2310,8 @@
    "workplace_type": "unknown",
    "summary": "(STS Retail / Insurance Solutions) Development, analysis, and delivery of index-based investment strategies and solutions for insurance carriers by collaborating closely with cross-functional teams Conduct…",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 167300.0,
+   "base_pay": 146702,
+   "comp": 167200.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -2429,14 +2325,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 28235,
+   "match": 28222,
    "reach_aca": 0.3,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 31765
+   "match_aca": 31749
   },
   {
    "source": "oracle",
@@ -2526,7 +2422,7 @@
    "workplace_type": "hybrid",
    "summary": "As a Trade Operations Analyst you will ensures that all trades booked by these fund managers are true and accurate, while maintaining strong risk management standards.",
    "currency": "USD",
-   "base_pay": 70450,
+   "base_pay": 70417,
    "comp": 84500.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -2542,7 +2438,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 27780,
+   "match": 27767,
    "reach_aca": 0.56,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA"
@@ -2550,7 +2446,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 31252
+   "match_aca": 31238
   },
   {
    "source": "goldman",
@@ -2581,7 +2477,7 @@
    "workplace_type": "unknown",
    "summary": "AND QUALIFICATIONS The role is part of the Client Solutions Group management and finance team. The team works closely with senior management and is responsible for supporting the Client Solutions Group in…",
    "currency": "USD",
-   "base_pay": 76321,
+   "base_pay": 76285,
    "comp": 87000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -2599,7 +2495,7 @@
     "Asks for year-end, accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 27296,
+   "match": 27283,
    "reach_aca": 0.56,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -2609,7 +2505,7 @@
     "Asks for year-end, accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 30707
+   "match_aca": 30693
   },
   {
    "source": "oleeo",
@@ -2640,8 +2536,8 @@
    "workplace_type": "office",
    "summary": "Senior Research Analyst is looking for a Research Associate to support equity research coverage of the Semiconductor and Semiconductor Equipment sectors.",
    "currency": "USD",
-   "base_pay": 113503,
-   "comp": 158900.0,
+   "base_pay": 113449,
+   "comp": 158800.0,
    "comp_basis": "advertised",
    "base_range": [
     110000.0,
@@ -2658,7 +2554,7 @@
    "pros": [
     "Asks for audit, financial statements, accounting - core to your 2 yrs of audit"
    ],
-   "match": 27120,
+   "match": 27108,
    "reach_aca": 0.23,
    "flags_aca": [
     "A degree is preferred, not required",
@@ -2668,7 +2564,7 @@
    "pros_aca": [
     "Asks for audit, financial statements, accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 35895
+   "match_aca": 35878
   },
   {
    "source": "goldman",
@@ -2870,8 +2766,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 26877,
-   "stale_since": "2026-12-26"
+   "match_aca": 26877
   },
   {
    "source": "greenhouse",
@@ -2903,8 +2798,8 @@
    "workplace_type": "unknown",
    "summary": "As a Trading Analyst, you'll work alongside our traders on projects that directly support the investment process across global markets.",
    "currency": "USD",
-   "base_pay": 117417,
-   "comp": 176100.0,
+   "base_pay": 117362,
+   "comp": 176000.0,
    "comp_basis": "advertised",
    "base_range": [
     145000.0,
@@ -2919,7 +2814,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros": [],
-   "match": 26207,
+   "match": 26195,
    "reach_aca": 0.28,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -2927,7 +2822,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 50122
+   "match_aca": 50098
   },
   {
    "source": "greenhouse",
@@ -2957,8 +2852,8 @@
    "workplace_type": "unknown",
    "summary": "DRW is a place of high expectations, integrity, innovation and a willingness to challenge consensus We are seeking a US Equity Index Trader to join our US Options Trading team.",
    "currency": "USD",
-   "base_pay": 215264,
-   "comp": 387500.0,
+   "base_pay": 215163,
+   "comp": 387300.0,
    "comp_basis": "advertised",
    "base_range": [
     250000.0,
@@ -2974,7 +2869,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros": [],
-   "match": 26155,
+   "match": 26142,
    "reach_aca": 0.08,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -2983,7 +2878,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 29424
+   "match_aca": 29410
   },
   {
    "source": "oracle",
@@ -3075,8 +2970,8 @@
    "workplace_type": "unknown",
    "summary": "As a Fundamental Research Analyst Intern, you'll join our fundamental research teams in Equities and Commodities. You’ll learn how we integrate in-depth research with the firm's core quantitative strategies…",
    "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
+   "base_pay": 195602,
+   "comp": 352100.0,
    "comp_basis": "advertised",
    "base_range": [
     250000.0,
@@ -3095,7 +2990,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 25316,
+   "match": 25304,
    "reach_aca": 0.14,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -3107,7 +3002,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 48418
+   "match_aca": 48395
   },
   {
    "source": "eightfold",
@@ -3361,8 +3256,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 23715,
-   "stale_since": "2026-12-26"
+   "match_aca": 23715
   },
   {
    "source": "oracle",
@@ -3660,8 +3554,8 @@
    "workplace_type": "hybrid",
    "summary": "Duties & Responsibilities: Lincoln International’s growing Capital Advisory Group is seeking to hire an Analyst with a focus on restructuring and distressed situations.",
    "currency": "USD",
-   "base_pay": 93934,
-   "comp": 131500.0,
+   "base_pay": 93889,
+   "comp": 131400.0,
    "comp_basis": "advertised",
    "base_range": [
     110000.0,
@@ -3680,7 +3574,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 22215,
+   "match": 22205,
    "reach_aca": 0.21,
    "flags_aca": [
     "Asks for 1+ years' experience (restructuring or leveraged finance assertive…) - audit doesn't count here",
@@ -3692,7 +3586,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 29402
+   "match_aca": 29388
   },
   {
    "source": "greenhouse",
@@ -3725,8 +3619,8 @@
    "workplace_type": "hybrid",
    "summary": "Duties & Responsibilities: Lincoln International is seeking an Associate to join our rapidly growing Capital Advisory practice in New York.",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 219200.0,
+   "base_pay": 156482,
+   "comp": 219100.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -3744,7 +3638,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 21955,
+   "match": 21945,
    "reach_aca": 0.11,
    "flags_aca": [
     "Wants someone who already leads deals or manages people",
@@ -3755,7 +3649,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 24699
+   "match_aca": 24688
   },
   {
    "source": "greenhouse",
@@ -3948,8 +3842,8 @@
    "workplace_type": "office",
    "summary": "Primary Responsibilities: The Shareholder Analytics Analyst will develop and prepare unique, data-driven analytics related to investor behavior in strategic situations.",
    "currency": "USD",
-   "base_pay": 101761,
-   "comp": 142500.0,
+   "base_pay": 101713,
+   "comp": 142400.0,
    "comp_basis": "advertised",
    "base_range": [
     120000.0,
@@ -3967,7 +3861,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 21591,
+   "match": 21581,
    "reach_aca": 0.3,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -3978,7 +3872,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 41293
+   "match_aca": 41273
   },
   {
    "source": "goldman",
@@ -4053,8 +3947,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of investment banking products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 219200.0,
+   "base_pay": 156482,
+   "comp": 219100.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -4072,7 +3966,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 21127,
+   "match": 21117,
    "reach_aca": 0.13,
    "flags_aca": [
     "Asks for 1+ years' experience (as an investment banking associate strongly preferred…) - audit doesn't count here",
@@ -4083,7 +3977,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 27962
+   "match_aca": 27948
   },
   {
    "source": "eightfold",
@@ -4221,8 +4115,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of investment banking products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 93934,
-   "comp": 131500.0,
+   "base_pay": 93889,
+   "comp": 131400.0,
    "comp_basis": "advertised",
    "base_range": [
     115000.0,
@@ -4239,7 +4133,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 20547,
+   "match": 20537,
    "reach_aca": 0.3,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -4249,7 +4143,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 39295
+   "match_aca": 39277
   },
   {
    "source": "greenhouse",
@@ -4280,7 +4174,7 @@
    "workplace_type": "unknown",
    "summary": "A Career with Point72's Compliance Team The Point72 Compliance department is an industry-leading team of compliance professionals who support global investment and trading activities by establishing and…",
    "currency": "USD",
-   "base_pay": 105675,
+   "base_pay": 105625,
    "comp": 126800.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -4296,7 +4190,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 20543,
+   "match": 20534,
    "reach_aca": 0.18,
    "flags_aca": [
     "Asks for 1+ years' experience (compliance experience within an investment manager, hedge…) - audit doesn't count here",
@@ -4304,7 +4198,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 23111
+   "match_aca": 23100
   },
   {
    "source": "oracle",
@@ -4454,7 +4348,7 @@
    "workplace_type": "unknown",
    "summary": "We are seeking a highly analytical individual to join the Platform Management team within Portfolio Management, focusing on Analytics and Trading across FX and Rates.",
    "currency": "USD",
-   "base_pay": 80235,
+   "base_pay": 80197,
    "comp": 108300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -4472,7 +4366,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 20308,
+   "match": 20299,
    "reach_aca": 0.35,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA",
@@ -4481,7 +4375,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 38078
+   "match_aca": 38060
   },
   {
    "source": "greenhouse",
@@ -4513,8 +4407,8 @@
    "workplace_type": "unknown",
    "summary": "As a Portfolio Finance Analyst, you'll work on projects that directly support the firm's financing, clearing, and cash management activities across global markets.",
    "currency": "USD",
-   "base_pay": 117417,
-   "comp": 140900.0,
+   "base_pay": 117362,
+   "comp": 140800.0,
    "comp_basis": "advertised",
    "base_range": [
     145000.0,
@@ -4531,7 +4425,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 20092,
+   "match": 20083,
    "reach_aca": 0.44,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -4541,7 +4435,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 38427
+   "match_aca": 38409
   },
   {
    "source": "greenhouse",
@@ -4572,8 +4466,8 @@
    "workplace_type": "unknown",
    "summary": "We are seeking an exceptionally talented individual to join AQR’s macro strategies product specialist team. This role will give end-to-end exposure to the portfolio management process and continued evolution…",
    "currency": "USD",
-   "base_pay": 117417,
-   "comp": 140900.0,
+   "base_pay": 117362,
+   "comp": 140800.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -4590,7 +4484,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 20092,
+   "match": 20083,
    "reach_aca": 0.44,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -4600,7 +4494,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 38427
+   "match_aca": 38409
   },
   {
    "source": "greenhouse",
@@ -4630,7 +4524,7 @@
    "workplace_type": "unknown",
    "summary": "Corporate Access Associate The Role We are seeking a highly qualified Corporate Access Associate to join our Corporate Access team.",
    "currency": "USD",
-   "base_pay": 97848,
+   "base_pay": 97801,
    "comp": 117400.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -4645,14 +4539,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 19814,
+   "match": 19805,
    "reach_aca": 0.3,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 22291
+   "match_aca": 22280
   },
   {
    "source": "greenhouse",
@@ -4790,8 +4684,8 @@
    "workplace_type": "unknown",
    "summary": "& Responsibilities Prime Services provides securities financing, securities lending, futures and OTC swap clearing along with other services (securities clearance and settlement, asset servicing reporting and…",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 167300.0,
+   "base_pay": 146702,
+   "comp": 167200.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -4807,7 +4701,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 19765,
+   "match": 19755,
    "reach_aca": 0.36,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -4816,7 +4710,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 37800
+   "match_aca": 37782
   },
   {
    "source": "goldman",
@@ -4996,7 +4890,7 @@
    "workplace_type": "hybrid",
    "summary": "We are looking for a Trader to cover Americas Equity and Derivatives.",
    "currency": "USD",
-   "base_pay": 90020,
+   "base_pay": 89977,
    "comp": 135000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -5012,7 +4906,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros": [],
-   "match": 19323,
+   "match": 19314,
    "reach_aca": 0.15,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -5020,7 +4914,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 21738
+   "match_aca": 21728
   },
   {
    "source": "goldman",
@@ -5053,8 +4947,8 @@
    "workplace_type": "unknown",
    "summary": "OUR IMPACT Investment Banking Division Our division works on some of the most complex financial challenges and transactions in the market today.",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 198100.0,
+   "base_pay": 146702,
+   "comp": 198000.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -5072,7 +4966,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 18724,
+   "match": 18715,
    "reach_aca": 0.18,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -5083,7 +4977,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 35810
+   "match_aca": 35793
   },
   {
    "source": "greenhouse",
@@ -5118,7 +5012,7 @@
    "workplace_type": "hybrid",
    "summary": "Using the firm’s systems and other available tools (BloombergNendor data etc.), on a daily basis review and analyse fund profit and loss accounts across asset classes, in order to assist reporting performance…",
    "currency": "USD",
-   "base_pay": 82192,
+   "base_pay": 82153,
    "comp": 98600.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -5133,14 +5027,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 18701,
+   "match": 18692,
    "reach_aca": 0.3,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 21039
+   "match_aca": 21029
   },
   {
    "source": "oracle",
@@ -5425,8 +5319,8 @@
    "workplace_type": "unknown",
    "summary": "Include but may not be limited to: Perform extensive financial/valuation analyses to value debt and equity for mergers, acquisitions and capital raising transactions.",
    "currency": "USD",
-   "base_pay": 136986,
-   "comp": 191800.0,
+   "base_pay": 136922,
+   "comp": 191700.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -5443,7 +5337,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 18123,
+   "match": 18115,
    "reach_aca": 0.18,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -5453,7 +5347,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 34661
+   "match_aca": 34644
   },
   {
    "source": "goldman",
@@ -5483,8 +5377,8 @@
    "workplace_type": "unknown",
    "summary": "POSITION DESCRIPTION: We are seeking a motivated person to join the Regulatory Reporting Team. This person will provide support and analysis of all external and internal regulatory reporting requirements.",
    "currency": "USD",
-   "base_pay": 91977,
-   "comp": 104900.0,
+   "base_pay": 91933,
+   "comp": 104800.0,
    "comp_basis": "advertised",
    "base_range": [
     85000.0,
@@ -5500,7 +5394,7 @@
    "pros": [
     "Asks for year-end, accounting - core to your 2 yrs of audit"
    ],
-   "match": 18088,
+   "match": 18079,
    "reach_aca": 0.45,
    "flags_aca": [
     "A degree is preferred, not required",
@@ -5509,7 +5403,7 @@
    "pros_aca": [
     "Asks for year-end, accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 23940
+   "match_aca": 23929
   },
   {
    "source": "goldman",
@@ -5539,7 +5433,7 @@
    "workplace_type": "unknown",
    "summary": "Your Impact In this role, you will gain broad exposure to Corporate Treasury's activities, including liquidity, funding, balance sheet and financial resource management, structural interest rate risk…",
    "currency": "USD",
-   "base_pay": 103718,
+   "base_pay": 103669,
    "comp": 118200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -5556,7 +5450,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 17766,
+   "match": 17758,
    "reach_aca": 0.43,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA"
@@ -5564,247 +5458,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 33311
-  },
-  {
-   "source": "greenhouse",
-   "company": "IMC Trading",
-   "category": "prop_trading",
-   "title": "Trader - Equities ",
-   "location": "Chicago, United States; New York, United States",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072968101",
-   "posted": "2026-12-21",
-   "department": "Screen/Quant Trading",
-   "description": "IMC Americas, Inc. has multiple openings for Trader – Equities (REQ ID: 4668180101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration with d",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "IMC Trading",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "IMC Americas, Inc. has multiple openings for Trader – Equities (REQ ID: 4668180101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system…",
-   "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    250000.0,
-    250000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 450000.0,
-   "reach": 0.05,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 17500,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - ACA should count",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 24609
-  },
-  {
-   "source": "greenhouse",
-   "company": "IMC Trading",
-   "category": "prop_trading",
-   "title": "Trader - Equity Options",
-   "location": "Chicago, United States; New York, United States",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4987753101",
-   "posted": "2026-12-21",
-   "department": "Screen/Quant Trading",
-   "description": "IMC Americas, Inc. has multiple openings for Trader - Equity Options (REQ ID: 4528531101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration ",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "IMC Trading",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "IMC Americas, Inc. has multiple openings for Trader - Equity Options (REQ ID: 4528531101 ) in Chicago, IL and New York, NY.",
-   "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    250000.0,
-    250000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 450000.0,
-   "reach": 0.05,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 17500,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - ACA should count",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 24609
-  },
-  {
-   "source": "greenhouse",
-   "company": "IMC Trading",
-   "category": "prop_trading",
-   "title": "Trader - ETFs",
-   "location": "Chicago, United States; New York, United States",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072958101",
-   "posted": "2026-12-21",
-   "department": "Screen/Quant Trading",
-   "description": "IMC Americas, Inc. has multiple openings for Trader - ETFs (REQ ID: 4668175101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration with devel",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "IMC Trading",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "IMC Americas, Inc. has multiple openings for Trader - ETFs (REQ ID: 4668175101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system…",
-   "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    250000.0,
-    250000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 450000.0,
-   "reach": 0.05,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 17500,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - ACA should count",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 24609
-  },
-  {
-   "source": "greenhouse",
-   "company": "IMC Trading",
-   "category": "prop_trading",
-   "title": "Trader - Index Options",
-   "location": "Chicago, United States; New York, United States",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072959101",
-   "posted": "2026-12-21",
-   "department": "Screen/Quant Trading",
-   "description": "IMC Americas, Inc. has multiple openings for Trader - Index Options (REQ ID: 4668176101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration w",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "IMC Trading",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "IMC Americas, Inc. has multiple openings for Trader - Index Options (REQ ID: 4668176101 ) in Chicago, IL and New York, NY.",
-   "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    250000.0,
-    250000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 450000.0,
-   "reach": 0.05,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 17500,
-   "reach_aca": 0.07,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Asks for a degree or equivalent - ACA should count",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 24609
+   "match_aca": 33295
   },
   {
    "source": "goldman",
@@ -5859,6 +5513,246 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
    "match_aca": 23161
+  },
+  {
+   "source": "greenhouse",
+   "company": "IMC Trading",
+   "category": "prop_trading",
+   "title": "Trader - Equities ",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072968101",
+   "posted": "2026-12-21",
+   "department": "Screen/Quant Trading",
+   "description": "IMC Americas, Inc. has multiple openings for Trader – Equities (REQ ID: 4668180101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration with d",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "IMC Trading",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "IMC Americas, Inc. has multiple openings for Trader – Equities (REQ ID: 4668180101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system…",
+   "currency": "USD",
+   "base_pay": 195602,
+   "comp": 352100.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    250000.0,
+    250000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 450000.0,
+   "reach": 0.05,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 17492,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 24598
+  },
+  {
+   "source": "greenhouse",
+   "company": "IMC Trading",
+   "category": "prop_trading",
+   "title": "Trader - Equity Options",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4987753101",
+   "posted": "2026-12-21",
+   "department": "Screen/Quant Trading",
+   "description": "IMC Americas, Inc. has multiple openings for Trader - Equity Options (REQ ID: 4528531101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "IMC Trading",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "IMC Americas, Inc. has multiple openings for Trader - Equity Options (REQ ID: 4528531101 ) in Chicago, IL and New York, NY.",
+   "currency": "USD",
+   "base_pay": 195602,
+   "comp": 352100.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    250000.0,
+    250000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 450000.0,
+   "reach": 0.05,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 17492,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 24598
+  },
+  {
+   "source": "greenhouse",
+   "company": "IMC Trading",
+   "category": "prop_trading",
+   "title": "Trader - ETFs",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072958101",
+   "posted": "2026-12-21",
+   "department": "Screen/Quant Trading",
+   "description": "IMC Americas, Inc. has multiple openings for Trader - ETFs (REQ ID: 4668175101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration with devel",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "IMC Trading",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "IMC Americas, Inc. has multiple openings for Trader - ETFs (REQ ID: 4668175101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system…",
+   "currency": "USD",
+   "base_pay": 195602,
+   "comp": 352100.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    250000.0,
+    250000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 450000.0,
+   "reach": 0.05,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 17492,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 24598
+  },
+  {
+   "source": "greenhouse",
+   "company": "IMC Trading",
+   "category": "prop_trading",
+   "title": "Trader - Index Options",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072959101",
+   "posted": "2026-12-21",
+   "department": "Screen/Quant Trading",
+   "description": "IMC Americas, Inc. has multiple openings for Trader - Index Options (REQ ID: 4668176101 ) in Chicago, IL and New York, NY. Duties: Develop, maintain, and enhance mathematical models, strategies, and trading system components for quantitative proprietary trading in collaboration w",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "IMC Trading",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "IMC Americas, Inc. has multiple openings for Trader - Index Options (REQ ID: 4668176101 ) in Chicago, IL and New York, NY.",
+   "currency": "USD",
+   "base_pay": 195602,
+   "comp": 352100.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    250000.0,
+    250000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 450000.0,
+   "reach": 0.05,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 17492,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 24598
   },
   {
    "source": "oracle",
@@ -5951,7 +5845,7 @@
    "workplace_type": "unknown",
    "summary": "What You’ll Do As a Data Sourcing and Strategy Operations analyst, you will collaborate with our team, colleagues across the firm, and external vendors to provide essential support required to source data and…",
    "currency": "USD",
-   "base_pay": 78278,
+   "base_pay": 78241,
    "comp": 93900.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -5968,7 +5862,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 17472,
+   "match": 17463,
    "reach_aca": 0.56,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA"
@@ -5976,7 +5870,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 32759
+   "match_aca": 32744
   },
   {
    "source": "oleeo",
@@ -6006,7 +5900,7 @@
    "workplace_type": "hybrid",
    "summary": "Evercore is seeking a Benefits Analyst to join the Human Capital Group (HCG). This role is responsible for supporting the administration of Evercore’s benefits programs.",
    "currency": "USD",
-   "base_pay": 62622,
+   "base_pay": 62593,
    "comp": 72600.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -6025,7 +5919,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 17469,
+   "match": 17461,
    "reach_aca": 0.59,
    "flags_aca": [
     "A degree is preferred, not required",
@@ -6036,7 +5930,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 23121
+   "match_aca": 23110
   },
   {
    "source": "goldman",
@@ -6231,7 +6125,7 @@
    "workplace_type": "unknown",
    "summary": "We are seeking an Analyst to join the Asset & Wealth Management Corporate Controllers team, supporting the Expense Analysis Group (EAG).",
    "currency": "USD",
-   "base_pay": 52838,
+   "base_pay": 52813,
    "comp": 60200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -6248,7 +6142,7 @@
     "Asks for year-end, accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 16843,
+   "match": 16835,
    "reach_aca": 0.61,
    "flags_aca": [
     "US role: ACA is respected, but some US employers prefer a CPA"
@@ -6257,7 +6151,7 @@
     "Asks for year-end, accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 18948
+   "match_aca": 18939
   },
   {
    "source": "greenhouse",
@@ -6288,7 +6182,7 @@
    "workplace_type": "unknown",
    "summary": "Wealth team, within the Business Development group. The Business Development group works with AQR’s clients in North America, Europe, Australia and the Middle East to provide solutions to achieve their…",
    "currency": "USD",
-   "base_pay": 90020,
+   "base_pay": 89977,
    "comp": 108000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -6303,120 +6197,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 16744,
+   "match": 16736,
    "reach_aca": 0.47,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 32022
-  },
-  {
-   "source": "greenhouse",
-   "company": "Virtu Financial",
-   "category": "prop_trading",
-   "title": "Business Development Analyst",
-   "location": "Austin, TX",
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8920557002",
-   "posted": "2026-12-15",
-   "department": "Sales",
-   "description": "As a leading financial technology firm, we leverage cutting-edge technology to deliver liquidity to global markets as well as innovative, transparent trading solutions and industry standard-setting analytics tools to our clients. As a market maker, Virtu provides deep liquidity t",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Virtu Financial",
-   "category_label": "Prop trading / market maker",
-   "level": "entry",
-   "function": "other",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Finance / accounting",
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We are looking to hire a new Business Development Analyst to join Virtu's Business Development team in Austin. The team owns the firm's relationships with the trading venues, exchanges, and counterparty…",
-   "currency": "USD",
-   "base_pay": null,
-   "comp": 107500.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": 137000.0,
-   "reach": 0.25,
-   "flags": [
-    "Asks for a degree - you'd need them to accept AAT L4 + experience",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [],
-   "match": 16666,
-   "reach_aca": 0.47,
-   "flags_aca": [
-    "Asks for a degree - many firms accept ACA instead, but check",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [],
-   "match_aca": 31874
-  },
-  {
-   "source": "greenhouse",
-   "company": "Maven Securities",
-   "category": "prop_trading",
-   "title": "Options Market Maker",
-   "location": "Chicago",
-   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/6543701",
-   "posted": "2026-12-14",
-   "department": "Options Market Making",
-   "description": "Maven is a market-leading proprietary trading firm deploying its own capital across discretionary, systematic, and market-making strategies. Backed by deep expertise in trading, technology, and research, we are relentlessly focused on improving liquidity across global listed deri",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Maven Securities",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "We are looking for ambitious and proactive Options Market Makers with a proven profit / risk management history to be a part of our expanding trading desk.",
-   "currency": "USD",
-   "base_pay": 136986,
-   "comp": 246600.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    150000.0,
-    200000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 315000.0,
-   "reach": 0.07,
-   "flags": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 16644,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 18724
+   "match_aca": 32007
   },
   {
    "source": "kpmg",
@@ -6466,6 +6254,62 @@
    ],
    "pros_aca": [],
    "match_aca": 16639
+  },
+  {
+   "source": "greenhouse",
+   "company": "Maven Securities",
+   "category": "prop_trading",
+   "title": "Options Market Maker",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/6543701",
+   "posted": "2026-12-14",
+   "department": "Options Market Making",
+   "description": "Maven is a market-leading proprietary trading firm deploying its own capital across discretionary, systematic, and market-making strategies. Backed by deep expertise in trading, technology, and research, we are relentlessly focused on improving liquidity across global listed deri",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Maven Securities",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We are looking for ambitious and proactive Options Market Makers with a proven profit / risk management history to be a part of our expanding trading desk.",
+   "currency": "USD",
+   "base_pay": 136922,
+   "comp": 246500.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    150000.0,
+    200000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 315000.0,
+   "reach": 0.07,
+   "flags": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: AAT isn't known in the US - lean on your audit experience",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros": [],
+   "match": 16636,
+   "reach_aca": 0.08,
+   "flags_aca": [
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "US role: ACA is respected, but some US employers prefer a CPA",
+    "Stretch: hires on intense maths/probability tests",
+    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
+   ],
+   "pros_aca": [],
+   "match_aca": 18715
   },
   {
    "source": "oracle",
@@ -6546,8 +6390,8 @@
    "workplace_type": "hybrid",
    "summary": "As a sell-side Research Associate for William Blair's Energy (E&P/Rare Earth) sector, you'll conduct the fundamental research that shapes how our clients and investment teams understand companies and…",
    "currency": "USD",
-   "base_pay": 107632,
-   "comp": 124900.0,
+   "base_pay": 107581,
+   "comp": 124800.0,
    "comp_basis": "advertised",
    "base_range": [
     130000.0,
@@ -6563,7 +6407,7 @@
    "pros": [
     "Asks for big 4, accounting - core to your 2 yrs of audit"
    ],
-   "match": 16378,
+   "match": 16370,
    "reach_aca": 0.38,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -6572,7 +6416,7 @@
    "pros_aca": [
     "Asks for big 4, accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 31322
+   "match_aca": 31307
   },
   {
    "source": "eightfold",
@@ -6604,7 +6448,7 @@
    "workplace_type": "office",
    "summary": "Meet the Team The Compliance Department at Millennium serves to adopt, implement, and enforce a compliance program that includes policies and procedures, processes, systems, controls, surveillance, testing…",
    "currency": "USD",
-   "base_pay": 90020,
+   "base_pay": 89977,
    "comp": 108000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -6622,7 +6466,7 @@
     "Asks for 1+ yrs (experience) - you have 2",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 16241,
+   "match": 16234,
    "reach_aca": 0.47,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -6632,7 +6476,7 @@
     "Asks for 1+ yrs (experience) - you have 4",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 31062
+   "match_aca": 31047
   },
   {
    "source": "greenhouse",
@@ -6799,65 +6643,6 @@
    "match_aca": 18049
   },
   {
-   "source": "greenhouse",
-   "company": "Jump Trading",
-   "category": "prop_trading",
-   "title": "Senior Accounting Analyst | Digital Assets",
-   "location": "Chicago",
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8306516",
-   "posted": "2026-12-14",
-   "department": "Operations",
-   "description": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant inn",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Jump Trading",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "back",
-   "region": "US",
-   "interest": 0.5,
-   "tracks": [
-    "Finance / accounting",
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "Are you a highly organized problem-solver with an analytical mind and a passion for both traditional accounting and the emerging world of digital assets?",
-   "currency": "USD",
-   "base_pay": 97848,
-   "comp": 129200.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    120000.0,
-    130000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 165000.0,
-   "reach": 0.2,
-   "flags": [
-    "Asks for 3+ years' experience (accounting experience with a track record of owning the…) - you have 2",
-    "Asks for a degree or equivalent - lean on AAT L4 + experience",
-    "US role: AAT isn't known in the US - lean on your audit experience"
-   ],
-   "pros": [
-    "Asks for audit, period-end, reconciliations - core to your 2 yrs of audit"
-   ],
-   "match": 16042,
-   "reach_aca": 0.47,
-   "flags_aca": [
-    "Asks for a degree or equivalent - ACA should count",
-    "US role: ACA is respected, but some US employers prefer a CPA"
-   ],
-   "pros_aca": [
-    "Asks for 3+ yrs (accounting experience with a track record of…) - you have 4",
-    "Asks for audit, period-end, reconciliations - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 37597
-  },
-  {
    "source": "goldman",
    "company": "Goldman Sachs",
    "category": "bulge_bracket",
@@ -6909,6 +6694,65 @@
     "Excel-heavy - your strongest tool"
    ],
    "match_aca": 18045
+  },
+  {
+   "source": "greenhouse",
+   "company": "Jump Trading",
+   "category": "prop_trading",
+   "title": "Senior Accounting Analyst | Digital Assets",
+   "location": "Chicago",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8306516",
+   "posted": "2026-12-14",
+   "department": "Operations",
+   "description": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant inn",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Jump Trading",
+   "category_label": "Prop trading / market maker",
+   "level": "mid",
+   "function": "back",
+   "region": "US",
+   "interest": 0.5,
+   "tracks": [
+    "Finance / accounting",
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Are you a highly organized problem-solver with an analytical mind and a passion for both traditional accounting and the emerging world of digital assets?",
+   "currency": "USD",
+   "base_pay": 97801,
+   "comp": 129100.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    120000.0,
+    130000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 165000.0,
+   "reach": 0.2,
+   "flags": [
+    "Asks for 3+ years' experience (accounting experience with a track record of owning the…) - you have 2",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [
+    "Asks for audit, period-end, reconciliations - core to your 2 yrs of audit"
+   ],
+   "match": 16034,
+   "reach_aca": 0.47,
+   "flags_aca": [
+    "Asks for a degree or equivalent - ACA should count",
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [
+    "Asks for 3+ yrs (accounting experience with a track record of…) - you have 4",
+    "Asks for audit, period-end, reconciliations - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 37580
   },
   {
    "source": "eightfold",
@@ -7134,8 +6978,8 @@
    "workplace_type": "unknown",
    "summary": "You will join our growing FTR team in New York and work alongside analysts and other experienced FTR traders, with the ability to collaborate with various trading desks across the firm.",
    "currency": "USD",
-   "base_pay": 215264,
-   "comp": 387500.0,
+   "base_pay": 215163,
+   "comp": 387300.0,
    "comp_basis": "advertised",
    "base_range": [
     250000.0,
@@ -7152,7 +6996,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros": [],
-   "match": 15693,
+   "match": 15685,
    "reach_aca": 0.08,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -7161,7 +7005,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 29424
+   "match_aca": 29410
   },
   {
    "source": "eightfold",
@@ -7300,8 +7144,8 @@
    "workplace_type": "unknown",
    "summary": "General Atlantic is seeking a Life Sciences investor to join our New York‑based investment team. This role will have exposure to all parts of the investment process, including evaluating new investment…",
    "currency": "USD",
-   "base_pay": 121331,
-   "comp": 145600.0,
+   "base_pay": 121274,
+   "comp": 145500.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -7318,7 +7162,7 @@
    "pros": [
     "Asks for due diligence - core to your 2 yrs of audit"
    ],
-   "match": 15479,
+   "match": 15471,
    "reach_aca": 0.32,
    "flags_aca": [
     "Wants direct experience in the life sciences sector (e - audit only partly covers this",
@@ -7328,7 +7172,7 @@
     "Asks for 2+ yrs (post-graduate school professional experience) - you have 4",
     "Asks for due diligence - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 29023
+   "match_aca": 29009
   },
   {
    "source": "successfactors",
@@ -7704,8 +7548,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14855,
-   "stale_since": "2026-12-26"
+   "match_aca": 14855
   },
   {
    "source": "greenhouse",
@@ -7740,7 +7583,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 448000.0,
+   "comp_usd": 449000.0,
    "reach": 0.07,
    "flags": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -7866,54 +7709,6 @@
   },
   {
    "source": "workday",
-   "company": "Morgan Stanley",
-   "category": "bulge_bracket",
-   "title": "Finance Associate",
-   "location": "Glasgow, United Kingdom",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Glasgow-United-Kingdom/Finance-Associate_PT-JR047672",
-   "posted": "2026-12-17",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Morgan Stanley",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 74800.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.38,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 14663,
-   "reach_aca": 0.38,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 14663,
-   "stale_since": "2026-12-26"
-  },
-  {
-   "source": "workday",
    "company": "Bank of America",
    "category": "bulge_bracket",
    "title": "Financial Solutions Advisor Registration Candidate - Marketplace  at Westtown",
@@ -7957,8 +7752,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 14663,
-   "stale_since": "2026-12-26"
+   "match_aca": 14663
   },
   {
    "source": "workday",
@@ -7977,6 +7771,53 @@
    "workplace": null,
    "extra": {},
    "src": "Bank of America",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.35,
+   "tracks": [
+    "Finance / accounting"
+   ],
+   "workplace_type": "unknown",
+   "summary": "",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 74800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.38,
+   "flags": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros": [],
+   "match": 14663,
+   "reach_aca": 0.38,
+   "flags_aca": [
+    "Advert text not available - check the requirements yourself"
+   ],
+   "pros_aca": [],
+   "match_aca": 14663
+  },
+  {
+   "source": "workday",
+   "company": "Morgan Stanley",
+   "category": "bulge_bracket",
+   "title": "Finance Associate",
+   "location": "Glasgow, United Kingdom",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Glasgow-United-Kingdom/Finance-Associate_PT-JR047672",
+   "posted": "2026-12-17",
+   "department": "",
+   "description": "",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Morgan Stanley",
    "category_label": "Investment bank",
    "level": "mid",
    "function": "other",
@@ -8200,7 +8041,7 @@
    "workplace_type": "unknown",
    "summary": "We are seeking an exceptionally talented individual to join the RFP Function within our Reporting team. You will: Proactively address all RFP and DDQ requests and complete all corresponding documentation…",
    "currency": "USD",
-   "base_pay": 78278,
+   "base_pay": 78241,
    "comp": 93900.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -8217,7 +8058,7 @@
    "pros": [
     "Asks for 1+ yrs (post-undergraduate experience within a…) - you have 2"
    ],
-   "match": 14560,
+   "match": 14553,
    "reach_aca": 0.47,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -8226,7 +8067,7 @@
    "pros_aca": [
     "Asks for 1+ yrs (post-undergraduate experience within a…) - you have 4"
    ],
-   "match_aca": 27845
+   "match_aca": 27832
   },
   {
    "source": "greenhouse",
@@ -8368,8 +8209,8 @@
    "workplace_type": "unknown",
    "summary": "A Career with Point72’s Operations Team Point72’s Operations team supports all operational aspects of trade processing, reconciliation, financing, and reporting firmwide for all products, including equities…",
    "currency": "USD",
-   "base_pay": 80235,
-   "comp": 96300.0,
+   "base_pay": 80197,
+   "comp": 96200.0,
    "comp_basis": "advertised",
    "base_range": [
     90000.0,
@@ -8387,7 +8228,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 14416,
+   "match": 14409,
    "reach_aca": 0.46,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -8398,7 +8239,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 27571
+   "match_aca": 27558
   },
   {
    "source": "greenhouse",
@@ -8542,8 +8383,8 @@
    "workplace_type": "unknown",
    "summary": "Private Wealth Management (PWM) Goldman Sachs Private Wealth Management (PWM) manages relationships with high net worth individuals, their families, family offices and foundations.",
    "currency": "USD",
-   "base_pay": 74364,
-   "comp": 84800.0,
+   "base_pay": 74329,
+   "comp": 84700.0,
    "comp_basis": "advertised",
    "base_range": [
     70000.0,
@@ -8560,7 +8401,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 13797,
+   "match": 13791,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -8570,7 +8411,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 26387
+   "match_aca": 26375
   },
   {
    "source": "goldman",
@@ -8601,8 +8442,8 @@
    "workplace_type": "unknown",
    "summary": "We are seeking professionals who have the ability to thrive in a fast-paced environment where attention to detail, strong communication skills, and client service are essential to maintaining and enhancing our…",
    "currency": "USD",
-   "base_pay": 74364,
-   "comp": 84800.0,
+   "base_pay": 74329,
+   "comp": 84700.0,
    "comp_basis": "advertised",
    "base_range": [
     70000.0,
@@ -8618,7 +8459,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 13797,
+   "match": 13791,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -8627,7 +8468,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 26387
+   "match_aca": 26375
   },
   {
    "source": "oracle",
@@ -8763,8 +8604,8 @@
    "workplace_type": "unknown",
    "summary": "YOUR IMPACT As an Assistant Trust Officer for Estates, you will play a pivotal role in our estate settlement business, collaborating directly with other administration colleagues and fiduciary experts to…",
    "currency": "USD",
-   "base_pay": 99804,
-   "comp": 113800.0,
+   "base_pay": 99757,
+   "comp": 113700.0,
    "comp_basis": "advertised",
    "base_range": [
     95000.0,
@@ -8780,7 +8621,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 13440,
+   "match": 13434,
    "reach_aca": 0.36,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -8789,7 +8630,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 25704
+   "match_aca": 25692
   },
   {
    "source": "kpmg",
@@ -8976,7 +8817,7 @@
    "workplace_type": "unknown",
    "summary": "The primary responsibility of the role is to partner with Product Specialists and Business Development team members to create and maintain standardized presentation materials for use in client and prospect…",
    "currency": "USD",
-   "base_pay": 70450,
+   "base_pay": 70417,
    "comp": 84500.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -8994,7 +8835,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 13366,
+   "match": 13359,
    "reach_aca": 0.33,
    "flags_aca": [
     "Asks for 1+ years' experience (financial services, asset management background is a) - audit doesn't count here",
@@ -9004,7 +8845,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 17690
+   "match_aca": 17682
   },
   {
    "source": "oracle",
@@ -9039,7 +8880,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 448000.0,
+   "comp_usd": 449000.0,
    "reach": 0.04,
    "flags": [
     "Wants direct experience in wealth management, financial planning, advice, product… - audit only partly covers this",
@@ -9058,55 +8899,6 @@
     "Asks for assurance - core to ACA + about 4 yrs of audit"
    ],
    "match_aca": 37316
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Transaction Lead, Transaction Advisory",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Transaction-Lead--Transaction-Advisory_R0452451",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 13260,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 33150,
-   "stale_since": "2026-12-20"
   },
   {
    "source": "greenhouse",
@@ -9136,8 +8928,8 @@
    "workplace_type": "unknown",
    "summary": "We’re looking for a Data Strategist who can understand the external data landscape, identify datasets that could improve our trading, and procure that data.",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 193700.0,
+   "base_pay": 146702,
+   "comp": 193600.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -9152,7 +8944,7 @@
     "Quant role: usually needs a maths / physics / CS degree"
    ],
    "pros": [],
-   "match": 13077,
+   "match": 13071,
    "reach_aca": 0.12,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -9160,7 +8952,7 @@
     "Quant role: usually needs a maths / physics / CS degree"
    ],
    "pros_aca": [],
-   "match_aca": 14712
+   "match_aca": 14705
   },
   {
    "source": "goldman",
@@ -9191,7 +8983,7 @@
    "workplace_type": "unknown",
    "summary": "The Controllers division is dedicated to managing the firm's financial and regulatory obligations, ensuring accurate financial recording, compliance with accounting standards, and the implementation of…",
    "currency": "USD",
-   "base_pay": 70450,
+   "base_pay": 70417,
    "comp": 80300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -9209,7 +9001,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 13071,
+   "match": 13065,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -9219,7 +9011,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 24998
+   "match_aca": 24986
   },
   {
    "source": "goldman",
@@ -9249,7 +9041,7 @@
    "workplace_type": "unknown",
    "summary": "Controllers Controllers ensure that the firm meets all the financial control and reporting obligations of a global, regulated and public financial institution.",
    "currency": "USD",
-   "base_pay": 52838,
+   "base_pay": 52813,
    "comp": 60200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -9267,7 +9059,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 12862,
+   "match": 12856,
    "reach_aca": 0.59,
    "flags_aca": [
     "Asks for a degree or equivalent - ACA should count",
@@ -9277,7 +9069,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 18087
+   "match_aca": 18078
   },
   {
    "source": "greenhouse",
@@ -9462,7 +9254,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 448000.0,
+   "comp_usd": 449000.0,
    "reach": 0.04,
    "flags": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
@@ -9527,55 +9319,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 12627
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Performance and Reward Analyst",
-   "location": "Birmingham 5 Brindley Place",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Birmingham-5-Brindley-Place/Performance-and-Reward-Analyst_R0457729-1",
-   "posted": "2026-12-08",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "entry",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 46800.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.53,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 12627,
-   "reach_aca": 0.53,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
    "match_aca": 12627,
-   "stale_since": "2026-12-20"
+   "stale_since": "2026-12-27"
   },
   {
    "source": "goldman",
@@ -9661,8 +9406,8 @@
    "workplace_type": "unknown",
    "summary": "OUR IMPACT At Goldman Sachs Wealth Management, we are dedicated to empowering clients and customers globally to achieve their most ambitious financial aspirations.",
    "currency": "USD",
-   "base_pay": 66536,
-   "comp": 75900.0,
+   "base_pay": 66505,
+   "comp": 75800.0,
    "comp_basis": "advertised",
    "base_range": [
     65000.0,
@@ -9679,7 +9424,7 @@
     "Asks for year-end - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 12345,
+   "match": 12339,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -9689,7 +9434,7 @@
     "Asks for year-end - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 23609
+   "match_aca": 23598
   },
   {
    "source": "workday",
@@ -9744,58 +9489,6 @@
    "stale_since": "2026-12-26"
   },
   {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Quantitative Strategist, Trading and Client Controls",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Quantitative-Strategist--Trading-and-Client-Controls_R0460160",
-   "posted": "2026-12-10",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 160000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.08,
-   "flags": [
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 12240,
-   "reach_aca": 0.08,
-   "flags_aca": [
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Advert text not available - check the requirements yourself",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 12240,
-   "stale_since": "2026-12-20"
-  },
-  {
    "source": "greenhouse",
    "company": "Jane Street",
    "category": "prop_trading",
@@ -9823,8 +9516,8 @@
    "workplace_type": "unknown",
    "summary": "We're looking for a Data Specialist to help us understand, improve, and maintain the data that fuels our trading. You'll be embedded in an engineering team and will work closely with software developers…",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 206700.0,
+   "base_pay": 156482,
+   "comp": 206600.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -9839,7 +9532,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 12205,
+   "match": 12200,
    "reach_aca": 0.11,
    "flags_aca": [
     "Needs you to write code (Python/SQL) - you'd need to learn it first",
@@ -9847,7 +9540,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 13731
+   "match_aca": 13725
   },
   {
    "source": "goldman",
@@ -10029,8 +9722,8 @@
    "workplace_type": "unknown",
    "summary": "& Responsibilities Prime Services delivers financing, clearing, and risk management solutions to hedge funds, institutional investors, and broker-dealers across equities, fixed income, derivatives, and OTC…",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 167300.0,
+   "base_pay": 146702,
+   "comp": 167200.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -10047,7 +9740,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 11859,
+   "match": 11853,
    "reach_aca": 0.22,
    "flags_aca": [
     "Asks for 1+ years' experience ((financial services, operations, or capital markets) strong…) - audit doesn't count here",
@@ -10057,7 +9750,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 22680
+   "match_aca": 22669
   },
   {
    "source": "greenhouse",
@@ -10091,7 +9784,7 @@
    "workplace_type": "hybrid",
    "summary": "Duties & Responsibilities: Lincoln International is seeking Analysts to join our rapidly growing Valuations & Opinions Group (VOG).",
    "currency": "USD",
-   "base_pay": 78278,
+   "base_pay": 78241,
    "comp": 90800.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -10111,7 +9804,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 11749,
+   "match": 11743,
    "reach_aca": 0.37,
    "flags_aca": [
     "Wants direct experience in powerpoint and microsoft word effective organizational… - audit only partly covers this",
@@ -10123,7 +9816,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 22469
+   "match_aca": 22459
   },
   {
    "source": "goldman",
@@ -10517,8 +10210,8 @@
    "workplace_type": "office",
    "summary": "As part of the team, the Associate will have the opportunity to work primarily on a range of M&A transactions and other strategic advisory assignments for Wealth and Asset Management clients.",
    "currency": "USD",
-   "base_pay": 144814,
-   "comp": 202700.0,
+   "base_pay": 144746,
+   "comp": 202600.0,
    "comp_basis": "advertised",
    "base_range": [
     185000.0,
@@ -10537,7 +10230,7 @@
     "Asks for accounting, due diligence - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 11681,
+   "match": 11676,
    "reach_aca": 0.11,
    "flags_aca": [
     "Wants someone who already leads deals or manages people",
@@ -10549,7 +10242,7 @@
     "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21903
+   "match_aca": 21892
   },
   {
    "source": "oleeo",
@@ -10583,7 +10276,7 @@
    "workplace_type": "office",
    "summary": "Group Description: Evercore’s Private Capital Advisory (PCA) team advises financial sponsors and limited partners on portfolio and fund management objectives and liquidity solutions, including structured…",
    "currency": "USD",
-   "base_pay": 121331,
+   "base_pay": 121274,
    "comp": 140700.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -10603,7 +10296,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 11611,
+   "match": 11606,
    "reach_aca": 0.19,
    "flags_aca": [
     "Wants direct experience in business operations, project coordination or management… - audit only partly covers this",
@@ -10615,7 +10308,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 26125
+   "match_aca": 26113
   },
   {
    "source": "greenhouse",
@@ -10646,8 +10339,8 @@
    "workplace_type": "unknown",
    "summary": "We're looking for an eager, detail-oriented professional to join as a Trading Operations Specialist supporting our growing trading desks.",
    "currency": "USD",
-   "base_pay": 117417,
-   "comp": 155000.0,
+   "base_pay": 117362,
+   "comp": 154900.0,
    "comp_basis": "advertised",
    "base_range": [
     125000.0,
@@ -10663,7 +10356,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 11550,
+   "match": 11544,
    "reach_aca": 0.08,
    "flags_aca": [
     "Asks for 2+ years' experience (working in a trade support role at a financial institution…) - audit doesn't count here",
@@ -10672,7 +10365,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 12994
+   "match_aca": 12987
   },
   {
    "source": "oracle",
@@ -10803,8 +10496,8 @@
    "workplace_type": "hybrid",
    "summary": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings.",
    "currency": "USD",
-   "base_pay": 176126,
-   "comp": 211400.0,
+   "base_pay": 176042,
+   "comp": 211300.0,
    "comp_basis": "advertised",
    "base_range": [
     200000.0,
@@ -10819,7 +10512,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 11342,
+   "match": 11336,
    "reach_aca": 0.18,
    "flags_aca": [
     "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
@@ -10827,7 +10520,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 25519
+   "match_aca": 25507
   },
   {
    "source": "eightfold",
@@ -11181,8 +10874,8 @@
    "workplace_type": "office",
    "summary": "Evercore Wealth Management (“EWM”) is seeking an Investment Operations Analyst to provide general support to the firm’s San Francisco-based Portfolio Managers.",
    "currency": "USD",
-   "base_pay": 66536,
-   "comp": 77200.0,
+   "base_pay": 66505,
+   "comp": 77100.0,
    "comp_basis": "advertised",
    "base_range": [
     80000.0,
@@ -11200,7 +10893,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 11024,
+   "match": 11019,
    "reach_aca": 0.45,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -11211,7 +10904,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 21084
+   "match_aca": 21074
   },
   {
    "source": "successfactors",
@@ -11297,8 +10990,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of investment banking products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 136986,
-   "comp": 191800.0,
+   "base_pay": 136922,
+   "comp": 191700.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -11316,7 +11009,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 10874,
+   "match": 10869,
    "reach_aca": 0.11,
    "flags_aca": [
     "Asks for 1+ years' experience (as an investment banking associate strongly preferred sie…) - audit doesn't count here",
@@ -11327,7 +11020,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 20797
+   "match_aca": 20787
   },
   {
    "source": "greenhouse",
@@ -11360,8 +11053,8 @@
    "workplace_type": "unknown",
    "summary": "William Blair’s GP-led Secondary Advisory team of experts provide financial sponsors and their investors with holistic, bespoke solutions across all stages of the private equity lifecycle.",
    "currency": "USD",
-   "base_pay": 136986,
-   "comp": 191800.0,
+   "base_pay": 136922,
+   "comp": 191700.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -11380,7 +11073,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 10874,
+   "match": 10869,
    "reach_aca": 0.11,
    "flags_aca": [
     "Asks for 1+ years' experience (as an investment banking associate strongly preferred…) - audit doesn't count here",
@@ -11392,7 +11085,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 20797
+   "match_aca": 20787
   },
   {
    "source": "goldman",
@@ -11529,7 +11222,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 242000.0,
+   "comp_usd": 243000.0,
    "reach": 0.06,
    "flags": [
     "Asks for 4+ years' experience (sell-side m&a, capital raising, investment banking…) - you have 2",
@@ -11643,7 +11336,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 448000.0,
+   "comp_usd": 449000.0,
    "reach": 0.05,
    "flags": [
     "US role: AAT isn't known in the US - lean on your audit experience"
@@ -11692,7 +11385,7 @@
    "workplace_type": "unknown",
    "summary": "The Global Leadership team is a team within Wealth Management that provides support and guidance to the Senior WM Executives, Regional Management Teams, Private Wealth Advisors, and many other business…",
    "currency": "USD",
-   "base_pay": 95891,
+   "base_pay": 95845,
    "comp": 109300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -11711,7 +11404,7 @@
     "Asks for financial statements - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 10675,
+   "match": 10670,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -11721,7 +11414,7 @@
     "Asks for financial statements - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 34025
+   "match_aca": 34009
   },
   {
    "source": "goldman",
@@ -11951,66 +11644,6 @@
   },
   {
    "source": "greenhouse",
-   "company": "Jane Street",
-   "category": "prop_trading",
-   "title": "Quantitative Trader",
-   "location": "New York, New York, United States",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8573523002?gh_jid=8573523002",
-   "posted": "2026-12-08",
-   "department": "Quantitative Trading",
-   "description": "About the Position At Jane Street, quantitative traders identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk, develop new businesses, and more. Our trading desks are ce",
-   "salary_min": 300000.0,
-   "salary_max": 300000.0,
-   "salary_currency": "USD",
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Jane Street",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "US",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "At Jane Street, quantitative traders identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk…",
-   "currency": "USD",
-   "base_pay": 234834,
-   "comp": 422700.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    300000.0,
-    300000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": 540000.0,
-   "reach": 0.02,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: AAT isn't known in the US - lean on your audit experience",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 10500,
-   "reach_aca": 0.03,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "US role: ACA is respected, but some US employers prefer a CPA",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 11812
-  },
-  {
-   "source": "greenhouse",
    "company": "William Blair",
    "category": "boutique",
    "title": "Associate I, PWM Capital Markets  ",
@@ -12037,8 +11670,8 @@
    "workplace_type": "unknown",
    "summary": "We are seeking an entry-level Associate I, PWM Capital Markets to join the Capital Markets team within Private Wealth Management.",
    "currency": "USD",
-   "base_pay": 66536,
-   "comp": 77200.0,
+   "base_pay": 66505,
+   "comp": 77100.0,
    "comp_basis": "advertised",
    "base_range": [
     75000.0,
@@ -12055,7 +11688,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 10420,
+   "match": 10415,
    "reach_aca": 0.26,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -12065,7 +11698,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 19927
+   "match_aca": 19918
   },
   {
    "source": "kpmg",
@@ -12262,8 +11895,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331,
-   "stale_since": "2026-12-26"
+   "match_aca": 10331
   },
   {
    "source": "workday",
@@ -12311,8 +11943,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10331,
-   "stale_since": "2026-12-26"
+   "match_aca": 10331
   },
   {
    "source": "successfactors",
@@ -12565,8 +12196,8 @@
    "workplace_type": "unknown",
    "summary": "Our Trading Operations team is a multi-faceted group whose roles and responsibilities directly support the foundation of trading at Virtu.",
    "currency": "USD",
-   "base_pay": 103718,
-   "comp": 136900.0,
+   "base_pay": 103669,
+   "comp": 136800.0,
    "comp_basis": "advertised",
    "base_range": [
     125000.0,
@@ -12584,7 +12215,7 @@
    "pros": [
     "Asks for 1+ yrs (experience) - you have 2"
    ],
-   "match": 10101,
+   "match": 10096,
    "reach_aca": 0.1,
    "flags_aca": [
     "Wants direct experience in sql and python outstanding quantitative problem‐solving… - audit doesn't cover this",
@@ -12595,7 +12226,7 @@
    "pros_aca": [
     "Asks for 1+ yrs (experience) - you have 4"
    ],
-   "match_aca": 13369
+   "match_aca": 13363
   },
   {
    "source": "greenhouse",
@@ -12627,8 +12258,8 @@
    "workplace_type": "unknown",
    "summary": "We are seeking an exceptionally talented individual to join our Systematic Strategies Portfolio Strategy and Risk team as an Analyst.",
    "currency": "USD",
-   "base_pay": 129159,
-   "comp": 155000.0,
+   "base_pay": 129098,
+   "comp": 154900.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -12643,7 +12274,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 10090,
+   "match": 10085,
    "reach_aca": 0.12,
    "flags_aca": [
     "Asks for 1+ years' experience (quantitative strategies in an investment, research, or risk…) - audit doesn't count here",
@@ -12651,7 +12282,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 11351
+   "match_aca": 11346
   },
   {
    "source": "kpmg",
@@ -12978,6 +12609,67 @@
     "Asks for 2+ yrs (experience, financial services industry…) - you have 4"
    ],
    "match_aca": 18884
+  },
+  {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Investment Banking Cross Markets Group (CMG) – Industrials, Associate",
+   "location": "New York, United States",
+   "url": "https://higher.gs.com/roles/191128_GS_MID_CAREER",
+   "posted": "",
+   "department": "Global Banking & Markets / Banker - Industry/Country Coverage",
+   "description": "Corporate title: Associate. YOUR IMPACT We’re looking for a professional to join our Cross Markets Group (CMG) Industrials coverage team based in New York who wants to be a part of our Investment Banking Division and use their skills and ideas to make an impact to the success of ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "intern",
+   "function": "front",
+   "region": "US",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Trading",
+    "Transaction services",
+    "Private equity"
+   ],
+   "workplace_type": "unknown",
+   "summary": "The Cross Markets Group (CMG) is a classic investment banking team with dedicated bankers that span TMT, Industrials, Consumer Retail, Healthcare, Natural Resources, and Financial Institutions.",
+   "currency": "USD",
+   "base_pay": 146702,
+   "comp": 146700.0,
+   "comp_basis": "advertised",
+   "base_range": [
+    150000.0,
+    225000.0
+   ],
+   "pay_all_in": false,
+   "comp_usd": 188000.0,
+   "reach": 0.07,
+   "flags": [
+    "Usually for current university students",
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [
+    "Asks for accounting - core to your 2 yrs of audit",
+    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
+   ],
+   "match": 9858,
+   "reach_aca": 0.08,
+   "flags_aca": [
+    "Usually for current university students",
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [
+    "Asks for accounting - core to ACA + about 4 yrs of audit",
+    "Needs US work rights / no visa sponsorship - your US citizenship covers this"
+   ],
+   "match_aca": 11091
   },
   {
    "source": "kpmg",
@@ -13560,7 +13252,7 @@
    "workplace_type": "unknown",
    "summary": "As a Wealth Management Professional (WMP) at Goldman Sachs Ayco, you will not just support our business; you will be at the forefront of delivering exceptional client experiences and driving strategic growth.",
    "currency": "USD",
-   "base_pay": 50881,
+   "base_pay": 50857,
    "comp": 58000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -13577,7 +13269,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 9440,
+   "match": 9436,
    "reach_aca": 0.5,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -13586,7 +13278,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 18054
+   "match_aca": 18046
   },
   {
    "source": "oracle",
@@ -13726,8 +13418,8 @@
    "workplace_type": "office",
    "summary": "We are seeking an Analyst to join our Equity Capital Markets Syndicate team. The Syndicate team sits at the intersection of Equity Capital Markets, Investment Banking and the public equity markets and plays a…",
    "currency": "USD",
-   "base_pay": 119374,
-   "comp": 167100.0,
+   "base_pay": 119318,
+   "comp": 167000.0,
    "comp_basis": "advertised",
    "base_range": [
     120000.0,
@@ -13747,7 +13439,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 9192,
+   "match": 9187,
    "reach_aca": 0.11,
    "flags_aca": [
     "Asks for 1+ years' experience (investment banking or capital markets and a strong interest…) - audit doesn't count here",
@@ -13760,7 +13452,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 17579
+   "match_aca": 17571
   },
   {
    "source": "goldman",
@@ -14482,7 +14174,7 @@
    "workplace_type": "unknown",
    "summary": "WHAT YOU’LL DO As a sector analyst, you will work with alternative data to gather industry context and business fundamentals.",
    "currency": "USD",
-   "base_pay": 82192,
+   "base_pay": 82153,
    "comp": 98600.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -14499,7 +14191,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 8439,
+   "match": 8435,
    "reach_aca": 0.26,
    "flags_aca": [
     "Asks for 1+ years' experience (prior equity/investment/scientific research or consulting…) - audit doesn't count here",
@@ -14508,7 +14200,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 16139
+   "match_aca": 16132
   },
   {
    "source": "oracle",
@@ -14891,7 +14583,7 @@
    "workplace_type": "unknown",
    "summary": "Role Responsibilities The Associate will support performance monitoring and strategy across the Public Investing complex.",
    "currency": "USD",
-   "base_pay": 101761,
+   "base_pay": 101713,
    "comp": 116000.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -14909,7 +14601,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 8222,
+   "match": 8218,
    "reach_aca": 0.36,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -14919,7 +14611,7 @@
     "Asks for 3+ yrs (a similar role demonstrated interest in…) - you have 4",
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 26208
+   "match_aca": 26195
   },
   {
    "source": "greenhouse",
@@ -14950,8 +14642,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of investment banking products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 136986,
-   "comp": 191800.0,
+   "base_pay": 136922,
+   "comp": 191700.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
@@ -14970,7 +14662,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 8155,
+   "match": 8152,
    "reach_aca": 0.08,
    "flags_aca": [
     "Wants direct experience in biotechnology and/or related life sciences industry and/or… - audit only partly covers this",
@@ -14982,62 +14674,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 15597
-  },
-  {
-   "source": "greenhouse",
-   "company": "Jane Street",
-   "category": "prop_trading",
-   "title": "Quantitative Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002",
-   "posted": "2026-12-08",
-   "department": "Quantitative Trading",
-   "description": "About the Position At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk, develop new businesses, and more. Our trading desks are ce",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Jane Street",
-   "category_label": "Prop trading / market maker",
-   "level": "mid",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Trading"
-   ],
-   "workplace_type": "unknown",
-   "summary": "At Jane Street, quantitative traders identify market signals, analyse and execute strategies, construct quantitative models, conduct statistical analyses, build algorithmic trading systems, manage risk…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 260000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.03,
-   "flags": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros": [],
-   "match": 8073,
-   "reach_aca": 0.03,
-   "flags_aca": [
-    "Python/SQL is a plus, not required - worth learning",
-    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
-    "Quant role: usually needs a maths / physics / CS degree",
-    "Stretch: hires on intense maths/probability tests",
-    "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
-   ],
-   "pros_aca": [],
-   "match_aca": 8073
+   "match_aca": 15590
   },
   {
    "source": "greenhouse",
@@ -15068,7 +14705,7 @@
    "workplace_type": "unknown",
    "summary": "We are hiring a Business Analyst to join the operations function of a growing systematic strategy build-out. The team researches and implements strategies across systematic fundamental, sector-specific…",
    "currency": "USD",
-   "base_pay": 78278,
+   "base_pay": 78241,
    "comp": 93900.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -15087,7 +14724,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 8037,
+   "match": 8033,
    "reach_aca": 0.44,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -15097,56 +14734,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 25618
-  },
-  {
-   "source": "radancy",
-   "company": "BDO UK",
-   "category": "mid_tier",
-   "title": "Digital Third Party Assurance Assistant Manager / Senior Analyst",
-   "location": "London, United Kingdom",
-   "url": "https://careers.bdo.co.uk/job/london/digital-third-party-assurance-assistant-manager-senior-analyst/1469/46162058368",
-   "posted": "",
-   "department": "",
-   "description": "Succeed by shaping what matters We’re BDO, one of the UK’s largest accountancy and business advisory organisations, helping ambitious businesses, their owners and management teams navigate a changing world. With circa 8,500 people across the UK and Ireland, backed by a global net",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "BDO UK",
-   "category_label": "Mid-tier advisory",
-   "level": "mid",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "Strong understanding of assurance frameworks and standards, including one or more of: SOC 1 / ISAE 3402, SOC 2, ISAE 3000, ISO 27001, PCI DSS, HITRUST or other recognised assurance or certification frameworks…",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 52000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.28,
-   "flags": [
-    "Asks for several years' experience (senior role, no years stated) - you have 2"
-   ],
-   "pros": [
-    "Asks for assurance - core to your 2 yrs of audit"
-   ],
-   "match": 8009,
-   "reach_aca": 0.47,
-   "flags_aca": [],
-   "pros_aca": [
-    "Asks for assurance - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 13348
+   "match_aca": 25606
   },
   {
    "source": "greenhouse",
@@ -15666,8 +15254,8 @@
    "workplace_type": "office",
    "summary": "Group Description: The Chemicals Advisory group is responsible for covering a broad range of large-cap corporate clients and financial sponsors with a highly successful track-record of advising on a broad set…",
    "currency": "USD",
-   "base_pay": 215264,
-   "comp": 301400.0,
+   "base_pay": 215163,
+   "comp": 301200.0,
    "comp_basis": "advertised",
    "base_range": [
     275000.0,
@@ -15684,7 +15272,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 7367,
+   "match": 7363,
    "reach_aca": 0.07,
    "flags_aca": [
     "Wants direct experience in m&a and capital markets advisory - audit doesn't cover this",
@@ -15694,7 +15282,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 20719
+   "match_aca": 20709
   },
   {
    "source": "goldman",
@@ -15827,8 +15415,8 @@
    "workplace_type": "unknown",
    "summary": "Optiver is looking for a versatile, experienced Accountant to join our Finance team in the Chicago office. The right individual is a self-starter and able to multi-task in a fast-paced work environment.",
    "currency": "USD",
-   "base_pay": 82192,
-   "comp": 108500.0,
+   "base_pay": 82153,
+   "comp": 108400.0,
    "comp_basis": "advertised",
    "base_range": [
     95000.0,
@@ -15848,7 +15436,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 7305,
+   "match": 7302,
    "reach_aca": 0.34,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -15860,7 +15448,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 23285
+   "match_aca": 23274
   },
   {
    "source": "goldman",
@@ -16469,7 +16057,7 @@
    "workplace_type": "office",
    "summary": "Evercore is seeking an Associate to join its Real Estate Strategy & Operations team in New York. Working closely with the Head of Real Estate & Construction, this individual will support the firm's global real…",
    "currency": "USD",
-   "base_pay": 82192,
+   "base_pay": 82153,
    "comp": 95300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -16488,7 +16076,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 6908,
+   "match": 6905,
    "reach_aca": 0.34,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -16499,7 +16087,7 @@
     "Excel-heavy - your strongest tool",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 13212
+   "match_aca": 13206
   },
   {
    "source": "greenhouse",
@@ -16638,8 +16226,8 @@
    "workplace_type": "unknown",
    "summary": "OUR IMPACT Wealth Management Across Wealth Management, Goldman Sachs helps empower clients and customers around the world to reach their financial goals.",
    "currency": "USD",
-   "base_pay": 66536,
-   "comp": 75900.0,
+   "base_pay": 66505,
+   "comp": 75800.0,
    "comp_basis": "advertised",
    "base_range": [
     65000.0,
@@ -16656,7 +16244,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 6790,
+   "match": 6786,
    "reach_aca": 0.27,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -16666,7 +16254,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 12985
+   "match_aca": 12979
   },
   {
    "source": "oracle",
@@ -16850,7 +16438,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services customer adviser (level 3)",
-    "closes": "Closes in 12 days (Friday 8 January 2027)",
+    "closes": "Closes in 11 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -16918,8 +16506,8 @@
    "workplace_type": "unknown",
    "summary": "A Career with Point72's Risk and Quantitative Research (RQR) Team The RQR team plays a vital role in the firm’s investment process, building a deeply rooted culture of efficient risk management and factful…",
    "currency": "USD",
-   "base_pay": 117417,
-   "comp": 176100.0,
+   "base_pay": 117362,
+   "comp": 176000.0,
    "comp_basis": "advertised",
    "base_range": [
     140000.0,
@@ -16938,7 +16526,7 @@
    "pros": [
     "Asks for financial statements - core to your 2 yrs of audit"
    ],
-   "match": 6604,
+   "match": 6601,
    "reach_aca": 0.07,
    "flags_aca": [
     "Asks for 1+ years' experience (quantitative research, trading, portfolio analytics, or…) - audit doesn't count here",
@@ -16950,7 +16538,7 @@
    "pros_aca": [
     "Asks for financial statements - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 12631
+   "match_aca": 12625
   },
   {
    "source": "greenhouse",
@@ -17034,8 +16622,8 @@
    "workplace_type": "unknown",
    "summary": "We are looking for an Index Options Low-Latency Execution Quantitative Trader to join our team.",
    "currency": "USD",
-   "base_pay": 195695,
-   "comp": 352300.0,
+   "base_pay": 195602,
+   "comp": 352100.0,
    "comp_basis": "advertised",
    "base_range": [
     250000.0,
@@ -17054,7 +16642,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros": [],
-   "match": 6562,
+   "match": 6559,
    "reach_aca": 0.06,
    "flags_aca": [
     "Python/SQL is a plus, not required - worth learning",
@@ -17065,7 +16653,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 20918
+   "match_aca": 20908
   },
   {
    "source": "greenhouse",
@@ -17096,7 +16684,7 @@
    "workplace_type": "unknown",
    "summary": "Provide external sales representatives with sales and administrative support, including scheduling of meetings, preparing analytics, presentations, client and prospect materials, and updating of databases…",
    "currency": "USD",
-   "base_pay": 70450,
+   "base_pay": 70417,
    "comp": 84500.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -17114,7 +16702,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 6552,
+   "match": 6549,
    "reach_aca": 0.24,
    "flags_aca": [
     "Wants direct experience in an investment management or asset management firm… - audit doesn't cover this",
@@ -17124,7 +16712,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 12530
+   "match_aca": 12525
   },
   {
    "source": "eightfold",
@@ -17375,8 +16963,8 @@
    "workplace_type": "unknown",
    "summary": "About the team: One Delta and Flow Vol SMM (Systematic Market Making) groups oversee real-time automated trading strategies that collectively execute and hedge billions of dollars of risk on a daily basis…",
    "currency": "USD",
-   "base_pay": 91977,
-   "comp": 124200.0,
+   "base_pay": 91933,
+   "comp": 124100.0,
    "comp_basis": "advertised",
    "base_range": [
     110000.0,
@@ -17392,7 +16980,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros": [],
-   "match": 6467,
+   "match": 6464,
    "reach_aca": 0.1,
    "flags_aca": [
     "Needs you to write code (coding) - you'd need to learn it first",
@@ -17401,7 +16989,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 12368
+   "match_aca": 12362
   },
   {
    "source": "greenhouse",
@@ -17486,8 +17074,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses to support new business development, transaction execution and the delivery of royalty advisory products and services to clients and prospects.",
    "currency": "USD",
-   "base_pay": 97848,
-   "comp": 137000.0,
+   "base_pay": 97801,
+   "comp": 136900.0,
    "comp_basis": "advertised",
    "base_range": [
     125000.0,
@@ -17507,7 +17095,7 @@
     "Asks for accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 6421,
+   "match": 6418,
    "reach_aca": 0.15,
    "flags_aca": [
     "Wants direct experience in investment banking, private credit or strategy consulting… - audit doesn't cover this",
@@ -17519,7 +17107,7 @@
     "Asks for accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 20466
+   "match_aca": 20457
   },
   {
    "source": "oleeo",
@@ -17551,15 +17139,15 @@
    "workplace_type": "office",
    "summary": "Group Description: Evercore’s Financial Institutions Group is responsible for covering a broad range of corporate clients and financial sponsors across Banks and Wealth & Asset Management.",
    "currency": "USD",
-   "base_pay": 127202,
-   "comp": 178100.0,
+   "base_pay": 127142,
+   "comp": 178000.0,
    "comp_basis": "advertised",
    "base_range": [
     140000.0,
     185000.0
    ],
    "pay_all_in": false,
-   "comp_usd": 227000.0,
+   "comp_usd": 228000.0,
    "reach": 0.06,
    "flags": [
     "Wants someone who already leads deals or manages people",
@@ -17571,7 +17159,7 @@
     "Asks for accounting, due diligence - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 6413,
+   "match": 6410,
    "reach_aca": 0.11,
    "flags_aca": [
     "Wants someone who already leads deals or manages people",
@@ -17583,7 +17171,7 @@
     "Asks for accounting, due diligence - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 12024
+   "match_aca": 12019
   },
   {
    "source": "greenhouse",
@@ -17830,15 +17418,15 @@
    "workplace_type": "unknown",
    "summary": "Our US Equity Options business has become one of the leading liquidity-providers in the marketplace. We’ve already created partnerships and business models to facilitate our expansion and we continue to…",
    "currency": "USD",
-   "base_pay": 166341,
-   "comp": 299400.0,
+   "base_pay": 166262,
+   "comp": 299300.0,
    "comp_basis": "advertised",
    "base_range": [
     175000.0,
     250000.0
    ],
    "pay_all_in": false,
-   "comp_usd": 383000.0,
+   "comp_usd": 382000.0,
    "reach": 0.02,
    "flags": [
     "Asks for 2+ years' experience (entrepreneurial mindset with a healthy risk appetite, are…) - audit only partly counts here",
@@ -17849,7 +17437,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros": [],
-   "match": 6063,
+   "match": 6060,
    "reach_aca": 0.06,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -17859,7 +17447,7 @@
     "Associate-level: usually hired from 2-3 yrs as an analyst or Big 4 deals"
    ],
    "pros_aca": [],
-   "match_aca": 19326
+   "match_aca": 19317
   },
   {
    "source": "greenhouse",
@@ -17947,7 +17535,7 @@
    "workplace_type": "unknown",
    "summary": "And Activities: Conduct quantitative and qualitative analysis and develop and maintain fund-level financial models for private market flagship funds and custom client portfolios Evaluate investor outcomes…",
    "currency": "USD",
-   "base_pay": 80235,
+   "base_pay": 80197,
    "comp": 108300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -17963,7 +17551,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros": [],
-   "match": 6044,
+   "match": 6041,
    "reach_aca": 0.2,
    "flags_aca": [
     "Asks for 3+ years' experience (asset management, investment banking, consulting, advisory…) - audit only partly counts here",
@@ -17971,7 +17559,7 @@
     "Front-office analyst roles are fiercely competitive and often degree-screened"
    ],
    "pros_aca": [],
-   "match_aca": 13599
+   "match_aca": 13593
   },
   {
    "source": "goldman",
@@ -18010,7 +17598,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 172000.0,
+   "comp_usd": 173000.0,
    "reach": 0.04,
    "flags": [
     "Wants direct experience in real estate investment banking, structured finance, capital… - audit doesn't cover this",
@@ -18068,8 +17656,8 @@
    "workplace_type": "unknown",
    "summary": "Sits at the center of the firm’s external messaging process and requires strong analytical judgment, attention to detail, and the ability to synthesize complex information into clear, executive-ready materials…",
    "currency": "USD",
-   "base_pay": 74364,
-   "comp": 84800.0,
+   "base_pay": 74329,
+   "comp": 84700.0,
    "comp_basis": "advertised",
    "base_range": [
     80000.0,
@@ -18086,7 +17674,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 6008,
+   "match": 6006,
    "reach_aca": 0.22,
    "flags_aca": [
     "Asks for 1+ years' experience (banking, finance / controllers, markets, treasury, research…) - audit doesn't count here",
@@ -18096,7 +17684,57 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 11491
+   "match_aca": 11486
+  },
+  {
+   "source": "oracle",
+   "company": "J.P. Morgan",
+   "category": "bulge_bracket",
+   "title": "Payments Treasury Sales - United States - 2027 ReEntry Program",
+   "location": "Jersey City, NJ, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811007",
+   "posted": "2026-11-25",
+   "department": "Seasonal Employee / Administration",
+   "description": "About the Program At JPMorganChase, we recognize that rewarding careers do not always follow a conventional path. We value the diversity, fresh perspective and wealth of experience that returning professionals can bring. The ReEntry program offers experienced professionals, who a",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "J.P. Morgan",
+   "category_label": "Investment bank",
+   "level": "entry",
+   "function": "back",
+   "region": "US",
+   "interest": 0.55,
+   "tracks": [
+    "ACA stepping stone",
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Payments combines our treasury services, trade, card and merchant services capabilities to help clients pay customers or employees, in different currencies, around the world.",
+   "currency": "USD",
+   "base_pay": null,
+   "comp": 60800.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": 78000.0,
+   "reach": 0.15,
+   "flags": [
+    "Graduate programme - usually needs a degree",
+    "US role: AAT isn't known in the US - lean on your audit experience"
+   ],
+   "pros": [],
+   "match": 5989,
+   "reach_aca": 0.28,
+   "flags_aca": [
+    "Graduate programme - usually needs a degree, though ACA may count",
+    "US role: ACA is respected, but some US employers prefer a CPA"
+   ],
+   "pros_aca": [],
+   "match_aca": 11229
   },
   {
    "source": "greenhouse",
@@ -18280,8 +17918,8 @@
    "workplace_type": "unknown",
    "summary": "Capital Solutions Group Goldman Sachs operates at the fulcrum of one of the most important structural trends in finance: the convergence of public and private markets.",
    "currency": "USD",
-   "base_pay": 146771,
-   "comp": 198100.0,
+   "base_pay": 146702,
+   "comp": 198000.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -18300,7 +17938,7 @@
     "Asks for year-end, accounting - core to your 2 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match": 5885,
+   "match": 5882,
    "reach_aca": 0.06,
    "flags_aca": [
     "Wants an established client book / industry relationships - you'd be building these from scratch",
@@ -18312,7 +17950,7 @@
     "Asks for year-end, accounting - core to ACA + about 4 yrs of audit",
     "Needs US work rights / no visa sponsorship - your US citizenship covers this"
    ],
-   "match_aca": 11255
+   "match_aca": 11249
   },
   {
    "source": "greenhouse",
@@ -18928,6 +18566,54 @@
    "source": "avature",
    "company": "Deloitte UK",
    "category": "big4",
+   "title": "Manager, Mergers and Acquisitions People",
+   "location": "London, Manchester",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
+   "posted": "2026-08-10",
+   "department": "Strategy, Risk & Transactions Advisory",
+   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Transaction services"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.06,
+   "flags": [],
+   "pros": [
+    "Asks for audit - core to your 2 yrs of audit"
+   ],
+   "match": 5676,
+   "reach_aca": 0.16,
+   "flags_aca": [],
+   "pros_aca": [
+    "Asks for audit - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 14191
+  },
+  {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
    "title": "Manager, Business Services, Lead Advisory, Mergers and Acquisitions",
    "location": "London",
    "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Business-Services-Lead-Advisory-Mergers-and-Acquisitions/24440",
@@ -18953,54 +18639,6 @@
    ],
    "workplace_type": "hybrid",
    "summary": "As a Manager within the Business Services team in the M&A Lead Advisory business, you will play an integral role in delivering trusted advice to our clients.",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 85000,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.06,
-   "flags": [],
-   "pros": [
-    "Asks for audit - core to your 2 yrs of audit"
-   ],
-   "match": 5676,
-   "reach_aca": 0.16,
-   "flags_aca": [],
-   "pros_aca": [
-    "Asks for audit - core to ACA + about 4 yrs of audit"
-   ],
-   "match_aca": 14191
-  },
-  {
-   "source": "avature",
-   "company": "Deloitte UK",
-   "category": "big4",
-   "title": "Manager, Mergers and Acquisitions People",
-   "location": "London, Manchester",
-   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Manager-Mergers-and-Acquisitions-People/24564",
-   "posted": "2026-08-10",
-   "department": "Strategy, Risk & Transactions Advisory",
-   "description": "article__content__view\"> Location London, Manchester Business Line Strategy, Risk & Transactions Advisory Job Type Permanent / FTC Date published 10-Aug-2026 Req # 24564 Job description Connect to your Industry Join the UK's leading M&A services business. The strength and depth o",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deloitte UK",
-   "category_label": "Big 4",
-   "level": "senior",
-   "function": "front",
-   "region": "UK",
-   "interest": 1.0,
-   "tracks": [
-    "Corporate finance / IB",
-    "Transaction services"
-   ],
-   "workplace_type": "hybrid",
-   "summary": "You will join the market leading M&A People team within the Strategy, Risk & Transactions Advisory. You will develop an impressive range of commercial consulting skills that will fast-track your career and…",
    "currency": "GBP",
    "base_pay": null,
    "comp": 85000,
@@ -19912,7 +19550,7 @@
    "workplace_type": "unknown",
    "summary": "Hudson River Trading (HRT) is seeking an Events Coordinator to join the Employee Experience team and help create thoughtful, engaging experiences for our employees.",
    "currency": "USD",
-   "base_pay": 78278,
+   "base_pay": 78241,
    "comp": 103300.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -19928,7 +19566,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 5231,
+   "match": 5228,
    "reach_aca": 0.18,
    "flags_aca": [
     "Asks for 3+ years' experience (event planning experience outstanding written and verbal…) - audit only partly counts here",
@@ -19936,7 +19574,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 11770
+   "match_aca": 11764
   },
   {
    "source": "goldman",
@@ -20036,8 +19674,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10350,
-   "stale_since": "2026-12-26"
+   "match_aca": 10350
   },
   {
    "source": "workday",
@@ -20086,8 +19723,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 10350,
-   "stale_since": "2026-12-26"
+   "match_aca": 10350
   },
   {
    "source": "greenhouse",
@@ -20244,8 +19880,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 12680,
-   "stale_since": "2026-12-26"
+   "match_aca": 12680
   },
   {
    "source": "successfactors",
@@ -21265,7 +20900,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services professional (level 6)",
-    "closes": "Closes in 30 days (Tuesday 26 January 2027)",
+    "closes": "Closes in 29 days (Tuesday 26 January 2027)",
     "start": "1 April 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -21319,7 +20954,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services professional (level 6)",
-    "closes": "Closes in 2 days (Tuesday 29 December 2026)",
+    "closes": "Closes tomorrow (Tuesday 29 December 2026)",
     "start": "1 April 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -21698,8 +21333,8 @@
    "workplace_type": "unknown",
    "summary": "Hudson River Trading (HRT) is seeking an ASIC Technical Project Manager to join our Hardware team. In this role, you will drive the planning and execution of complex ASIC projects, partnering with engineering…",
    "currency": "USD",
-   "base_pay": 156556,
-   "comp": 206700.0,
+   "base_pay": 156482,
+   "comp": 206600.0,
    "comp_basis": "advertised",
    "base_range": [
     150000.0,
@@ -21713,14 +21348,14 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 4650,
+   "match": 4648,
    "reach_aca": 0.1,
    "flags_aca": [
     "Nothing in the advert matches audit experience - you'd compete with people already in this field",
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 13077
+   "match_aca": 13071
   },
   {
    "source": "greenhouse",
@@ -21803,7 +21438,7 @@
    "workplace_type": "hybrid",
    "summary": "About Man Group Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings.",
    "currency": "USD",
-   "base_pay": 74364,
+   "base_pay": 74329,
    "comp": 89200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -21823,7 +21458,7 @@
    "pros": [
     "Excel-heavy - your strongest tool"
    ],
-   "match": 4549,
+   "match": 4547,
    "reach_aca": 0.25,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -21834,7 +21469,7 @@
    "pros_aca": [
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 14501
+   "match_aca": 14494
   },
   {
    "source": "greenhouse",
@@ -22093,7 +21728,7 @@
    "comp_basis": "estimated",
    "base_range": null,
    "pay_all_in": null,
-   "comp_usd": 448000.0,
+   "comp_usd": 449000.0,
    "reach": 0.01,
    "flags": [
     "A degree is preferred, not required",
@@ -22342,7 +21977,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 16 days (Tuesday 12 January 2027)",
+    "closes": "Closes in 15 days (Tuesday 12 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -23139,7 +22774,7 @@
    "workplace": null,
    "extra": {
     "course": "Actuarial technician (level 4)",
-    "closes": "Closes in 20 days (Saturday 16 January 2027)",
+    "closes": "Closes in 19 days (Saturday 16 January 2027)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -23254,8 +22889,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses for complex and high impact new business development, transaction execution and the delivery of investment banking products and services.",
    "currency": "USD",
-   "base_pay": 215264,
-   "comp": 301400.0,
+   "base_pay": 215163,
+   "comp": 301200.0,
    "comp_basis": "advertised",
    "base_range": [
     275000.0,
@@ -23272,7 +22907,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 3873,
+   "match": 3871,
    "reach_aca": 0.09,
    "flags_aca": [
     "Asks for 3+ years' experience (at associate level strongly preferred sie exam, series 79…) - audit only partly counts here",
@@ -23282,7 +22917,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 25632
+   "match_aca": 25619
   },
   {
    "source": "kpmg",
@@ -24074,7 +23709,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 23 days (Tuesday 19 January 2027)",
+    "closes": "Closes in 22 days (Tuesday 19 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -24128,7 +23763,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 23 days (Tuesday 19 January 2027)",
+    "closes": "Closes in 22 days (Tuesday 19 January 2027)",
     "start": "1 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -24196,8 +23831,8 @@
    "workplace_type": "office",
    "summary": "Group Description: PFG provides comprehensive, global advisory services on capital raising for select private fund managers.",
    "currency": "USD",
-   "base_pay": 127202,
-   "comp": 147600.0,
+   "base_pay": 127142,
+   "comp": 147500.0,
    "comp_basis": "advertised",
    "base_range": [
     140000.0,
@@ -24213,7 +23848,7 @@
     "US role: AAT isn't known in the US - lean on your audit experience"
    ],
    "pros": [],
-   "match": 3623,
+   "match": 3621,
    "reach_aca": 0.15,
    "flags_aca": [
     "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
@@ -24222,7 +23857,7 @@
     "US role: ACA is respected, but some US employers prefer a CPA"
    ],
    "pros_aca": [],
-   "match_aca": 13858
+   "match_aca": 13851
   },
   {
    "source": "workday",
@@ -24271,7 +23906,8 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 7198
+   "match_aca": 7198,
+   "stale_since": "2026-12-27"
   },
   {
    "source": "radancy",
@@ -24657,8 +24293,8 @@
    "workplace_type": "unknown",
    "summary": "What you’ll do as an Assistant Controller at Akuna: Akuna is seeking an Assistant Controller to join our Finance department and report to the Financial Controller.",
    "currency": "USD",
-   "base_pay": 109589,
-   "comp": 144700.0,
+   "base_pay": 109537,
+   "comp": 144600.0,
    "comp_basis": "advertised",
    "base_range": [
     140000.0,
@@ -24677,7 +24313,7 @@
     "Asks for financial statements, accounting - core to your 2 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match": 3515,
+   "match": 3513,
    "reach_aca": 0.3,
    "flags_aca": [
     "Asks for 5+ years' experience (trading industry or public accounting experience in the…) - you'd have about 4",
@@ -24689,7 +24325,7 @@
     "Asks for financial statements, accounting - core to ACA + about 4 yrs of audit",
     "Excel-heavy - your strongest tool"
    ],
-   "match_aca": 26887
+   "match_aca": 26874
   },
   {
    "source": "oracle",
@@ -25074,7 +24710,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 15 days (Monday 11 January 2027)",
+    "closes": "Closes in 14 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25125,7 +24761,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 15 days (Monday 11 January 2027)",
+    "closes": "Closes in 14 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25286,7 +24922,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 12 days (Friday 8 January 2027)",
+    "closes": "Closes in 11 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -25531,60 +25167,6 @@
    ],
    "pros_aca": [],
    "match_aca": 8128
-  },
-  {
-   "source": "gov.uk apprenticeships",
-   "company": "JOHAL ARCHITECTURAL FABRICATIONS LTD",
-   "category": "other",
-   "title": "Accountancy Apprenticeship",
-   "location": "RAINHAM (RM13 8UB)",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065960",
-   "posted": "2026-11-26",
-   "department": "Apprenticeship",
-   "description": "Apprenticeship. Training course: Professional accounting technician (level 4).",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "£21,000 a year",
-   "workplace": null,
-   "extra": {
-    "course": "Professional accounting technician (level 4)",
-    "closes": "Closes today at 11:59pm",
-    "start": "28 December 2026"
-   },
-   "src": "Find an apprenticeship (GOV.UK)",
-   "category_label": "Other employer",
-   "level": "apprentice",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.35,
-   "tracks": [
-    "Finance / accounting"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": 21000,
-   "comp": 21000.0,
-   "comp_basis": "advertised",
-   "base_range": [
-    21000.0,
-    21000.0
-   ],
-   "pay_all_in": false,
-   "comp_usd": null,
-   "reach": 0.3,
-   "flags": [
-    "Level 4 - at or below a level you already hold"
-   ],
-   "pros": [],
-   "match": 3202,
-   "reach_aca": 0.21,
-   "flags_aca": [
-    "Apprenticeship - you'd already hold a higher qualification"
-   ],
-   "pros_aca": [],
-   "match_aca": 2287
   },
   {
    "source": "oracle",
@@ -25987,7 +25569,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 4 days (Thursday 31 December 2026 at 11:59pm)",
+    "closes": "Closes in 3 days (Thursday 31 December 2026 at 11:59pm)",
     "start": "1 March 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26131,54 +25713,6 @@
    ],
    "pros_aca": [],
    "match_aca": 2178
-  },
-  {
-   "source": "workday",
-   "company": "Deutsche Bank",
-   "category": "bulge_bracket",
-   "title": "Market Risk Manager",
-   "location": "London, 21 Moorfields",
-   "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/London-21-Moorfields/Market-Risk-Manager_R0447582",
-   "posted": "2026-12-08",
-   "department": "",
-   "description": "",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_text": "",
-   "workplace": null,
-   "extra": {},
-   "src": "Deutsche Bank",
-   "category_label": "Investment bank",
-   "level": "senior",
-   "function": "other",
-   "region": "UK",
-   "interest": 0.22,
-   "tracks": [
-    "Ops / risk"
-   ],
-   "workplace_type": "unknown",
-   "summary": "",
-   "currency": "GBP",
-   "base_pay": null,
-   "comp": 143000.0,
-   "comp_basis": "estimated",
-   "base_range": null,
-   "pay_all_in": null,
-   "comp_usd": null,
-   "reach": 0.05,
-   "flags": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros": [],
-   "match": 3027,
-   "reach_aca": 0.13,
-   "flags_aca": [
-    "Advert text not available - check the requirements yourself"
-   ],
-   "pros_aca": [],
-   "match_aca": 7566,
-   "stale_since": "2026-12-20"
   },
   {
    "source": "greenhouse",
@@ -26449,6 +25983,62 @@
    "match_aca": 7433
   },
   {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Goldman Sachs Asset & Wealth Management - Client Solutions Group (Dutch Speaking)- Analyst/Associate - London",
+   "location": "London, United Kingdom",
+   "url": "https://higher.gs.com/roles/186495_GS_MID_CAREER",
+   "posted": "",
+   "department": "Asset & Wealth Management / Sales Support",
+   "description": "Corporate title: Associate. ABOUT THE ROLE The BeNeLux Client Solutions Group is responsible for new business development and managing existing institutional client relationships. We are seeking to hire a Client Solutions Group Analyst/Associate (based in London) focusing on supp",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "mid",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Finance / accounting",
+    "Investing"
+   ],
+   "workplace_type": "unknown",
+   "summary": "We are seeking to hire a Client Solutions Group Analyst/Associate (based in London) focusing on supporting our BeNeLux team.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 88000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.05,
+   "flags": [
+    "Needs fluent Dutch",
+    "Asks for a degree or equivalent - lean on AAT L4 + experience",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match": 2970,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Needs fluent Dutch",
+    "Asks for a degree or equivalent - ACA should count",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [
+    "Excel-heavy - your strongest tool"
+   ],
+   "match_aca": 3713
+  },
+  {
    "source": "smartrecruiters",
    "company": "FRP Advisory",
    "category": "mid_tier",
@@ -26519,7 +26109,7 @@
    "workplace": null,
    "extra": {
     "course": "Professional accounting technician (level 4)",
-    "closes": "Closes in 15 days (Monday 11 January 2027)",
+    "closes": "Closes in 14 days (Monday 11 January 2027)",
     "start": "6 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26839,7 +26429,7 @@
    "workplace": null,
    "extra": {
     "course": "Accounts or finance assistant (level 2)",
-    "closes": "Closes in 19 days (Friday 15 January 2027 at 11:59pm)",
+    "closes": "Closes in 18 days (Friday 15 January 2027 at 11:59pm)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -26893,7 +26483,7 @@
    "workplace": null,
    "extra": {
     "course": "Financial services administrator (level 3)",
-    "closes": "Closes in 12 days (Friday 8 January 2027)",
+    "closes": "Closes in 11 days (Friday 8 January 2027)",
     "start": "20 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -28291,7 +27881,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 19 days (Friday 15 January 2027 at 11:59pm)",
+    "closes": "Closes in 18 days (Friday 15 January 2027 at 11:59pm)",
     "start": "17 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -28618,8 +28208,8 @@
    "workplace_type": "unknown",
    "summary": "Execute in-depth analyses for complex and high impact new business development, transaction execution and the delivery of investment banking products and services.",
    "currency": "USD",
-   "base_pay": 215264,
-   "comp": 301400.0,
+   "base_pay": 215163,
+   "comp": 301200.0,
    "comp_basis": "advertised",
    "base_range": [
     275000.0,
@@ -28636,7 +28226,7 @@
    "pros": [
     "Asks for accounting - core to your 2 yrs of audit"
    ],
-   "match": 2278,
+   "match": 2277,
    "reach_aca": 0.07,
    "flags_aca": [
     "Asks for 3+ years' experience (at associate level strongly preferred sie exam, series 79…) - audit only partly counts here",
@@ -28646,7 +28236,7 @@
    "pros_aca": [
     "Asks for accounting - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 21787
+   "match_aca": 21777
   },
   {
    "source": "ashby",
@@ -28925,7 +28515,7 @@
    "workplace": null,
    "extra": {
     "course": "Accountancy professional (level 7)",
-    "closes": "Closes in 15 days (Monday 11 January 2027)",
+    "closes": "Closes in 14 days (Monday 11 January 2027)",
     "start": "2 September 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -29059,8 +28649,7 @@
     "Advert text not available - check the requirements yourself"
    ],
    "pros_aca": [],
-   "match_aca": 5262,
-   "stale_since": "2026-12-26"
+   "match_aca": 5262
   },
   {
    "source": "radancy",
@@ -29742,6 +29331,63 @@
    "match_aca": 4646
   },
   {
+   "source": "greenhouse",
+   "company": "Teneo",
+   "category": "mid_tier",
+   "title": "Consultant / Senior Consultant, Debt Advisory",
+   "location": "London, United Kingdom",
+   "url": "https://www.teneo.com/careers/open-positions/7518997003?gh_jid=7518997003",
+   "posted": "2026-12-14",
+   "department": "Financial Advisory UK",
+   "description": "The Role Our London-based European Debt Advisory team is expanding and we are looking for a talented and ambitious individual at Consultant / Senior Consultant level with an advisory, banking or chartered accountancy background to join our growing team in London. You will work al",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Teneo",
+   "category_label": "Mid-tier advisory",
+   "level": "mid",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Corporate finance / IB",
+    "Trading",
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Our London-based European Debt Advisory team is expanding and we are looking for a talented and ambitious individual at Consultant / Senior Consultant level with an advisory, banking or chartered accountancy…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 52000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.04,
+   "flags": [
+    "Needs fluent French",
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here"
+   ],
+   "pros": [
+    "Asks for assurance - core to your 2 yrs of audit",
+    "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
+   ],
+   "match": 1843,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Needs fluent French",
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here"
+   ],
+   "pros_aca": [
+    "Asks for assurance - core to ACA + about 4 yrs of audit",
+    "Audit -> deal advisory (TS, restructuring, forensic) is a well-trodden move"
+   ],
+   "match_aca": 3685
+  },
+  {
    "source": "ashby",
    "company": "Trading 212",
    "category": "fintech",
@@ -30190,7 +29836,7 @@
    "workplace_type": "unknown",
    "summary": "Global Markets, Fundamental Strategies Group (HY / Distressed / Loans - Desk Analyst Team), New York, Associate / VP The US Leveraged Finance Fundamental Strategies Group is a team of desk analysts that works…",
    "currency": "USD",
-   "base_pay": 86106,
+   "base_pay": 86065,
    "comp": 116200.0,
    "comp_basis": "advertised",
    "base_range": [
@@ -30198,7 +29844,7 @@
     140000.0
    ],
    "pay_all_in": false,
-   "comp_usd": 149000.0,
+   "comp_usd": 148000.0,
    "reach": 0.02,
    "flags": [
     "Asks for 2+ years' experience (credit research and/or investing (buy-side or sell-side)…) - audit only partly counts here",
@@ -30208,7 +29854,7 @@
    "pros": [
     "Asks for year-end - core to your 2 yrs of audit"
    ],
-   "match": 1758,
+   "match": 1757,
    "reach_aca": 0.12,
    "flags_aca": [
     "Asks for a degree - many firms accept ACA instead, but check",
@@ -30217,7 +29863,7 @@
    "pros_aca": [
     "Asks for year-end - core to ACA + about 4 yrs of audit"
    ],
-   "match_aca": 14006
+   "match_aca": 13999
   },
   {
    "source": "oracle",
@@ -31322,6 +30968,57 @@
    "match_aca": 1133
   },
   {
+   "source": "goldman",
+   "company": "Goldman Sachs",
+   "category": "bulge_bracket",
+   "title": "Global Banking & Markets Public, One Delta Product Strats, Vice President, London",
+   "location": "London, United Kingdom",
+   "url": "https://higher.gs.com/roles/187109_GS_MID_CAREER",
+   "posted": "",
+   "department": "Global Banking & Markets / Quantitative Engineering",
+   "description": "Corporate title: Vice President. Global Banking and Markets - One Delta Product Strats - Associate / Vice President - London One Delta Product Strats is an interdisciplinary team responsible for the requirements gathering, design and performance evaluation of products across the ",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Goldman Sachs",
+   "category_label": "Investment bank",
+   "level": "senior",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Trading"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Global Banking and Markets - One Delta Product Strats - Associate / Vice President - London One Delta Product Strats is an interdisciplinary team responsible for the requirements gathering, design and…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 143000.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.02,
+   "flags": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree"
+   ],
+   "pros": [],
+   "match": 1480,
+   "reach_aca": 0.04,
+   "flags_aca": [
+    "Python/SQL is a plus, not required - worth learning",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field",
+    "Quant role: usually needs a maths / physics / CS degree"
+   ],
+   "pros_aca": [],
+   "match_aca": 3700
+  },
+  {
    "source": "greenhouse",
    "company": "Ebury",
    "category": "fintech",
@@ -31476,6 +31173,60 @@
    "match_aca": 7237
   },
   {
+   "source": "avature",
+   "company": "Deloitte UK",
+   "category": "big4",
+   "title": "Associate Director, Private Markets, Corporate Tax",
+   "location": "Leeds, Newcastle",
+   "url": "https://apply.deloitte.co.uk/UKCareers/JobDetail/Associate-Director-Private-Markets-Corporate-Tax/24103",
+   "posted": "2026-09-10",
+   "department": "Tax & Legal",
+   "description": "article__content__view\"> Location Leeds, Newcastle Business Line Tax & Legal Job Type Permanent / FTC Date published 10-Sep-2026 Req # 24103 Job description Connect to your Industry We are looking for experienced tax professionals to join our Corporate Tax team in Leeds or Newcas",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {},
+   "src": "Deloitte UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 1.0,
+   "tracks": [
+    "Private equity",
+    "Finance / accounting",
+    "Trading",
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "hybrid",
+   "summary": "Article__content__view\"> Location Leeds, Newcastle Business Line Tax & Legal Job Type Permanent / FTC Date published 10-Sep-2026 Req # 24103 Job description Connect to your Industry We are looking for…",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 72200.0,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.02,
+   "flags": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
+   ],
+   "pros": [
+    "Asks for audit - core to your 2 yrs of audit"
+   ],
+   "match": 1447,
+   "reach_aca": 0.05,
+   "flags_aca": [
+    "Wants an established client book / industry relationships - you'd be building these from scratch"
+   ],
+   "pros_aca": [
+    "Asks for audit - core to ACA + about 4 yrs of audit"
+   ],
+   "match_aca": 3619
+  },
+  {
    "source": "gov.uk apprenticeships",
    "company": "Gatley Read Chartered Accountants",
    "category": "other",
@@ -31492,7 +31243,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 4 days (Thursday 31 December 2026)",
+    "closes": "Closes in 3 days (Thursday 31 December 2026)",
     "start": "1 February 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -32200,7 +31951,7 @@
    "workplace": null,
    "extra": {
     "course": "Assistant accountant (level 3)",
-    "closes": "Closes in 8 days (Monday 4 January 2027)",
+    "closes": "Closes in 7 days (Monday 4 January 2027)",
     "start": "25 January 2027"
    },
    "src": "Find an apprenticeship (GOV.UK)",
@@ -33240,8 +32991,8 @@
    "company": "Ebury",
    "category": "fintech",
    "title": "Senior FX Product Manager - Hedging Conversion",
-   "location": "London",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017203101",
+   "location": "London (also Madrid)",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017220101",
    "posted": "2026-12-23",
    "department": "Product",
    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
@@ -33289,8 +33040,8 @@
    "company": "Ebury",
    "category": "fintech",
    "title": "Senior FX Product Manager - Hedging Conversion",
-   "location": "London (also Madrid)",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017220101",
+   "location": "London",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017203101",
    "posted": "2026-12-23",
    "department": "Product",
    "description": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
@@ -33439,6 +33190,108 @@
     "Wants a qualified accountant - ACA ticks this"
    ],
    "match_aca": 7762
+  },
+  {
+   "source": "kpmg",
+   "company": "KPMG UK",
+   "category": "big4",
+   "title": "ERS TPRM Senior Manager",
+   "location": "London",
+   "url": "https://www.kpmgcareers.co.uk/Vacancies/erstprmseniormanager/109880",
+   "posted": "",
+   "department": "Advisory / Forensic",
+   "description": "Senior Manager Lead complex third-party risk management engagements that help organisations strengthen oversight of their suppliers and critical dependencies. As a Senior Manager in ERS Forensic Consulting, you will advise senior clients, lead multidisciplinary teams and shape pr",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {
+    "level": "Senior Manager"
+   },
+   "src": "KPMG UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "front",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Transaction services"
+   ],
+   "workplace_type": "unknown",
+   "summary": "As a Senior Manager in ERS Forensic Consulting, you will advise senior clients, lead multidisciplinary teams and shape practical solutions across the third-party lifecycle.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.01,
+   "flags": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [],
+   "match": 717,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [],
+   "match_aca": 3586
+  },
+  {
+   "source": "kpmg",
+   "company": "KPMG UK",
+   "category": "big4",
+   "title": "Senior Manager - Transfer Pricing",
+   "location": "London",
+   "url": "https://www.kpmgcareers.co.uk/Vacancies/seniormanagertransferpricing/109632",
+   "posted": "",
+   "department": "Tax & Law / Legal Services",
+   "description": "Senior Manager Join KPMG as a Senior Manager in our Private Enterprise Transfer Pricing advisory team and help clients navigate complex transfer pricing challenges with confidence. You will lead high-profile, multi-jurisdictional engagements, build trusted client relationships an",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_text": "",
+   "workplace": null,
+   "extra": {
+    "level": "Senior Manager"
+   },
+   "src": "KPMG UK",
+   "category_label": "Big 4",
+   "level": "senior",
+   "function": "other",
+   "region": "UK",
+   "interest": 0.5,
+   "tracks": [
+    "Corporate finance / IB"
+   ],
+   "workplace_type": "unknown",
+   "summary": "Senior Manager Join KPMG as a Senior Manager in our Private Enterprise Transfer Pricing advisory team and help clients navigate complex transfer pricing challenges with confidence.",
+   "currency": "GBP",
+   "base_pay": null,
+   "comp": 85000,
+   "comp_basis": "estimated",
+   "base_range": null,
+   "pay_all_in": null,
+   "comp_usd": null,
+   "reach": 0.01,
+   "flags": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros": [],
+   "match": 717,
+   "reach_aca": 0.07,
+   "flags_aca": [
+    "Asks for several years' experience (senior role, no years stated) - audit only partly counts here",
+    "Nothing in the advert matches audit experience - you'd compete with people already in this field"
+   ],
+   "pros_aca": [],
+   "match_aca": 3586
   },
   {
    "source": "goldman",
