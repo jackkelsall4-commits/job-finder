@@ -1,6 +1,6 @@
-# Best live UK and US roles for you - 2026-12-29 15:15 UTC
+# Best live UK and US roles for you - 2026-12-30 14:34 UTC
 
-2779 UK and US vacancies scanned from 49 sources; 626 kept after filtering for your target areas.
+2751 UK and US vacancies scanned from 47 sources; 623 kept after filtering for your target areas.
 
 Match = pay x how reachable it is for you now x fit with your interests x work-from-home bonus. Reach after ACA is the same score once you are ACA-qualified. US pay is converted at $1 = £0.782 (ECB rate 2026-12-29).
 
@@ -15,9 +15,9 @@ Match = pay x how reachable it is for you now x fit with your interests x work-f
 | 7 | [Junior Commodities Fundamental Analyst](https://www.squarepoint-capital.com/open-opportunities?id=5929246&gh_jid=5929246) | Squarepoint Capital | Geneva, London, Paris, S | £110k est | entry | unknown | 34% | 34% | £38k |
 | 8 | [Investment Banking Associate / Consumer Retail](https://higher.gs.com/roles/188089_GS_MID_CAREER) | Goldman Sachs | New York, United States | £198k ($253k) | mid | unknown | 19% | 21% | £37k |
 | 9 | [Investment Banking Associate / Natural Resources - New York](https://higher.gs.com/roles/185920_GS_MID_CAREER) | Goldman Sachs | New York, United States | £198k ($253k) | mid | unknown | 19% | 21% | £37k |
-| 10 | [GBM Public, EM SSA Trading, Analyst/Associate, London](https://higher.gs.com/roles/159092_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £100k est | entry | unknown | 37% | 37% | £37k |
-| 11 | [Investment Banking - EMEA Business Services - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817345) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
-| 12 | [Investment Banking - CEEMEA ECM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788858) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 10 | [Investment Banking - EMEA Business Services - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817345) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 11 | [Investment Banking - CEEMEA ECM - Analyst - London](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788858) | J.P. Morgan | LONDON, LONDON, United K | £100k est | entry | unknown | 37% | 37% | £37k |
+| 12 | [GBM Public, EM SSA Trading, Analyst/Associate, London](https://higher.gs.com/roles/159092_GS_MID_CAREER) | Goldman Sachs | London, United Kingdom | £100k est | entry | unknown | 37% | 37% | £37k |
 | 13 | [Financial Resource Management Specialist](https://www.janestreet.com/join-jane-street/apply/8581625002?gh_jid=8581625002) | Jane Street | London, England, United  | £143k est | mid | unknown | 41% | 41% | £37k |
 | 14 | [Financial Resource Management Specialist](https://www.janestreet.com/join-jane-street/apply/7921972002?gh_jid=7921972002) | Jane Street | New York, New York, Unit | £168k ($215k) | mid | unknown | 33% | 37% | £35k |
 | 15 | [Asset Management Operations Analyst - Middle Office Liquidity](https://portal.careers.hsbc.com/careers/job/563774612862453) | HSBC | New York, New York, Unit | £61k ($78k) est | entry | hybrid | 52% | 59% | £34k |
